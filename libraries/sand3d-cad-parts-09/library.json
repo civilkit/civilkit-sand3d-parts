@@ -1,0 +1,5014 @@
+{
+ "format": "fwlib",
+ "version": 1,
+ "name": "Sand3D CAD parts 09",
+ "description": "Parametric CAD parts: each is a short Sand3D program rebuilt as a CadKit history with its dimensions as document variables. Source programs: Sandflow/sand3d datasets on Hugging Face (CC-BY-4.0; each part also credits its own source licence and attribution inside the file). Converted to CivilKit parts by an automatic converter (see the converter folder of the repository); some parts approximate the original mesh.",
+ "homepage": "https://huggingface.co/datasets/Sandflow/sand3d-cad",
+ "licence": "CC-BY-4.0",
+ "parts": [
+  {
+   "id": "ba883d1a3dc6",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/ba883d1a3dc6.ckpart",
+   "bytes": 6224,
+   "sha256": "1c8419e09457fbfbea8632f3333ad139defd3756f6402c1bdff68ad56b7ccdf5",
+   "thumb": "thumbs/ba883d1a3dc6.webp"
+  },
+  {
+   "id": "bc245bb6ad01",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/bc245bb6ad01.ckpart",
+   "bytes": 5959,
+   "sha256": "bec0f3453d65892317ab5061c0f06208117ba6d57ac7ab0379d4233c636be708",
+   "thumb": "thumbs/bc245bb6ad01.webp"
+  },
+  {
+   "id": "79ba1e192b5c",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/79ba1e192b5c.ckpart",
+   "bytes": 5922,
+   "sha256": "5a6a2eae8310cfa774141ef7c45c70d23a0de8d10dc7954997c8f881ceafbf02",
+   "thumb": "thumbs/79ba1e192b5c.webp"
+  },
+  {
+   "id": "a1cd9bb2a42b",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/a1cd9bb2a42b.ckpart",
+   "bytes": 5112,
+   "sha256": "9776484119a305063ab54a4f59d495f7291b6c28f6a78443cb81d2fc2f674276",
+   "thumb": "thumbs/a1cd9bb2a42b.webp"
+  },
+  {
+   "id": "9be6a4a23644",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/9be6a4a23644.ckpart",
+   "bytes": 4150,
+   "sha256": "bd04a335d21085ebe178cb70c08048963719004af82e05ab212375394e6f4afd",
+   "thumb": "thumbs/9be6a4a23644.webp"
+  },
+  {
+   "id": "4ffdfbb8f6ec",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/4ffdfbb8f6ec.ckpart",
+   "bytes": 4779,
+   "sha256": "7174fa7f9877b4bd53efa23fc8a7aed1bde896dff14bf6007a56a94ec52547f6",
+   "thumb": "thumbs/4ffdfbb8f6ec.webp"
+  },
+  {
+   "id": "5188ae9f34dd",
+   "title": "Hub base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/5188ae9f34dd.ckpart",
+   "bytes": 7072,
+   "sha256": "aa73b7407f79d56e8c1b2c6692577d80d2e6be37e58a20d4300238ac623b35ea",
+   "thumb": "thumbs/5188ae9f34dd.webp"
+  },
+  {
+   "id": "81e1fccd9d48",
+   "title": "Chamfered base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/81e1fccd9d48.ckpart",
+   "bytes": 2239,
+   "sha256": "eac72aa2dbfb7599502c87db710e55f86a1d4bf523dfd4ab1d0e25d4b53b434f",
+   "thumb": "thumbs/81e1fccd9d48.webp"
+  },
+  {
+   "id": "bc6a11b95f76",
+   "title": "Rim",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/bc6a11b95f76.ckpart",
+   "bytes": 4516,
+   "sha256": "8089fa5cbb78a5def1a274773e6a453df6ea7a1ca9598c58f316034fe15e446d",
+   "thumb": "thumbs/bc6a11b95f76.webp"
+  },
+  {
+   "id": "10904a561969",
+   "title": "Base ring",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/10904a561969.ckpart",
+   "bytes": 3655,
+   "sha256": "c4f16308ab8beff5424300ad498298f702f40cd0ea675d26877d1cb3c27779fd",
+   "thumb": "thumbs/10904a561969.webp"
+  },
+  {
+   "id": "17cbf9d3f92d",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/17cbf9d3f92d.ckpart",
+   "bytes": 4672,
+   "sha256": "40bb0d4018aa402caccf7efb0b87a7daa95d77c132fa0d9cf62e7979f20857a0",
+   "thumb": "thumbs/17cbf9d3f92d.webp"
+  },
+  {
+   "id": "1fbe2fb408d6",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/1fbe2fb408d6.ckpart",
+   "bytes": 19581,
+   "sha256": "44769759f9e90ba481aba3c3a7e4b5a70eeb178018a72a49c3b64a0acb3b75d4",
+   "thumb": "thumbs/1fbe2fb408d6.webp"
+  },
+  {
+   "id": "b362695b39a1",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/b362695b39a1.ckpart",
+   "bytes": 8574,
+   "sha256": "f9dc0cb7410fee4a33d2b759a539cf036c29fca8059b4ef3ae06eaaf8f7e531e",
+   "thumb": "thumbs/b362695b39a1.webp"
+  },
+  {
+   "id": "ba01b3fe6aaa",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/ba01b3fe6aaa.ckpart",
+   "bytes": 5468,
+   "sha256": "1d55830ab84eebbb0a2aafe8753cb83520ab9d136c958af440d38d3f1e4b5fa2",
+   "thumb": "thumbs/ba01b3fe6aaa.webp"
+  },
+  {
+   "id": "95be67bbf5a0",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/95be67bbf5a0.ckpart",
+   "bytes": 25886,
+   "sha256": "383fb42ab33b0487afb939d06ab0e2fb92603ff712f513c2f3be518548039cf8",
+   "thumb": "thumbs/95be67bbf5a0.webp"
+  },
+  {
+   "id": "4bd8aa8d998b",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/4bd8aa8d998b.ckpart",
+   "bytes": 11191,
+   "sha256": "4ef9af01fe394845c9fd20addc0fa20302b861bce8282fb9f021b763a012470c",
+   "thumb": "thumbs/4bd8aa8d998b.webp"
+  },
+  {
+   "id": "56a1c1c29b8c",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/56a1c1c29b8c.ckpart",
+   "bytes": 5770,
+   "sha256": "bdda6d5139d766ade80dbf2db8ccbfe28e1d900813932b3416aae019a3258326",
+   "thumb": "thumbs/56a1c1c29b8c.webp"
+  },
+  {
+   "id": "2c400473ae33",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/2c400473ae33.ckpart",
+   "bytes": 11235,
+   "sha256": "c4e5e0b8e0ccc4806f74136a3bc7a9b04b6699dd8adb2316d2f35170cbbe2c89",
+   "thumb": "thumbs/2c400473ae33.webp"
+  },
+  {
+   "id": "dc18d429aeb8",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/dc18d429aeb8.ckpart",
+   "bytes": 7593,
+   "sha256": "4d33184b4b8ff023c95245534e01ac50fa260c55251edb63db8aa05bd2b22d6b",
+   "thumb": "thumbs/dc18d429aeb8.webp"
+  },
+  {
+   "id": "0df015fe9c4e",
+   "title": "L-shaped base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/0df015fe9c4e.ckpart",
+   "bytes": 6894,
+   "sha256": "032401d9ac79601fec04d6b3c9fbd27def22b28ac91ce421a0510e193b8b73ec",
+   "thumb": "thumbs/0df015fe9c4e.webp"
+  },
+  {
+   "id": "77091b53d9c5",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/77091b53d9c5.ckpart",
+   "bytes": 15846,
+   "sha256": "adc0d92c8f19a88b6b2e0f69625fd747cebc7f0289a69833be7d39211892a24a",
+   "thumb": "thumbs/77091b53d9c5.webp"
+  },
+  {
+   "id": "cf5ecdb2b39f",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/cf5ecdb2b39f.ckpart",
+   "bytes": 12174,
+   "sha256": "ee7f1780e1910e60e58f5ec3072b36f69142690437c1f9d3f35087274cb7a0fb",
+   "thumb": "thumbs/cf5ecdb2b39f.webp"
+  },
+  {
+   "id": "96cef0060586",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/96cef0060586.ckpart",
+   "bytes": 12758,
+   "sha256": "50fd19e3ad0fc36bbb3227b04815283270755a107778fd9430ffa81c74c2c010",
+   "thumb": "thumbs/96cef0060586.webp"
+  },
+  {
+   "id": "bb9c5f5532eb",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/bb9c5f5532eb.ckpart",
+   "bytes": 5617,
+   "sha256": "67fb61e9d371d07d35de5cf85e6478166484f0d56dadfb8f9e48bf42b59c432d",
+   "thumb": "thumbs/bb9c5f5532eb.webp"
+  },
+  {
+   "id": "4442957dbf3a",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/4442957dbf3a.ckpart",
+   "bytes": 9167,
+   "sha256": "bf01e8514dd7411177d00574dc210a107c6fa3590478a21d40d741f8a18799b6",
+   "thumb": "thumbs/4442957dbf3a.webp"
+  },
+  {
+   "id": "2d45cb4bc053",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/2d45cb4bc053.ckpart",
+   "bytes": 4589,
+   "sha256": "cb71531faf3c7f7ef01e3d8a12b02aa6792f4a9181009bb06d9a839e9557884a",
+   "thumb": "thumbs/2d45cb4bc053.webp"
+  },
+  {
+   "id": "d3c42ebc58cd",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/d3c42ebc58cd.ckpart",
+   "bytes": 3137,
+   "sha256": "cb054de5ddd93b9fe80b1b78c499a8e85cfe3184a370abee55c8b10fc97d2834",
+   "thumb": "thumbs/d3c42ebc58cd.webp"
+  },
+  {
+   "id": "5857aeca0f26",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/5857aeca0f26.ckpart",
+   "bytes": 7177,
+   "sha256": "37da7a717dc2f54dfede34c4d11dc34d25954057dd897f307f8aa3508482dccb",
+   "thumb": "thumbs/5857aeca0f26.webp"
+  },
+  {
+   "id": "1342e5914311",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/1342e5914311.ckpart",
+   "bytes": 4154,
+   "sha256": "120864ec98c5981eaa156a0b465dd09e5505108d5e2c94cd57a1c2a160dafe60",
+   "thumb": "thumbs/1342e5914311.webp"
+  },
+  {
+   "id": "32e2db4f4aef",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/32e2db4f4aef.ckpart",
+   "bytes": 7873,
+   "sha256": "4d1643a90ddd7a0347e41ef14dd998a1f8c9c2c9c73cce923c7d0869afe61e81",
+   "thumb": "thumbs/32e2db4f4aef.webp"
+  },
+  {
+   "id": "29631abc7cd8",
+   "title": "Armbase",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/29631abc7cd8.ckpart",
+   "bytes": 9185,
+   "sha256": "1a197f8c1d73a0d5198b2b141e599bfa03eeda50e61d40530ec03c54b9b1d00b",
+   "thumb": "thumbs/29631abc7cd8.webp"
+  },
+  {
+   "id": "b2ff72e4717f",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/b2ff72e4717f.ckpart",
+   "bytes": 5232,
+   "sha256": "be4fdba5a90a5e2713fa8a3e45c7c20e7e21e64370ab7cac5db5c35f0c93d0f2",
+   "thumb": "thumbs/b2ff72e4717f.webp"
+  },
+  {
+   "id": "411514bac3ca",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/411514bac3ca.ckpart",
+   "bytes": 9603,
+   "sha256": "2382f4753158ad1a434b3c98b4d305bd4e4cc304d90ec2358afe0b78a11eff29",
+   "thumb": "thumbs/411514bac3ca.webp"
+  },
+  {
+   "id": "5a0283a5701c",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/5a0283a5701c.ckpart",
+   "bytes": 4313,
+   "sha256": "bb7095c6bacddf4391095144cb335cfb5752f65e26eb08b167b0020e70c25e3d",
+   "thumb": "thumbs/5a0283a5701c.webp"
+  },
+  {
+   "id": "37f2a609e5e3",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/37f2a609e5e3.ckpart",
+   "bytes": 6091,
+   "sha256": "dd68c78cdad7eca1aa5bee7d538697a7803a6c3cb82dc48bd807b5cca68e2218",
+   "thumb": "thumbs/37f2a609e5e3.webp"
+  },
+  {
+   "id": "5b197f510cc4",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/5b197f510cc4.ckpart",
+   "bytes": 5284,
+   "sha256": "4318425aa7fd4199d5d5fa5249ea39012c2324010a8b96f3ab2faacb02d3d200",
+   "thumb": "thumbs/5b197f510cc4.webp"
+  },
+  {
+   "id": "2c74100015ca",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/2c74100015ca.ckpart",
+   "bytes": 12924,
+   "sha256": "329de3cf48876ffc37152c6d6ed39c6e61d6fb9fe3e7cad110743e2ecbccbd0e",
+   "thumb": "thumbs/2c74100015ca.webp"
+  },
+  {
+   "id": "a249872f9279",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/a249872f9279.ckpart",
+   "bytes": 3959,
+   "sha256": "6a57a1a0382a2a0eedb3c4263807f48b506fd9d1e276d19a325a2113788deb1a",
+   "thumb": "thumbs/a249872f9279.webp"
+  },
+  {
+   "id": "602dd4785143",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/602dd4785143.ckpart",
+   "bytes": 4577,
+   "sha256": "b71b3b4378df35fd92f00580b8650919c77f5553daee45e2dfefa89c89dfb919",
+   "thumb": "thumbs/602dd4785143.webp"
+  },
+  {
+   "id": "6fa7d7b50a44",
+   "title": "Case",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/6fa7d7b50a44.ckpart",
+   "bytes": 10953,
+   "sha256": "4948cde32e64d9d1601bcc16398b1d868f7098c3c13c585c014aca2a8a8b76f7",
+   "thumb": "thumbs/6fa7d7b50a44.webp"
+  },
+  {
+   "id": "f6fd7de91235",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/f6fd7de91235.ckpart",
+   "bytes": 7980,
+   "sha256": "4f74a86379e6af6176a9ec12e25f75e07cf0cc38040f84937b9780ae023ee0d0",
+   "thumb": "thumbs/f6fd7de91235.webp"
+  },
+  {
+   "id": "ca43f97ea09a",
+   "title": "Frame",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/ca43f97ea09a.ckpart",
+   "bytes": 8345,
+   "sha256": "e3271e42019ca5ebc95355fd62b9448da1a642cfb2317a891fe5ea9da8a30d89",
+   "thumb": "thumbs/ca43f97ea09a.webp"
+  },
+  {
+   "id": "e16c92831665",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/e16c92831665.ckpart",
+   "bytes": 7150,
+   "sha256": "0b50800da22df1b22c02cfa45c96c76aac13f37cfe2ef92366aebfb4facb8b5d",
+   "thumb": "thumbs/e16c92831665.webp"
+  },
+  {
+   "id": "855a545058de",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/855a545058de.ckpart",
+   "bytes": 3671,
+   "sha256": "42816ea0926368582e780f8301474b8c5942373651a59912103fd70f57d6c1e3",
+   "thumb": "thumbs/855a545058de.webp"
+  },
+  {
+   "id": "717cb5ce3486",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/717cb5ce3486.ckpart",
+   "bytes": 7594,
+   "sha256": "1bb654507ec3671685113df09a5a5fc031d4a43e19968d7486edf3abeccbbac5",
+   "thumb": "thumbs/717cb5ce3486.webp"
+  },
+  {
+   "id": "868f079fbe0a",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/868f079fbe0a.ckpart",
+   "bytes": 12554,
+   "sha256": "7b9a4e7e1861e4727751ffa7fece3d04a8889cd6ac2e9fc52459f2e22e860015",
+   "thumb": "thumbs/868f079fbe0a.webp"
+  },
+  {
+   "id": "aec363e52658",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/aec363e52658.ckpart",
+   "bytes": 4806,
+   "sha256": "f4c02e56770d46e97a7edc97ae87f2ae144c21931181d8e89aa5b48f6a7784b2",
+   "thumb": "thumbs/aec363e52658.webp"
+  },
+  {
+   "id": "2339035d8293",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/2339035d8293.ckpart",
+   "bytes": 20282,
+   "sha256": "df71bc363da3aa423f483336b54ae0692bbb36b902a0b33b14a986e954b75e1f",
+   "thumb": "thumbs/2339035d8293.webp"
+  },
+  {
+   "id": "4400d8a36440",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/4400d8a36440.ckpart",
+   "bytes": 4855,
+   "sha256": "c300253aeaa2eb87c716c7a3f693c4a7a2d76c99d582dab3e767e0a5382be970",
+   "thumb": "thumbs/4400d8a36440.webp"
+  },
+  {
+   "id": "d0130e2d51ef",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/d0130e2d51ef.ckpart",
+   "bytes": 4864,
+   "sha256": "599331e540dffe6101831278570fef82165a92466454efdcb1fb526cebd0ff5a",
+   "thumb": "thumbs/d0130e2d51ef.webp"
+  },
+  {
+   "id": "258e8df0c74b",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/258e8df0c74b.ckpart",
+   "bytes": 8877,
+   "sha256": "1a03934013438fbd2ada58dd258085208c7d555e006dc2eda99ee956a80f3130",
+   "thumb": "thumbs/258e8df0c74b.webp"
+  },
+  {
+   "id": "40f36256d84c",
+   "title": "Base",
+   "category": "bases",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/40f36256d84c.ckpart",
+   "bytes": 6061,
+   "sha256": "a1c8b02c828465867e9deb62b6c5eea5380a31147d4372d8a787a2370fa7f3c1",
+   "thumb": "thumbs/40f36256d84c.webp"
+  },
+  {
+   "id": "69a4de39cc9f",
+   "title": "Block",
+   "category": "blocks",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/69a4de39cc9f.ckpart",
+   "bytes": 13984,
+   "sha256": "56de9e29b49e7d2f7571faa048b6707b58ae69a579ac82818f3e82a6b2a0bceb",
+   "thumb": "thumbs/69a4de39cc9f.webp"
+  },
+  {
+   "id": "367f6a6cc390",
+   "title": "Outer block",
+   "category": "blocks",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/367f6a6cc390.ckpart",
+   "bytes": 4784,
+   "sha256": "ba1b1baf734b5f0276d3794506d83e0641d16649797ba231ea67230a1f34a133",
+   "thumb": "thumbs/367f6a6cc390.webp"
+  },
+  {
+   "id": "1a16af2b5b9f",
+   "title": "Block",
+   "category": "blocks",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/1a16af2b5b9f.ckpart",
+   "bytes": 3722,
+   "sha256": "c18a0df1d22a6c62344a2d85261b73e9b902b7a98f1fdf9ad45b0d6f05701863",
+   "thumb": "thumbs/1a16af2b5b9f.webp"
+  },
+  {
+   "id": "8ea8305b09f9",
+   "title": "Steppedblock base",
+   "category": "blocks",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/8ea8305b09f9.ckpart",
+   "bytes": 3310,
+   "sha256": "2155cd3d8451da285cf5ebd4063b56ab44ff3dacb08ec003558ee20ea91edd3b",
+   "thumb": "thumbs/8ea8305b09f9.webp"
+  },
+  {
+   "id": "ef780af543db",
+   "title": "Magnesiumblock",
+   "category": "blocks",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/ef780af543db.ckpart",
+   "bytes": 12912,
+   "sha256": "45cee14f92a8067528910d98bd132c3c2d50f8ea780d20c6d00075122ee2367b",
+   "thumb": "thumbs/ef780af543db.webp"
+  },
+  {
+   "id": "0159f4250652",
+   "title": "Block",
+   "category": "blocks",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/0159f4250652.ckpart",
+   "bytes": 2965,
+   "sha256": "01ecb0a78348142f3358b277e0ab9c6aa877e078138ca3844ebe9d9748bf498b",
+   "thumb": "thumbs/0159f4250652.webp"
+  },
+  {
+   "id": "dea5003e966a",
+   "title": "Block",
+   "category": "blocks",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/dea5003e966a.ckpart",
+   "bytes": 4040,
+   "sha256": "76c3118190e6bb1463ecc1ec9b102eef33be60d93e8a9f2973154a0bcc1c12b7",
+   "thumb": "thumbs/dea5003e966a.webp"
+  },
+  {
+   "id": "d3742e22c3a4",
+   "title": "Parametricblock",
+   "category": "blocks",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/d3742e22c3a4.ckpart",
+   "bytes": 5872,
+   "sha256": "ff3f88d74e7fe292a02727f5265bd5cc1a6bc9a4efb7c9e5d939b11f534577d4",
+   "thumb": "thumbs/d3742e22c3a4.webp"
+  },
+  {
+   "id": "0c892d1b1488",
+   "title": "Annular block",
+   "category": "blocks",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/0c892d1b1488.ckpart",
+   "bytes": 7016,
+   "sha256": "f724dd98d3820345790fad5bf2ecf8d72414576e58d3d832ea9c11f70354ae57",
+   "thumb": "thumbs/0c892d1b1488.webp"
+  },
+  {
+   "id": "ffe017ac819f",
+   "title": "Baseblock",
+   "category": "blocks",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/ffe017ac819f.ckpart",
+   "bytes": 6320,
+   "sha256": "2998c2901531209f8899288ec57e63e0d55f80d86bd6387c24160aa531656d45",
+   "thumb": "thumbs/ffe017ac819f.webp"
+  },
+  {
+   "id": "0084243bec6c",
+   "title": "Panel",
+   "category": "bosses",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/0084243bec6c.ckpart",
+   "bytes": 8029,
+   "sha256": "298af43572d5e5cfea6bb62840a1086d7b7e9bea8de94fa03bcdd1aea2917df8",
+   "thumb": "thumbs/0084243bec6c.webp"
+  },
+  {
+   "id": "58c14ee65585",
+   "title": "Spacer",
+   "category": "bosses",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/58c14ee65585.ckpart",
+   "bytes": 10380,
+   "sha256": "f599742497dd6e379d9c42828c9fef49347cc2fb116445093f07c001a80a086a",
+   "thumb": "thumbs/58c14ee65585.webp"
+  },
+  {
+   "id": "b01c833bee91",
+   "title": "Part",
+   "category": "bosses",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/b01c833bee91.ckpart",
+   "bytes": 7868,
+   "sha256": "88b0835260007613d4bf2d2503fc7062dcc26cead93a1915e869219f813a29fe",
+   "thumb": "thumbs/b01c833bee91.webp"
+  },
+  {
+   "id": "59ad1a403c1a",
+   "title": "Pulley body",
+   "category": "bosses",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/59ad1a403c1a.ckpart",
+   "bytes": 10710,
+   "sha256": "f93bfe5cc10956551749f155f4c43d9263feeb209e0e8108345c927afb6f4a24",
+   "thumb": "thumbs/59ad1a403c1a.webp"
+  },
+  {
+   "id": "d2005735fb9e",
+   "title": "Main body",
+   "category": "bosses",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/d2005735fb9e.ckpart",
+   "bytes": 4605,
+   "sha256": "4358d519d797c78b372f5cc4acab61627d498d8cf3668e22ddcfe3bc88352ecf",
+   "thumb": "thumbs/d2005735fb9e.webp"
+  },
+  {
+   "id": "191c0b43299b",
+   "title": "Body",
+   "category": "bosses",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/191c0b43299b.ckpart",
+   "bytes": 21902,
+   "sha256": "1f0e278b4bf822aae879b83753246550f51992733d9aa99ac8d0373bfa8def71",
+   "thumb": "thumbs/191c0b43299b.webp"
+  },
+  {
+   "id": "7d3c3b6c3186",
+   "title": "Boss",
+   "category": "bosses",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/7d3c3b6c3186.ckpart",
+   "bytes": 2072,
+   "sha256": "2f21ebf38fc0127154569102844faf2ccd4db8c08be06e37e08dfe6a94b23238",
+   "thumb": "thumbs/7d3c3b6c3186.webp"
+  },
+  {
+   "id": "8189d9dff927",
+   "title": "Cap",
+   "category": "bosses",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/8189d9dff927.ckpart",
+   "bytes": 7476,
+   "sha256": "c4c682348c40d85c53163ca2b71d7525976e37b33c06a70d8f7b3102da09f560",
+   "thumb": "thumbs/8189d9dff927.webp"
+  },
+  {
+   "id": "119f2359b4d4",
+   "title": "Case",
+   "category": "bosses",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/119f2359b4d4.ckpart",
+   "bytes": 8448,
+   "sha256": "45b38a8aebd0e7625c9e5e3e2a64cce7e42c0cd6f2290b09c97dfa158df886c0",
+   "thumb": "thumbs/119f2359b4d4.webp"
+  },
+  {
+   "id": "ac25188a9957",
+   "title": "Panel",
+   "category": "bosses",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/ac25188a9957.ckpart",
+   "bytes": 8405,
+   "sha256": "d6cf2d479cbd598a782a6070c2b866a1fb003e94ba83226d58105dbc85580aae",
+   "thumb": "thumbs/ac25188a9957.webp"
+  },
+  {
+   "id": "fe7eab7509b6",
+   "title": "Core",
+   "category": "bosses",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/fe7eab7509b6.ckpart",
+   "bytes": 7278,
+   "sha256": "e4c375fde137302d94e79ca5cb8217dfd16f82159ee7645ed351eb639377ae03",
+   "thumb": "thumbs/fe7eab7509b6.webp"
+  },
+  {
+   "id": "99fa7635aab0",
+   "title": "Cap",
+   "category": "bosses",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/99fa7635aab0.ckpart",
+   "bytes": 10213,
+   "sha256": "a67d932f575d8e363eb03fe314ec4f66adcba841beba1fe3571bf1a767993347",
+   "thumb": "thumbs/99fa7635aab0.webp"
+  },
+  {
+   "id": "b87289a303c4",
+   "title": "Parametric stepped part",
+   "category": "bosses",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/b87289a303c4.ckpart",
+   "bytes": 10335,
+   "sha256": "20fc560ecdf290a4175cade8ce570c3127c1f700f968f43885159fec6ef9bc31",
+   "thumb": "thumbs/b87289a303c4.webp"
+  },
+  {
+   "id": "46bd0fb086ac",
+   "title": "Enclosure",
+   "category": "bosses",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/46bd0fb086ac.ckpart",
+   "bytes": 16778,
+   "sha256": "b4da53923019e6e39d12193f3b0fcd4389177b5dca9cd11ccf7adbef2d81dc0e",
+   "thumb": "thumbs/46bd0fb086ac.webp"
+  },
+  {
+   "id": "9bf2e8aeb6df",
+   "title": "Carrier",
+   "category": "bosses",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/9bf2e8aeb6df.ckpart",
+   "bytes": 6132,
+   "sha256": "f00bd6c65c2524fb332d473dede4dbac511995e91f7fc06220eed37fcf836fe8",
+   "thumb": "thumbs/9bf2e8aeb6df.webp"
+  },
+  {
+   "id": "1f48097680de",
+   "title": "Body",
+   "category": "bosses",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/1f48097680de.ckpart",
+   "bytes": 6315,
+   "sha256": "817ee6913faef65865ef4f7c525ea67f63cbcc9276de5b450704da5640e03959",
+   "thumb": "thumbs/1f48097680de.webp"
+  },
+  {
+   "id": "cbc4c387a01e",
+   "title": "Result",
+   "category": "bosses",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/cbc4c387a01e.ckpart",
+   "bytes": 26213,
+   "sha256": "11adf03e8606e33d9badf48b37b1e69984561736cf43c7b23354a902388ae7a4",
+   "thumb": "thumbs/cbc4c387a01e.webp"
+  },
+  {
+   "id": "1b5e84c41ed4",
+   "title": "Part",
+   "category": "bosses",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/1b5e84c41ed4.ckpart",
+   "bytes": 5727,
+   "sha256": "a804837022e7b2de75e2f2421018be21465a07599d34e616abb5b12dc3a4b2ee",
+   "thumb": "thumbs/1b5e84c41ed4.webp"
+  },
+  {
+   "id": "e32ab49bf7bc",
+   "title": "Bracket",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/e32ab49bf7bc.ckpart",
+   "bytes": 3202,
+   "sha256": "13be3725af283b5ebc100f04d2a4408a11b7fb2bc14670875b3f26a3fcef9b96",
+   "thumb": "thumbs/e32ab49bf7bc.webp"
+  },
+  {
+   "id": "e7bcb0c7353f",
+   "title": "Body",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/e7bcb0c7353f.ckpart",
+   "bytes": 6118,
+   "sha256": "8111a16e3e09a913a7ae87cc7fcc9192cfe6d8cf2eed975350bdef1da50cc603",
+   "thumb": "thumbs/e7bcb0c7353f.webp"
+  },
+  {
+   "id": "6b9feddcbcd1",
+   "title": "Bracket",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/6b9feddcbcd1.ckpart",
+   "bytes": 7701,
+   "sha256": "17ecc61cbac7fcc281377a5f9f0fa2e9556060f78510d3775c140f1df007b4ea",
+   "thumb": "thumbs/6b9feddcbcd1.webp"
+  },
+  {
+   "id": "4ce3dbdbb31e",
+   "title": "Bracket",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/4ce3dbdbb31e.ckpart",
+   "bytes": 4925,
+   "sha256": "4b6d794d5363ff5d80778d53e4069251096f64bded1c983026076af38b460ece",
+   "thumb": "thumbs/4ce3dbdbb31e.webp"
+  },
+  {
+   "id": "fbd6369da731",
+   "title": "Outer wall",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/fbd6369da731.ckpart",
+   "bytes": 13464,
+   "sha256": "a6681efa226be0e41495dd7d820371a8be84c2cc001daeac52c3fe4a198deb57",
+   "thumb": "thumbs/fbd6369da731.webp"
+  },
+  {
+   "id": "5e6b2ce69be7",
+   "title": "Bracket",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/5e6b2ce69be7.ckpart",
+   "bytes": 4520,
+   "sha256": "7797fdb8495e64b0ffc52c5a2a9d7988f4060e66f0c1f5d80b3accb56c9e8576",
+   "thumb": "thumbs/5e6b2ce69be7.webp"
+  },
+  {
+   "id": "010b849f85f9",
+   "title": "Parametric part",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/010b849f85f9.ckpart",
+   "bytes": 10642,
+   "sha256": "6f2d62dce1ac7f02eff3e0454d64eb39ea1c7a6ce12f5238e28424cfcf407d92",
+   "thumb": "thumbs/010b849f85f9.webp"
+  },
+  {
+   "id": "e332851b67fb",
+   "title": "Panel",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/e332851b67fb.ckpart",
+   "bytes": 11439,
+   "sha256": "296fef92062296ea5d3ef65855e31d5ff0c0ad45d28be228e803bae9bfab36a5",
+   "thumb": "thumbs/e332851b67fb.webp"
+  },
+  {
+   "id": "43d1309e93b7",
+   "title": "Ring",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/43d1309e93b7.ckpart",
+   "bytes": 26147,
+   "sha256": "2cf5f73eb208c4936b5ad89d2c9fc6008a9a1260e6d1daed98d73a368568f944",
+   "thumb": "thumbs/43d1309e93b7.webp"
+  },
+  {
+   "id": "a43f31542853",
+   "title": "Bracket",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/a43f31542853.ckpart",
+   "bytes": 6048,
+   "sha256": "010ac8e93d16b804bb78241161dfdb7eeb6e42e69d1bfa898f4ffff4f83b4eeb",
+   "thumb": "thumbs/a43f31542853.webp"
+  },
+  {
+   "id": "52c702fb05cf",
+   "title": "Bracket",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/52c702fb05cf.ckpart",
+   "bytes": 5330,
+   "sha256": "c8e0bf44bc7d9a4d1291a26b0867c9c05c92d0fcd66463c75e48a60fba4a4cc4",
+   "thumb": "thumbs/52c702fb05cf.webp"
+  },
+  {
+   "id": "b737db9071bb",
+   "title": "Bracket",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/b737db9071bb.ckpart",
+   "bytes": 16874,
+   "sha256": "4ab76ad1d27bd4000d78a80989a2388d8039d3e8d615ab7df6c4b5408b0a69d6",
+   "thumb": "thumbs/b737db9071bb.webp"
+  },
+  {
+   "id": "775f672c2316",
+   "title": "Arm",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/775f672c2316.ckpart",
+   "bytes": 7900,
+   "sha256": "22778f248e882d6af9bec780bf4c7a7c228842f290b7dfeaa58a5c88c55016d6",
+   "thumb": "thumbs/775f672c2316.webp"
+  },
+  {
+   "id": "76c583b9796b",
+   "title": "Base plate",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/76c583b9796b.ckpart",
+   "bytes": 18114,
+   "sha256": "69484fb48f7274c58add4a12bda53af5220df63e0874d26d2f70e2c1e3a55926",
+   "thumb": "thumbs/76c583b9796b.webp"
+  },
+  {
+   "id": "b01eb645db29",
+   "title": "Part",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/b01eb645db29.ckpart",
+   "bytes": 5472,
+   "sha256": "63263fd07bba7001793e2f5d0b26550bf91fc15d9d58fd5d8e5ca94d4cda33d1",
+   "thumb": "thumbs/b01eb645db29.webp"
+  },
+  {
+   "id": "c39dd6fe7269",
+   "title": "Body",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/c39dd6fe7269.ckpart",
+   "bytes": 10164,
+   "sha256": "0a492164ed323dc896abcf09ca216b33e9bd8c0876a236691f602cfd60110e2a",
+   "thumb": "thumbs/c39dd6fe7269.webp"
+  },
+  {
+   "id": "e8b1986e9c34",
+   "title": "Enclosure",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/e8b1986e9c34.ckpart",
+   "bytes": 10236,
+   "sha256": "7073fe18d9afe3eac9538cd2ac11cf20100b1f3717f6848a5c930df02b1d3b6a",
+   "thumb": "thumbs/e8b1986e9c34.webp"
+  },
+  {
+   "id": "f97649b49c7d",
+   "title": "Part",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/f97649b49c7d.ckpart",
+   "bytes": 5754,
+   "sha256": "8813b7b98858e7f47f12b1e6b802279d6008505be9b02af32c323cd23b0cc48f",
+   "thumb": "thumbs/f97649b49c7d.webp"
+  },
+  {
+   "id": "6dc7b3955077",
+   "title": "Body",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/6dc7b3955077.ckpart",
+   "bytes": 7179,
+   "sha256": "c34efe1e54044773a06f827d5a269304dffd5d070bf7f5f2e4a60bb4c96678ac",
+   "thumb": "thumbs/6dc7b3955077.webp"
+  },
+  {
+   "id": "b168ede302cb",
+   "title": "Result",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/b168ede302cb.ckpart",
+   "bytes": 5510,
+   "sha256": "895dd166b77ae75e868091ee3c12b384722fd390d0b3501ddfcc6ecb9def2506",
+   "thumb": "thumbs/b168ede302cb.webp"
+  },
+  {
+   "id": "435c222aa129",
+   "title": "Panel",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/435c222aa129.ckpart",
+   "bytes": 7030,
+   "sha256": "a21451589dda6b2f5047057fa436a80885dc62a322eeb01c75ad0052f2d405c7",
+   "thumb": "thumbs/435c222aa129.webp"
+  },
+  {
+   "id": "1c7ec54d174d",
+   "title": "Body",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/1c7ec54d174d.ckpart",
+   "bytes": 6562,
+   "sha256": "0f56e3bc4b2c0514e23879beed5845961bfb7ffd9878ae59f1c56f6cdd5a2f1a",
+   "thumb": "thumbs/1c7ec54d174d.webp"
+  },
+  {
+   "id": "2da71372fed3",
+   "title": "Bracket",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/2da71372fed3.ckpart",
+   "bytes": 8850,
+   "sha256": "afffe6498f1baab41bb1a7f5bbea10d7543680092a5cc028e24cab8424894134",
+   "thumb": "thumbs/2da71372fed3.webp"
+  },
+  {
+   "id": "3816323f03b7",
+   "title": "Bracket",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/3816323f03b7.ckpart",
+   "bytes": 4049,
+   "sha256": "8be9dc0dc9b5ad7a2aad4e945777057f9af7b7fd32604232409f95c136ba627a",
+   "thumb": "thumbs/3816323f03b7.webp"
+  },
+  {
+   "id": "1d50768601bc",
+   "title": "Guard",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/1d50768601bc.ckpart",
+   "bytes": 12566,
+   "sha256": "5a3a5f4a4f7435cc4437140455363262c0994f7c93f6ae050f711b5672801e85",
+   "thumb": "thumbs/1d50768601bc.webp"
+  },
+  {
+   "id": "618ac5477b7b",
+   "title": "Jaw",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/618ac5477b7b.ckpart",
+   "bytes": 12874,
+   "sha256": "8d9d042658f53d97bb47ce2cad596d8f87ccefad096b47fad00a9783434e64cf",
+   "thumb": "thumbs/618ac5477b7b.webp"
+  },
+  {
+   "id": "fd570815765a",
+   "title": "Bracket",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/fd570815765a.ckpart",
+   "bytes": 15771,
+   "sha256": "60fa4abc40dd48e8a2df4120bf934c88be75f23056981f9267fb36b509202dc3",
+   "thumb": "thumbs/fd570815765a.webp"
+  },
+  {
+   "id": "69d616db9c34",
+   "title": "Upper annulus",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/69d616db9c34.ckpart",
+   "bytes": 7698,
+   "sha256": "2f0b174db400d6a798a673cc1bb3ca8e4c42fa83d3f2237d1180e70dd1eea270",
+   "thumb": "thumbs/69d616db9c34.webp"
+  },
+  {
+   "id": "d8a434b13971",
+   "title": "Enclosure assembly",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/d8a434b13971.ckpart",
+   "bytes": 10756,
+   "sha256": "fb82a6e3497b8d09e8f12b3d321613486973690bd317a967bb6f278243bbe83a",
+   "thumb": "thumbs/d8a434b13971.webp"
+  },
+  {
+   "id": "9afe32f8bca5",
+   "title": "Bracket",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/9afe32f8bca5.ckpart",
+   "bytes": 9578,
+   "sha256": "da62db8232eaf20491a9737203a518bdb03eac158b90d7ea7cb11cfe77368782",
+   "thumb": "thumbs/9afe32f8bca5.webp"
+  },
+  {
+   "id": "ed078dee2223",
+   "title": "Bracket",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/ed078dee2223.ckpart",
+   "bytes": 2846,
+   "sha256": "b2bec664cb61bce66916305b6b28557b6d1a23c288c0cbf575a92f14d425d129",
+   "thumb": "thumbs/ed078dee2223.webp"
+  },
+  {
+   "id": "bb299bb3fa95",
+   "title": "Bracket",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/bb299bb3fa95.ckpart",
+   "bytes": 6223,
+   "sha256": "01862c18101abf31a589de922168c91d12ac7ec1e82a01fc13a8d5cbfbc7b4a9",
+   "thumb": "thumbs/bb299bb3fa95.webp"
+  },
+  {
+   "id": "132a5e7232ef",
+   "title": "Wallbracket",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/132a5e7232ef.ckpart",
+   "bytes": 4547,
+   "sha256": "0cb96b12be4816378cfe4d9e4f235a55e0c57662283110b3540e41fe9ec0b387",
+   "thumb": "thumbs/132a5e7232ef.webp"
+  },
+  {
+   "id": "c544696add81",
+   "title": "Shieldpanel",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/c544696add81.ckpart",
+   "bytes": 10467,
+   "sha256": "a4a43d3ca5ba855ca02c58525ccaaff13be5ae607dc47aa5b98343eb0a0a5bad",
+   "thumb": "thumbs/c544696add81.webp"
+  },
+  {
+   "id": "d169d04d177f",
+   "title": "Part",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/d169d04d177f.ckpart",
+   "bytes": 6048,
+   "sha256": "db8fc95d56bb210a350afa2c133e73c873bdf7917a06aa021691d3ee31adfd42",
+   "thumb": "thumbs/d169d04d177f.webp"
+  },
+  {
+   "id": "a8d7ce2323fe",
+   "title": "Lbracketsolid",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/a8d7ce2323fe.ckpart",
+   "bytes": 3361,
+   "sha256": "ca9e8fdca85e39e1c08738f1a15ea5c23e27e6dfaf590aa7ebfd9c474783b83b",
+   "thumb": "thumbs/a8d7ce2323fe.webp"
+  },
+  {
+   "id": "8130b78edbc3",
+   "title": "Bracket",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/8130b78edbc3.ckpart",
+   "bytes": 15811,
+   "sha256": "3df73639c6ff439fb1130fdcdf2abf6f689bdecbffce59e05cf259e9400aac6b",
+   "thumb": "thumbs/8130b78edbc3.webp"
+  },
+  {
+   "id": "0ba7a4ea8550",
+   "title": "Assembly",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/0ba7a4ea8550.ckpart",
+   "bytes": 10659,
+   "sha256": "214501d4d5dd36b10110b4462d605d7063ed159e69a1dae4bf2856f5b3dedaf2",
+   "thumb": "thumbs/0ba7a4ea8550.webp"
+  },
+  {
+   "id": "3f2703346356",
+   "title": "Part",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/3f2703346356.ckpart",
+   "bytes": 21331,
+   "sha256": "87dc6d3b29d6e293f0c0a41cad00170a3ab9f39b95807bdd07be4976e3332475",
+   "thumb": "thumbs/3f2703346356.webp"
+  },
+  {
+   "id": "673b28341735",
+   "title": "Arm",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/673b28341735.ckpart",
+   "bytes": 8237,
+   "sha256": "ab2a88c7d8828a1f211ea5381b0072ece161a6f3dcd6cd5a82accf87e1d2866e",
+   "thumb": "thumbs/673b28341735.webp"
+  },
+  {
+   "id": "c3371324ae86",
+   "title": "Bracket",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/c3371324ae86.ckpart",
+   "bytes": 5774,
+   "sha256": "0d55b954b4e6bd62d1fb74ec18aa2da271ca72e97db34c202f6297bedb1415ad",
+   "thumb": "thumbs/c3371324ae86.webp"
+  },
+  {
+   "id": "64bc148c95f4",
+   "title": "Outer",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/64bc148c95f4.ckpart",
+   "bytes": 5375,
+   "sha256": "656b3a207be164e2c120c31acfbd0ece540b43c855900bc0648a7bb8d6220ca8",
+   "thumb": "thumbs/64bc148c95f4.webp"
+  },
+  {
+   "id": "aeb7872daec1",
+   "title": "Lbracket",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/aeb7872daec1.ckpart",
+   "bytes": 4158,
+   "sha256": "7ed541cc0d03de3308e24f1362e45ef9d59c27c9ed20e98d815ac39ec375e7c7",
+   "thumb": "thumbs/aeb7872daec1.webp"
+  },
+  {
+   "id": "1673fcd18f4b",
+   "title": "Body",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/1673fcd18f4b.ckpart",
+   "bytes": 5173,
+   "sha256": "e781e3c61ac8e83fc189126e6db3de705070f1e190f963a310b121bb327d691d",
+   "thumb": "thumbs/1673fcd18f4b.webp"
+  },
+  {
+   "id": "64cd713b456d",
+   "title": "Bracket",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/64cd713b456d.ckpart",
+   "bytes": 13975,
+   "sha256": "ac45835c916baf656161d9c7cbc4a1d1ef3a82ad083916eb734bdee993603b3c",
+   "thumb": "thumbs/64cd713b456d.webp"
+  },
+  {
+   "id": "d77e15e760c8",
+   "title": "Result",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/d77e15e760c8.ckpart",
+   "bytes": 3583,
+   "sha256": "5e18cf86fb43f0e75d52833d4a2eeb3d6b261643bc9400c787e4d355dbc704cc",
+   "thumb": "thumbs/d77e15e760c8.webp"
+  },
+  {
+   "id": "3249c40017db",
+   "title": "Lever",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/3249c40017db.ckpart",
+   "bytes": 8187,
+   "sha256": "bdd76b6be079a13bd4e554a38057d1120a541f6aa7089c68ad4c3eaaa4d6d685",
+   "thumb": "thumbs/3249c40017db.webp"
+  },
+  {
+   "id": "12b415254eed",
+   "title": "Batterymonitorenclosure",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/12b415254eed.ckpart",
+   "bytes": 10461,
+   "sha256": "7331e8b564856e0d02d051714a98837b0bd1fd873b03a9c666626d4155011e55",
+   "thumb": "thumbs/12b415254eed.webp"
+  },
+  {
+   "id": "b0cbcaee5889",
+   "title": "Trough",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/b0cbcaee5889.ckpart",
+   "bytes": 6480,
+   "sha256": "465b241e8d97cff2a12ef6d539c53b463ad4643fdcd678839c0d323099c5eaee",
+   "thumb": "thumbs/b0cbcaee5889.webp"
+  },
+  {
+   "id": "7a818567f012",
+   "title": "Result",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/7a818567f012.ckpart",
+   "bytes": 6447,
+   "sha256": "4c83bc3d5681b6d700c82bf2522472ff875353fff01815271713e89662e86d94",
+   "thumb": "thumbs/7a818567f012.webp"
+  },
+  {
+   "id": "4186578e4d11",
+   "title": "Lever",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/4186578e4d11.ckpart",
+   "bytes": 10189,
+   "sha256": "bda2c9905c96779d2267859b59e8ff123a7239eeeac32551d5fd6621b8be7b34",
+   "thumb": "thumbs/4186578e4d11.webp"
+  },
+  {
+   "id": "0fc9dcfa440f",
+   "title": "Wipermotorbracket",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/0fc9dcfa440f.ckpart",
+   "bytes": 14978,
+   "sha256": "66152bd27606bd38ca16a709cf7489270ca909d0f74103add5fa02462fcd4860",
+   "thumb": "thumbs/0fc9dcfa440f.webp"
+  },
+  {
+   "id": "e5cff65f3c19",
+   "title": "Bracket",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/e5cff65f3c19.ckpart",
+   "bytes": 4715,
+   "sha256": "1a169cda9891a0b825e1d3d12d1df51fd2d19be70718aebb12447f1ee657f8b2",
+   "thumb": "thumbs/e5cff65f3c19.webp"
+  },
+  {
+   "id": "5dce1f3ca392",
+   "title": "Bracket",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/5dce1f3ca392.ckpart",
+   "bytes": 3169,
+   "sha256": "02ecf63214838aae8fcff54f2fdf0dbeb2ea385410a5ab712c01d49af038689e",
+   "thumb": "thumbs/5dce1f3ca392.webp"
+  },
+  {
+   "id": "ec4f6ea14337",
+   "title": "Jaw",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/ec4f6ea14337.ckpart",
+   "bytes": 9507,
+   "sha256": "d8cc411ff33c6dddfa70c0fce3ca7956b8fe67117c3901e5224333bdb979c295",
+   "thumb": "thumbs/ec4f6ea14337.webp"
+  },
+  {
+   "id": "8360af4d56bd",
+   "title": "Result",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/8360af4d56bd.ckpart",
+   "bytes": 13084,
+   "sha256": "716fb502da4dbb9396fac3d714a5ab1481177f61293c095b0b1b90ffdcb00e72",
+   "thumb": "thumbs/8360af4d56bd.webp"
+  },
+  {
+   "id": "78e4fe64380c",
+   "title": "Socket",
+   "category": "brackets",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/78e4fe64380c.ckpart",
+   "bytes": 4835,
+   "sha256": "04996e5da30b36dc497cc527d317f229b78b1b98846dba59172d632400017852",
+   "thumb": "thumbs/78e4fe64380c.webp"
+  },
+  {
+   "id": "56f9b356f407",
+   "title": "Clip",
+   "category": "clips",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/56f9b356f407.ckpart",
+   "bytes": 4050,
+   "sha256": "bb2a2bc5de01d36015b03ffda9b361b735d830b68d9fc406a0c8c8a761141f3b",
+   "thumb": "thumbs/56f9b356f407.webp"
+  },
+  {
+   "id": "4ea9d7422586",
+   "title": "Wallmountclip",
+   "category": "clips",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/4ea9d7422586.ckpart",
+   "bytes": 7610,
+   "sha256": "2f7b1eecc111cc89ab11daf64108e4697126c4aaf45182b674a24b6ca654a931",
+   "thumb": "thumbs/4ea9d7422586.webp"
+  },
+  {
+   "id": "947675495f5f",
+   "title": "Base",
+   "category": "clips",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/947675495f5f.ckpart",
+   "bytes": 5942,
+   "sha256": "60e2a5196b8a22f774126bbfd0d5393c4cefe433e343533f920a221f986e262e",
+   "thumb": "thumbs/947675495f5f.webp"
+  },
+  {
+   "id": "5fac014634ef",
+   "title": "Base",
+   "category": "clips",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/5fac014634ef.ckpart",
+   "bytes": 4318,
+   "sha256": "a8e86834af6dcad45e2bf8a141b7bb1409027b53550e926d3c4321c5fae1a8c4",
+   "thumb": "thumbs/5fac014634ef.webp"
+  },
+  {
+   "id": "73d052855292",
+   "title": "Clip",
+   "category": "clips",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/73d052855292.ckpart",
+   "bytes": 2902,
+   "sha256": "769fbcbccf6390baee9da2900a5e5f2dc6b4e4755cb354b9306ae108fc537377",
+   "thumb": "thumbs/73d052855292.webp"
+  },
+  {
+   "id": "0fd1cdca4c32",
+   "title": "Clip",
+   "category": "clips",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/0fd1cdca4c32.ckpart",
+   "bytes": 2607,
+   "sha256": "f16a1de3d04cb7aff50bf8dc2c5c2ee25bf7ebd4cdcc12ea148aa5b663875069",
+   "thumb": "thumbs/0fd1cdca4c32.webp"
+  },
+  {
+   "id": "3838daa62bef",
+   "title": "Base",
+   "category": "clips",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/3838daa62bef.ckpart",
+   "bytes": 5326,
+   "sha256": "62084ed9de72589d15645a17496e03c5e1668e7d54793a4c870df57ca47de59f",
+   "thumb": "thumbs/3838daa62bef.webp"
+  },
+  {
+   "id": "b4099a42bdb3",
+   "title": "Shaft",
+   "category": "clips",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/b4099a42bdb3.ckpart",
+   "bytes": 6023,
+   "sha256": "dca38271a7b98bf377b7bbf1fd0185991870006e09925790290c931a6bcc490c",
+   "thumb": "thumbs/b4099a42bdb3.webp"
+  },
+  {
+   "id": "ed1fa6927610",
+   "title": "Clip",
+   "category": "clips",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/ed1fa6927610.ckpart",
+   "bytes": 4964,
+   "sha256": "2559a0e7b60157cca00f5717b4f7fdcfcd4c93beb74389ccc63ed89d77d82537",
+   "thumb": "thumbs/ed1fa6927610.webp"
+  },
+  {
+   "id": "5956206d977c",
+   "title": "Collar",
+   "category": "collars and bushings",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/5956206d977c.ckpart",
+   "bytes": 5136,
+   "sha256": "3626639b5b37709825d238a60c15ccf4b8c4f99f58002f398b9e9e45767e3d58",
+   "thumb": "thumbs/5956206d977c.webp"
+  },
+  {
+   "id": "a9083026d2a4",
+   "title": "Collar",
+   "category": "collars and bushings",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/a9083026d2a4.ckpart",
+   "bytes": 5986,
+   "sha256": "a8bfd17adf468e7597a0fd6aabc1dddd261e9dbc1de16a0e83f558ae71516c5e",
+   "thumb": "thumbs/a9083026d2a4.webp"
+  },
+  {
+   "id": "c6d7387a6773",
+   "title": "Collar",
+   "category": "collars and bushings",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/c6d7387a6773.ckpart",
+   "bytes": 3647,
+   "sha256": "9cbc27f1a44d8ff1133ecadc342bd527bd064cdb963f6e26107a779dc987d69f",
+   "thumb": "thumbs/c6d7387a6773.webp"
+  },
+  {
+   "id": "1a199ad39705",
+   "title": "Cover",
+   "category": "covers",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/1a199ad39705.ckpart",
+   "bytes": 28674,
+   "sha256": "a0b9d6b6bde4fe60a52f5c6bec960718ab432cced089d6ace89ab5b31c92f54e",
+   "thumb": "thumbs/1a199ad39705.webp"
+  },
+  {
+   "id": "9fa68f16f22b",
+   "title": "Cover",
+   "category": "covers",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/9fa68f16f22b.ckpart",
+   "bytes": 5284,
+   "sha256": "da1b6921dcf859144b52083249795a40c8ec032a5c61685ee2facb01f06cd77d",
+   "thumb": "thumbs/9fa68f16f22b.webp"
+  },
+  {
+   "id": "f14691edd219",
+   "title": "Cover",
+   "category": "covers",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/f14691edd219.ckpart",
+   "bytes": 4750,
+   "sha256": "f6a3812005867239641319172a5f8cd74d4da12c406e3d4f607c20c5336b9f37",
+   "thumb": "thumbs/f14691edd219.webp"
+  },
+  {
+   "id": "b80aa0ebd85d",
+   "title": "Fuelpumpcover",
+   "category": "covers",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/b80aa0ebd85d.ckpart",
+   "bytes": 7248,
+   "sha256": "b73318a942ead6e28c8f94752df9ebe72f3a6bf8f42511edab40f5de1ad03be5",
+   "thumb": "thumbs/b80aa0ebd85d.webp"
+  },
+  {
+   "id": "c97bccd48e9e",
+   "title": "Solid",
+   "category": "covers",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/c97bccd48e9e.ckpart",
+   "bytes": 3435,
+   "sha256": "ca18d077445304d4a207f655e4300d9ddc29ed4f15ee8eed74df579331a65485",
+   "thumb": "thumbs/c97bccd48e9e.webp"
+  },
+  {
+   "id": "7ed5de224bcd",
+   "title": "Cover",
+   "category": "covers",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/7ed5de224bcd.ckpart",
+   "bytes": 7796,
+   "sha256": "a90470cc0e9cd5f9b03eedf6d1c075461395e93365924d407dde118932a143d9",
+   "thumb": "thumbs/7ed5de224bcd.webp"
+  },
+  {
+   "id": "2733a6853a77",
+   "title": "Sensor cover",
+   "category": "covers",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/2733a6853a77.ckpart",
+   "bytes": 6486,
+   "sha256": "ec2f116e72f8c98ea578478cf51c58d28f4cd58370cdcdfa225ae0a464451ba3",
+   "thumb": "thumbs/2733a6853a77.webp"
+  },
+  {
+   "id": "a724838ecb40",
+   "title": "Base",
+   "category": "covers",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/a724838ecb40.ckpart",
+   "bytes": 5286,
+   "sha256": "3bdd63c3bf58ea1cb603242119b5444ed8d25a16e5c4b05061239b84573013f2",
+   "thumb": "thumbs/a724838ecb40.webp"
+  },
+  {
+   "id": "e4c48fa02086",
+   "title": "Combinedsolid",
+   "category": "covers",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/e4c48fa02086.ckpart",
+   "bytes": 9392,
+   "sha256": "190a727a20dd7cec898f406291e07a900b5df66497506282c2e01f08a20043db",
+   "thumb": "thumbs/e4c48fa02086.webp"
+  },
+  {
+   "id": "8dca002414ed",
+   "title": "Hub",
+   "category": "discs",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/8dca002414ed.ckpart",
+   "bytes": 5126,
+   "sha256": "bf1b0e0dad6aa0c28330b2cdaf90b2521d8d201971f2b5845951c986996fe19a",
+   "thumb": "thumbs/8dca002414ed.webp"
+  },
+  {
+   "id": "a561e0baa2c9",
+   "title": "Turbinerotorhub",
+   "category": "discs",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/a561e0baa2c9.ckpart",
+   "bytes": 3035,
+   "sha256": "2e9e81113d91f2e8684412ab7cbcec12e49fdf5e7c7df5396403498f3d6a3d4c",
+   "thumb": "thumbs/a561e0baa2c9.webp"
+  },
+  {
+   "id": "7369bf885dcf",
+   "title": "Hub",
+   "category": "discs",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/7369bf885dcf.ckpart",
+   "bytes": 4265,
+   "sha256": "bf671356c2aaf3ee0efd4144d37afad0af1ae02b7d86d8d9335e76370072ecfd",
+   "thumb": "thumbs/7369bf885dcf.webp"
+  },
+  {
+   "id": "f80b66872f87",
+   "title": "Disc",
+   "category": "discs",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/f80b66872f87.ckpart",
+   "bytes": 13270,
+   "sha256": "4650aa1a76c1b9c4254223ecae79926dda20546310eb3e76be0985fa7d6ac230",
+   "thumb": "thumbs/f80b66872f87.webp"
+  },
+  {
+   "id": "8253afa85b96",
+   "title": "Result",
+   "category": "discs",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/8253afa85b96.ckpart",
+   "bytes": 11334,
+   "sha256": "3ee066e0632e910aee7a0ee5f8bbad58d0ec7ab0deeda30f8544c5d53b66c419",
+   "thumb": "thumbs/8253afa85b96.webp"
+  },
+  {
+   "id": "32c0bf11f77e",
+   "title": "Body",
+   "category": "flanges",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/32c0bf11f77e.ckpart",
+   "bytes": 6402,
+   "sha256": "2009b9d5c7262a84eac3e8ca4eb17ac84e5b02712a43035c8fd6593edf714a37",
+   "thumb": "thumbs/32c0bf11f77e.webp"
+  },
+  {
+   "id": "9116ffdd50bf",
+   "title": "Flange",
+   "category": "flanges",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/9116ffdd50bf.ckpart",
+   "bytes": 4647,
+   "sha256": "29ff96a46704a2d2d37369ebc0b21f88a7dd0939f50d8f245df768df528b29ee",
+   "thumb": "thumbs/9116ffdd50bf.webp"
+  },
+  {
+   "id": "6cc75e4eb3d3",
+   "title": "Retainer",
+   "category": "flanges",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/6cc75e4eb3d3.ckpart",
+   "bytes": 5672,
+   "sha256": "dd248924902c3ec2bc3b2f0110b92d82263449779f2f5cbe73e120f0ceaf00f6",
+   "thumb": "thumbs/6cc75e4eb3d3.webp"
+  },
+  {
+   "id": "6f665c1e1bde",
+   "title": "Parametric flanged hub",
+   "category": "flanges",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/6f665c1e1bde.ckpart",
+   "bytes": 2517,
+   "sha256": "8f79d98c39c97e2ec978815385f9650ca1cb86e628a347b1f254b2e1e0347347",
+   "thumb": "thumbs/6f665c1e1bde.webp"
+  },
+  {
+   "id": "cee3efc2129c",
+   "title": "Flange",
+   "category": "flanges",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/cee3efc2129c.ckpart",
+   "bytes": 4073,
+   "sha256": "fdf63fd2211aede57993408c359c44100fa7afcc28bee0cf91d14177d1433862",
+   "thumb": "thumbs/cee3efc2129c.webp"
+  },
+  {
+   "id": "311751f4cc79",
+   "title": "Clip",
+   "category": "flanges",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/311751f4cc79.ckpart",
+   "bytes": 5185,
+   "sha256": "300df8c9bee2ef463149d973b37aca0f34a13d7533474aa471b1b2cb5b5b937a",
+   "thumb": "thumbs/311751f4cc79.webp"
+  },
+  {
+   "id": "2205225fa80a",
+   "title": "Body",
+   "category": "flanges",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/2205225fa80a.ckpart",
+   "bytes": 8770,
+   "sha256": "ea4261156e94ef439f59eee87ba9b243609615579a1fdd385651ed7adef37b61",
+   "thumb": "thumbs/2205225fa80a.webp"
+  },
+  {
+   "id": "b78849bd5a65",
+   "title": "Bracket",
+   "category": "flanges",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/b78849bd5a65.ckpart",
+   "bytes": 7441,
+   "sha256": "f0e2c5c838082401bacc45eda7c5678725b484d9cf97fce7262fe40b61f48698",
+   "thumb": "thumbs/b78849bd5a65.webp"
+  },
+  {
+   "id": "5f26a4c25219",
+   "title": "Body",
+   "category": "flanges",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/5f26a4c25219.ckpart",
+   "bytes": 3971,
+   "sha256": "9cd09f72da96e738eda0c025cf777537893e24575a809adaa09b4f3ac159422c",
+   "thumb": "thumbs/5f26a4c25219.webp"
+  },
+  {
+   "id": "96808cfcac5f",
+   "title": "Flange",
+   "category": "flanges",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/96808cfcac5f.ckpart",
+   "bytes": 6562,
+   "sha256": "2301de06d26ff4d710977dae5ff66aaf818efd34026bff49b61d11df6b793c01",
+   "thumb": "thumbs/96808cfcac5f.webp"
+  },
+  {
+   "id": "6745c496d121",
+   "title": "Flange",
+   "category": "flanges",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/6745c496d121.ckpart",
+   "bytes": 11790,
+   "sha256": "7eb2cc47d27b32e7000f143433f99be34929266e362edc7041b61e71ddd46108",
+   "thumb": "thumbs/6745c496d121.webp"
+  },
+  {
+   "id": "1a8fafc45aa3",
+   "title": "Knob",
+   "category": "flanges",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/1a8fafc45aa3.ckpart",
+   "bytes": 88395,
+   "sha256": "f8c68e62f81d722585b45ac4ed2cfa83f6487bcb9078638d94c42b0cdafac7ea",
+   "thumb": "thumbs/1a8fafc45aa3.webp"
+  },
+  {
+   "id": "f42f91cfdcbc",
+   "title": "Flanged step plate",
+   "category": "flanges",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/f42f91cfdcbc.ckpart",
+   "bytes": 7995,
+   "sha256": "461e37e55d0a79b40f2e13e038e8fe76d54d8ef230faa72bcadcec905cff8005",
+   "thumb": "thumbs/f42f91cfdcbc.webp"
+  },
+  {
+   "id": "f59bb3ac1fe0",
+   "title": "Flange",
+   "category": "flanges",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/f59bb3ac1fe0.ckpart",
+   "bytes": 5913,
+   "sha256": "bf60033e5ff25fc43070b69a679ef0e59a0ece07bba68ef266b413ab3b1e2773",
+   "thumb": "thumbs/f59bb3ac1fe0.webp"
+  },
+  {
+   "id": "af45ceb084bd",
+   "title": "Cap",
+   "category": "flanges",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/af45ceb084bd.ckpart",
+   "bytes": 6561,
+   "sha256": "d8aacc13f537a1e78e3fb57a0699636d7bdad0cd2f4f189a5d5f75d0e668b28c",
+   "thumb": "thumbs/af45ceb084bd.webp"
+  },
+  {
+   "id": "ed5fb5a771e9",
+   "title": "Filterhousing",
+   "category": "flanges",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/ed5fb5a771e9.ckpart",
+   "bytes": 5351,
+   "sha256": "21dd0bbfc63a4d6ac5246043cc1d0a7c5c7f977a308a3726fe0a8f5f3353a006",
+   "thumb": "thumbs/ed5fb5a771e9.webp"
+  },
+  {
+   "id": "0a3a241db8da",
+   "title": "Base",
+   "category": "flanges",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/0a3a241db8da.ckpart",
+   "bytes": 5698,
+   "sha256": "4917099784e602fa0b6762c9392d3fa06caa27c50be0d1c732a840799009444a",
+   "thumb": "thumbs/0a3a241db8da.webp"
+  },
+  {
+   "id": "de943566705c",
+   "title": "Part",
+   "category": "flanges",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/de943566705c.ckpart",
+   "bytes": 2580,
+   "sha256": "4d5ab756065490b33f2fd6cbb864679d3fc2d9d9e0aefa0fa3d95e68e5094f0d",
+   "thumb": "thumbs/de943566705c.webp"
+  },
+  {
+   "id": "8622b3281c0b",
+   "title": "Body",
+   "category": "flanges",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/8622b3281c0b.ckpart",
+   "bytes": 5788,
+   "sha256": "58c35492aeeb6bb542a8df5f0430a43031d397f4fb1e9f95d6e0cd6ce36a60df",
+   "thumb": "thumbs/8622b3281c0b.webp"
+  },
+  {
+   "id": "c55c3eadde44",
+   "title": "Base",
+   "category": "flanges",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/c55c3eadde44.ckpart",
+   "bytes": 2785,
+   "sha256": "28910d887d45585baf864a76a7dfec0cea9557080b6be9d9564729fa23674add",
+   "thumb": "thumbs/c55c3eadde44.webp"
+  },
+  {
+   "id": "15afdaecd3ea",
+   "title": "Flange",
+   "category": "flanges",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/15afdaecd3ea.ckpart",
+   "bytes": 4373,
+   "sha256": "9214857002080e4cc313c3dc64c11ff066f3095c4b2878e7f65a9f2252a94e1d",
+   "thumb": "thumbs/15afdaecd3ea.webp"
+  },
+  {
+   "id": "ec10956645a9",
+   "title": "Flange",
+   "category": "flanges",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/ec10956645a9.ckpart",
+   "bytes": 24265,
+   "sha256": "55d407a171b5ce1a848606266f2e7c67d65c0fb3c558cee4ec6fb8ca8c4a4632",
+   "thumb": "thumbs/ec10956645a9.webp"
+  },
+  {
+   "id": "3ca9230f3c55",
+   "title": "Base",
+   "category": "flanges",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/3ca9230f3c55.ckpart",
+   "bytes": 9372,
+   "sha256": "ce52ad59b4db60e97f96e558a67d55088854a508c41b3d3a635710d0a0ed889d",
+   "thumb": "thumbs/3ca9230f3c55.webp"
+  },
+  {
+   "id": "4c0221071d39",
+   "title": "Base",
+   "category": "flanges",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/4c0221071d39.ckpart",
+   "bytes": 8365,
+   "sha256": "34f262d1afd7e7443d65bd9348837d60bf7ff5ea6f8f224c5ae93db290d5a4e0",
+   "thumb": "thumbs/4c0221071d39.webp"
+  },
+  {
+   "id": "d28b5dfd0418",
+   "title": "Web",
+   "category": "flanges",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/d28b5dfd0418.ckpart",
+   "bytes": 4771,
+   "sha256": "d4e8ccbbf2b27113c142c57d8bc290922efaaf6cd1fe8d32236b025c1cf956d1",
+   "thumb": "thumbs/d28b5dfd0418.webp"
+  },
+  {
+   "id": "cb7df76a725c",
+   "title": "Part",
+   "category": "frames",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/cb7df76a725c.ckpart",
+   "bytes": 6628,
+   "sha256": "59f48f4bb83275ff4f9d97435b6ac1d89adc7372e19ff11d3b561a8f3624532f",
+   "thumb": "thumbs/cb7df76a725c.webp"
+  },
+  {
+   "id": "e295ced9121b",
+   "title": "Frame",
+   "category": "frames",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/e295ced9121b.ckpart",
+   "bytes": 5804,
+   "sha256": "fd8c9a40add245473d2e30f0143f73680c35d88e383d675affe70bf206f575e4",
+   "thumb": "thumbs/e295ced9121b.webp"
+  },
+  {
+   "id": "702226771838",
+   "title": "Gear body",
+   "category": "gears",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/702226771838.ckpart",
+   "bytes": 6806,
+   "sha256": "8fe952bfacafdcbbaf7125c30b4386380ef087604ffb3ee7aa85609dd5ba9f21",
+   "thumb": "thumbs/702226771838.webp"
+  },
+  {
+   "id": "7da0f05a2803",
+   "title": "Gear",
+   "category": "gears",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/7da0f05a2803.ckpart",
+   "bytes": 85415,
+   "sha256": "d3204fcd581e00b31c0d8ce953ca042fa01feed73e107fb504a57d21b6efb07f",
+   "thumb": "thumbs/7da0f05a2803.webp"
+  },
+  {
+   "id": "1b0fa338c90e",
+   "title": "Gear",
+   "category": "gears",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/1b0fa338c90e.ckpart",
+   "bytes": 3743,
+   "sha256": "5550ca93ff47bd3561a706947a54035149d50ed66414adccc9a2bf45383a5fef",
+   "thumb": "thumbs/1b0fa338c90e.webp"
+  },
+  {
+   "id": "d192277002a4",
+   "title": "Gear",
+   "category": "gears",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/d192277002a4.ckpart",
+   "bytes": 4501,
+   "sha256": "a9304e83c54dc0921623a8b9ac5ef2f06b775a9a6c03ca93c7ea9ce8f4d1a9af",
+   "thumb": "thumbs/d192277002a4.webp"
+  },
+  {
+   "id": "45211c561b46",
+   "title": "Gear",
+   "category": "gears",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/45211c561b46.ckpart",
+   "bytes": 96745,
+   "sha256": "5e66858d06cca9e9b6af90f026895fb67ccde0d5f27b11468be08c6c484619dc",
+   "thumb": "thumbs/45211c561b46.webp"
+  },
+  {
+   "id": "d91ab8f07d3b",
+   "title": "Gear",
+   "category": "gears",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/d91ab8f07d3b.ckpart",
+   "bytes": 4706,
+   "sha256": "0f0d57cda99e65efadcc59667f97ed694fb6787d7b9ff890133f0479d1b31b3f",
+   "thumb": "thumbs/d91ab8f07d3b.webp"
+  },
+  {
+   "id": "84ffe0beeeb2",
+   "title": "Gear",
+   "category": "gears",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/84ffe0beeeb2.ckpart",
+   "bytes": 4979,
+   "sha256": "c83ff367b16db147e5f72a6d723d322d1f8c614a21229de9be958f76a22c93e5",
+   "thumb": "thumbs/84ffe0beeeb2.webp"
+  },
+  {
+   "id": "4a1401c7b78e",
+   "title": "Handle",
+   "category": "handles",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/4a1401c7b78e.ckpart",
+   "bytes": 7281,
+   "sha256": "edb2a3f162b934c8fb5816383ebec1cc44c61d4c16bd39e9f72d8586c475657f",
+   "thumb": "thumbs/4a1401c7b78e.webp"
+  },
+  {
+   "id": "1eeb8eb6da82",
+   "title": "Handle",
+   "category": "handles",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/1eeb8eb6da82.ckpart",
+   "bytes": 10204,
+   "sha256": "01f85f429d9455e5f85cc132eb4a22f24b0f34f36a0a7a1925e011237c056dcd",
+   "thumb": "thumbs/1eeb8eb6da82.webp"
+  },
+  {
+   "id": "49de4cb17298",
+   "title": "Handle",
+   "category": "handles",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/49de4cb17298.ckpart",
+   "bytes": 2623,
+   "sha256": "85d74ba6631362af9f9ac3dab46ab59d42551c3179d06f14c804804afcb053ad",
+   "thumb": "thumbs/49de4cb17298.webp"
+  },
+  {
+   "id": "71582ebbdcac",
+   "title": "Hinge",
+   "category": "hinges",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/71582ebbdcac.ckpart",
+   "bytes": 5954,
+   "sha256": "9dbb66da9c31e34e43487a4e399dd28ec8205f7b2167340e0f8b132811ff6ee5",
+   "thumb": "thumbs/71582ebbdcac.webp"
+  },
+  {
+   "id": "dbd5d056116d",
+   "title": "Base",
+   "category": "hinges",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/dbd5d056116d.ckpart",
+   "bytes": 7031,
+   "sha256": "8e3dc60c02cf4a508c091a87948f1f60b5ea46614dbb5fd9a91fef790d19b93d",
+   "thumb": "thumbs/dbd5d056116d.webp"
+  },
+  {
+   "id": "0c6aade7040f",
+   "title": "Housing",
+   "category": "housings",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/0c6aade7040f.ckpart",
+   "bytes": 35581,
+   "sha256": "8f4d9ca0ba16b226191879943c30ace93bb98373d66d8b9cf4e89bb45a624e16",
+   "thumb": "thumbs/0c6aade7040f.webp"
+  },
+  {
+   "id": "b75fb26076e4",
+   "title": "Hexagonal shell",
+   "category": "housings",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/b75fb26076e4.ckpart",
+   "bytes": 12136,
+   "sha256": "2dc2c0a950f62006bf2e2d4b69b3822f3c28c9da1a9560477a8904fbcb58bdc9",
+   "thumb": "thumbs/b75fb26076e4.webp"
+  },
+  {
+   "id": "1ab7fb38fcc9",
+   "title": "Housing",
+   "category": "housings",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/1ab7fb38fcc9.ckpart",
+   "bytes": 7697,
+   "sha256": "312cbaa8a305cedf748108dd79f71c4c8f0e2616a32a345ccce1d5c45ef07c84",
+   "thumb": "thumbs/1ab7fb38fcc9.webp"
+  },
+  {
+   "id": "32dc8ba7729f",
+   "title": "Housing",
+   "category": "housings",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/32dc8ba7729f.ckpart",
+   "bytes": 5218,
+   "sha256": "9c15a1a6136e40d02ba74a0597de71fd9e99106f251ed4058b13720174596c18",
+   "thumb": "thumbs/32dc8ba7729f.webp"
+  },
+  {
+   "id": "cda5a905e880",
+   "title": "Channel",
+   "category": "housings",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/cda5a905e880.ckpart",
+   "bytes": 8287,
+   "sha256": "cfb916c76fdbb175f16bf66fe662817e3c789c0842e8ef5b9899f9371520c799",
+   "thumb": "thumbs/cda5a905e880.webp"
+  },
+  {
+   "id": "eb70bd9c1b14",
+   "title": "Housing",
+   "category": "housings",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/eb70bd9c1b14.ckpart",
+   "bytes": 13229,
+   "sha256": "39fbc81a16658f11467b34dd99ef6b78716a76bed672b205ccdee53a8bab8fdd",
+   "thumb": "thumbs/eb70bd9c1b14.webp"
+  },
+  {
+   "id": "b743c8a4c213",
+   "title": "Shell",
+   "category": "housings",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/b743c8a4c213.ckpart",
+   "bytes": 8359,
+   "sha256": "dce2cbcd889f7126aa723b69d4d0b9fe170a42dd3ddaacabc09ffc5217f7b352",
+   "thumb": "thumbs/b743c8a4c213.webp"
+  },
+  {
+   "id": "fe35458551b8",
+   "title": "Shelled bottom panel",
+   "category": "housings",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/fe35458551b8.ckpart",
+   "bytes": 4520,
+   "sha256": "f4a7509c65761294bd5affa04f4ea57ee83159840448ba234d78de68f81aab48",
+   "thumb": "thumbs/fe35458551b8.webp"
+  },
+  {
+   "id": "ec073d6ffc8b",
+   "title": "Housing",
+   "category": "housings",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/ec073d6ffc8b.ckpart",
+   "bytes": 16627,
+   "sha256": "3a711f59ed0866811336a2fc3f94447a222c595b41fc172c3dce95b171948720",
+   "thumb": "thumbs/ec073d6ffc8b.webp"
+  },
+  {
+   "id": "8d4f804eb2cc",
+   "title": "Shell",
+   "category": "housings",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/8d4f804eb2cc.ckpart",
+   "bytes": 3353,
+   "sha256": "16b9b61c93ec2dfe2b4d190786f6cf3d5cb5bcc5aa823397c67944c62047696f",
+   "thumb": "thumbs/8d4f804eb2cc.webp"
+  },
+  {
+   "id": "e8b1854c7817",
+   "title": "Shelled block",
+   "category": "housings",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/e8b1854c7817.ckpart",
+   "bytes": 12773,
+   "sha256": "afde38e15407bda031572a7b6393f31060edc0b1dbcad8f67e2e13a723f95484",
+   "thumb": "thumbs/e8b1854c7817.webp"
+  },
+  {
+   "id": "d48370ce8643",
+   "title": "Outer shell",
+   "category": "housings",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/d48370ce8643.ckpart",
+   "bytes": 8333,
+   "sha256": "ba891390ecb6ad92a1e8993e758b5d30b9fa92d87495ce864cd353fc41251afe",
+   "thumb": "thumbs/d48370ce8643.webp"
+  },
+  {
+   "id": "107c7fd0fbae",
+   "title": "Vented shell",
+   "category": "housings",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/107c7fd0fbae.ckpart",
+   "bytes": 7331,
+   "sha256": "804e700fbd5a6d3bba5346853281bfcce3c57ad3d8473ca2dc480b0dec4b4fff",
+   "thumb": "thumbs/107c7fd0fbae.webp"
+  },
+  {
+   "id": "091778b73352",
+   "title": "Housing",
+   "category": "housings",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/091778b73352.ckpart",
+   "bytes": 5410,
+   "sha256": "cc005023be3f2431e23610c16b0cbdebfed5e88699e17119a278b3b9174c669d",
+   "thumb": "thumbs/091778b73352.webp"
+  },
+  {
+   "id": "9c4b1237c1d3",
+   "title": "Housing",
+   "category": "housings",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/9c4b1237c1d3.ckpart",
+   "bytes": 11677,
+   "sha256": "06bcc719f47e1455dec6946a7ac41c36669eaaa3d143ee480b539cfd54541fa5",
+   "thumb": "thumbs/9c4b1237c1d3.webp"
+  },
+  {
+   "id": "35dc0a246429",
+   "title": "Housing",
+   "category": "housings",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/35dc0a246429.ckpart",
+   "bytes": 20663,
+   "sha256": "c4b63f5b737a678decb8f835a1f4febae723207959d9f17ca50ac55551087cc6",
+   "thumb": "thumbs/35dc0a246429.webp"
+  },
+  {
+   "id": "4eadf0620cea",
+   "title": "Housing",
+   "category": "housings",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/4eadf0620cea.ckpart",
+   "bytes": 8352,
+   "sha256": "39f1e6c59d9146917ca3a4404a021a4bd97f06a5e772d99bf2f3eee3a05ce4d7",
+   "thumb": "thumbs/4eadf0620cea.webp"
+  },
+  {
+   "id": "d2849efc3a30",
+   "title": "Housing",
+   "category": "housings",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/d2849efc3a30.ckpart",
+   "bytes": 7768,
+   "sha256": "7c0ad58e7a7ad6f117c5cbcbcddb6440d610dc98844b435a30d9cf76b8321372",
+   "thumb": "thumbs/d2849efc3a30.webp"
+  },
+  {
+   "id": "83cbfc88e7cc",
+   "title": "Curvedshellsegment",
+   "category": "housings",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/83cbfc88e7cc.ckpart",
+   "bytes": 2772,
+   "sha256": "01b687b39ea91433bc8c5735e51c170c0d2519ad046c6c23ba277b7274fe56c9",
+   "thumb": "thumbs/83cbfc88e7cc.webp"
+  },
+  {
+   "id": "cc81b5d6b12a",
+   "title": "Housing",
+   "category": "housings",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/cc81b5d6b12a.ckpart",
+   "bytes": 6558,
+   "sha256": "aef7a51a8f3ed6bfe5a7e3aadd5225a390fb39e8cc9d4cb6488af4bfb1bdc2be",
+   "thumb": "thumbs/cc81b5d6b12a.webp"
+  },
+  {
+   "id": "9ad56ca6d37e",
+   "title": "Webcamhousing",
+   "category": "housings",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/9ad56ca6d37e.ckpart",
+   "bytes": 6809,
+   "sha256": "8a1aee2e616f730fbd4b253d8ae459b55be4c5fb997bd7b5f50300e6841112be",
+   "thumb": "thumbs/9ad56ca6d37e.webp"
+  },
+  {
+   "id": "48b4da670b90",
+   "title": "Housing wall",
+   "category": "housings",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/48b4da670b90.ckpart",
+   "bytes": 8775,
+   "sha256": "1f7beea76fbdf0474aa08637980647325dd84448d588a012841168faf7f2fb17",
+   "thumb": "thumbs/48b4da670b90.webp"
+  },
+  {
+   "id": "6b090bbda35d",
+   "title": "Housing",
+   "category": "housings",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/6b090bbda35d.ckpart",
+   "bytes": 7169,
+   "sha256": "df8a0d1ddc70dbc9ec9c3dd9214f53d8c4580cbf5c02cc8c18b579449d4fc09c",
+   "thumb": "thumbs/6b090bbda35d.webp"
+  },
+  {
+   "id": "8974e564699c",
+   "title": "Revolved shell",
+   "category": "housings",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/8974e564699c.ckpart",
+   "bytes": 3810,
+   "sha256": "0bb69d49d5dc2ff9a7cd4acf5f131e5a965b55024d0b3619c0e320af89e15f58",
+   "thumb": "thumbs/8974e564699c.webp"
+  },
+  {
+   "id": "cb942a85b917",
+   "title": "Knob",
+   "category": "knobs",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/cb942a85b917.ckpart",
+   "bytes": 4355,
+   "sha256": "d06a2ffac022078fe0a6b277f62a3191e885ecbf18ed7c0e6314bd5d70e3597f",
+   "thumb": "thumbs/cb942a85b917.webp"
+  },
+  {
+   "id": "49e1d89970fc",
+   "title": "Knob",
+   "category": "knobs",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/49e1d89970fc.ckpart",
+   "bytes": 4291,
+   "sha256": "52bfb684cc292b3e9ec668a8b05453f579289ff735da65da621faae0ffffa043",
+   "thumb": "thumbs/49e1d89970fc.webp"
+  },
+  {
+   "id": "089fd7ceff01",
+   "title": "Knob",
+   "category": "knobs",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/089fd7ceff01.ckpart",
+   "bytes": 69458,
+   "sha256": "cd7c63750bfebe3d9799931e17a657309c5a679c5c9d1cf63597daf113372486",
+   "thumb": "thumbs/089fd7ceff01.webp"
+  },
+  {
+   "id": "d501fcaf7907",
+   "title": "Knob",
+   "category": "knobs",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/d501fcaf7907.ckpart",
+   "bytes": 2142,
+   "sha256": "a126f2c6ececbecd41efe3a4fce7f9336283321cd4888db6a02b5c4d45dbf7c8",
+   "thumb": "thumbs/d501fcaf7907.webp"
+  },
+  {
+   "id": "6cc482fecd8a",
+   "title": "Knob",
+   "category": "knobs",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/6cc482fecd8a.ckpart",
+   "bytes": 2675,
+   "sha256": "c01f97815e3d1865d870132bd76cde3234d80950c5ec44f48034ea5c2ceae31e",
+   "thumb": "thumbs/6cc482fecd8a.webp"
+  },
+  {
+   "id": "335a70be33cd",
+   "title": "Base",
+   "category": "knobs",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/335a70be33cd.ckpart",
+   "bytes": 7057,
+   "sha256": "0650c4a24729c2b50146c674e93e6364fbf746845a465b07052af60e0dba10f0",
+   "thumb": "thumbs/335a70be33cd.webp"
+  },
+  {
+   "id": "33e2ee85e6cb",
+   "title": "Knob",
+   "category": "knobs",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/33e2ee85e6cb.ckpart",
+   "bytes": 19070,
+   "sha256": "8eda96d926a244aa246e5754507205220f9ce543311fdf44efa096f840a1813f",
+   "thumb": "thumbs/33e2ee85e6cb.webp"
+  },
+  {
+   "id": "7bc1c9ad512f",
+   "title": "Knobbody",
+   "category": "knobs",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/7bc1c9ad512f.ckpart",
+   "bytes": 61855,
+   "sha256": "99058f7f3afa3a4fb31dc3546e025f49a80459a240f6e97a093a81b327a59c17",
+   "thumb": "thumbs/7bc1c9ad512f.webp"
+  },
+  {
+   "id": "27819fb3ba62",
+   "title": "Knob",
+   "category": "knobs",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/27819fb3ba62.ckpart",
+   "bytes": 9153,
+   "sha256": "e8ebda76557b3be35c3093ac7ad5377c7f55eed3696ce4615b16a7280874b44e",
+   "thumb": "thumbs/27819fb3ba62.webp"
+  },
+  {
+   "id": "7e10ff64e1db",
+   "title": "Knob",
+   "category": "knobs",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/7e10ff64e1db.ckpart",
+   "bytes": 11839,
+   "sha256": "82d616f8442459a82a9fc55a8a0feafee89b37cf43a60e39b1338187743492e2",
+   "thumb": "thumbs/7e10ff64e1db.webp"
+  },
+  {
+   "id": "8487ebe1bdd6",
+   "title": "Knob",
+   "category": "knobs",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/8487ebe1bdd6.ckpart",
+   "bytes": 7539,
+   "sha256": "711310fa5f551d786528ce6bc15d970796ce25d050a145edf68741c825c971c0",
+   "thumb": "thumbs/8487ebe1bdd6.webp"
+  },
+  {
+   "id": "bda98d6b80bd",
+   "title": "Knob",
+   "category": "knobs",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/bda98d6b80bd.ckpart",
+   "bytes": 16238,
+   "sha256": "baa8dddd2b3df544858705065fc343052fa1fe1a35903abd1cb7a2d278360128",
+   "thumb": "thumbs/bda98d6b80bd.webp"
+  },
+  {
+   "id": "dbfa56b40414",
+   "title": "Knob",
+   "category": "knobs",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/dbfa56b40414.ckpart",
+   "bytes": 28244,
+   "sha256": "bb9f2e9d2ea13ba4e1bb09a67c820d4e028fe73e8d4a540298543b8ed5435053",
+   "thumb": "thumbs/dbfa56b40414.webp"
+  },
+  {
+   "id": "22f5a37f6cbf",
+   "title": "Knob",
+   "category": "knobs",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/22f5a37f6cbf.ckpart",
+   "bytes": 4518,
+   "sha256": "77a7b4ec9a7632317d5d0a60e730411034d25c339e1c69707e8fa3a56045ec16",
+   "thumb": "thumbs/22f5a37f6cbf.webp"
+  },
+  {
+   "id": "bbeead61af7a",
+   "title": "Knob",
+   "category": "knobs",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/bbeead61af7a.ckpart",
+   "bytes": 2204,
+   "sha256": "e97024ab970d007ac722cd99f6f1bfa8570b2c6af056040b02b53b26ef42ce12",
+   "thumb": "thumbs/bbeead61af7a.webp"
+  },
+  {
+   "id": "9d0d441d6fb1",
+   "title": "Knob",
+   "category": "knobs",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/9d0d441d6fb1.ckpart",
+   "bytes": 2781,
+   "sha256": "8a583f47c38b6c7168d3af5c8f26cabcaf173235fed7a68969c07dff0c3a982b",
+   "thumb": "thumbs/9d0d441d6fb1.webp"
+  },
+  {
+   "id": "dcd6a8ea1966",
+   "title": "Knob",
+   "category": "knobs",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/dcd6a8ea1966.ckpart",
+   "bytes": 3636,
+   "sha256": "75a6e27f918530d3bd9b16dc404d070074bc6c84bd7db1ac74546f4cc27d4f13",
+   "thumb": "thumbs/dcd6a8ea1966.webp"
+  },
+  {
+   "id": "b48d2e93bb78",
+   "title": "Knob",
+   "category": "knobs",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/b48d2e93bb78.ckpart",
+   "bytes": 5299,
+   "sha256": "d850ad7dd0e02223012a7e9d1c698e9605ac2a0a2f532ffdb1d0ee320ef2a4fe",
+   "thumb": "thumbs/b48d2e93bb78.webp"
+  },
+  {
+   "id": "c0470eb58919",
+   "title": "Bellows",
+   "category": "mounts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/c0470eb58919.ckpart",
+   "bytes": 7314,
+   "sha256": "1680cc90da972503f862798f67dcfb692878322138a5d11d008b45af76c6d459",
+   "thumb": "thumbs/c0470eb58919.webp"
+  },
+  {
+   "id": "986996435080",
+   "title": "Xmountsocket",
+   "category": "mounts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/986996435080.ckpart",
+   "bytes": 3960,
+   "sha256": "2e25a535f69c9e3fafe93ec37fe92cea34b43e0f7a6a30355edcb58267a66b14",
+   "thumb": "thumbs/986996435080.webp"
+  },
+  {
+   "id": "6cb1bf53ce9b",
+   "title": "Xmountsocket",
+   "category": "mounts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/6cb1bf53ce9b.ckpart",
+   "bytes": 2890,
+   "sha256": "d161b9eb35cc620457d2fd4349c7dd059b7b811bb8af8cb89eb9a9543c0a2be4",
+   "thumb": "thumbs/6cb1bf53ce9b.webp"
+  },
+  {
+   "id": "21eb507577d2",
+   "title": "Xmountsocket",
+   "category": "mounts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/21eb507577d2.ckpart",
+   "bytes": 4111,
+   "sha256": "8003f2405586a945fec98228d911cec8f11a0ac7eddff43037be68abc8b24fec",
+   "thumb": "thumbs/21eb507577d2.webp"
+  },
+  {
+   "id": "c5fdbff1e226",
+   "title": "Xmountsocket",
+   "category": "mounts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/c5fdbff1e226.ckpart",
+   "bytes": 4964,
+   "sha256": "9dca57b63fc420861b691483b6f50cb48ec493ed48d5ab19f12941bb3072f974",
+   "thumb": "thumbs/c5fdbff1e226.webp"
+  },
+  {
+   "id": "ab78bbadc568",
+   "title": "Sensormount",
+   "category": "mounts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/ab78bbadc568.ckpart",
+   "bytes": 4809,
+   "sha256": "05b8e878429826a5d3b7bb3e4bbfff7cf62369da3e5df977743d06aad901c3c6",
+   "thumb": "thumbs/ab78bbadc568.webp"
+  },
+  {
+   "id": "cc3ca60722ad",
+   "title": "Part",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/cc3ca60722ad.ckpart",
+   "bytes": 1874,
+   "sha256": "fe76f8415ed3eef6724e953ff53a81a0b08747c6511ef5ff75b2c1afe01d1c68",
+   "thumb": "thumbs/cc3ca60722ad.webp"
+  },
+  {
+   "id": "7c8e44282fcf",
+   "title": "Bar",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/7c8e44282fcf.ckpart",
+   "bytes": 4587,
+   "sha256": "fd877ea02d26c19783f2448bb5a3eda919909dc74bb599028729d18ee1608b08",
+   "thumb": "thumbs/7c8e44282fcf.webp"
+  },
+  {
+   "id": "3d75fe2fea89",
+   "title": "Extrudedprofile",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/3d75fe2fea89.ckpart",
+   "bytes": 1766,
+   "sha256": "059f101bd854f56626e9fdb0c9d56d8e26d40b3c7d33e69a0666405d3df7364c",
+   "thumb": "thumbs/3d75fe2fea89.webp"
+  },
+  {
+   "id": "b6787ed834aa",
+   "title": "Washer",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/b6787ed834aa.ckpart",
+   "bytes": 12383,
+   "sha256": "8967260ff0709445193f6363240baaf352c07e5c1cf51070b70ef44eb8cf4561",
+   "thumb": "thumbs/b6787ed834aa.webp"
+  },
+  {
+   "id": "7af86b847333",
+   "title": "Result",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/7af86b847333.ckpart",
+   "bytes": 5711,
+   "sha256": "44dc6d3e5ae391a452f109149ac4b9d4e997aebf3be376f2bba1946161a98c7c",
+   "thumb": "thumbs/7af86b847333.webp"
+  },
+  {
+   "id": "4c2551f3b5fd",
+   "title": "Outer race",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/4c2551f3b5fd.ckpart",
+   "bytes": 5878,
+   "sha256": "cf1ed94f5d773aaa20455e01aae5073bdc952d1bb940c973f0a4988364798e24",
+   "thumb": "thumbs/4c2551f3b5fd.webp"
+  },
+  {
+   "id": "794695c229d5",
+   "title": "Trough",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/794695c229d5.ckpart",
+   "bytes": 4457,
+   "sha256": "5909ada96c86dbc1d2e9c1d639635d477f281f7a3183d8ad2b165888d0072763",
+   "thumb": "thumbs/794695c229d5.webp"
+  },
+  {
+   "id": "01b8a992d563",
+   "title": "Reservoir",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/01b8a992d563.ckpart",
+   "bytes": 4296,
+   "sha256": "7ada4c449cda3336045e94ac1ce1dc6dc245caa86bf6c2cb5dfecce539b195d8",
+   "thumb": "thumbs/01b8a992d563.webp"
+  },
+  {
+   "id": "5ce2beded93e",
+   "title": "Strap",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/5ce2beded93e.ckpart",
+   "bytes": 7636,
+   "sha256": "32e296dcadbee439fe54baeb1465cef07aef07562debe92543359877d68cab66",
+   "thumb": "thumbs/5ce2beded93e.webp"
+  },
+  {
+   "id": "56d59f9976a8",
+   "title": "Impeller",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/56d59f9976a8.ckpart",
+   "bytes": 7370,
+   "sha256": "88c791f07897566038fd5476604b769966f73db2ab00d9f0ccc9e7a97dce2c99",
+   "thumb": "thumbs/56d59f9976a8.webp"
+  },
+  {
+   "id": "5e6ea1c3db27",
+   "title": "Cap",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/5e6ea1c3db27.ckpart",
+   "bytes": 78525,
+   "sha256": "1446ac66c01d554b976e773fb43817409c23e35150fcb81b2a2cb04b24d17419",
+   "thumb": "thumbs/5e6ea1c3db27.webp"
+  },
+  {
+   "id": "39aa62aeae8a",
+   "title": "Leaf",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/39aa62aeae8a.ckpart",
+   "bytes": 2772,
+   "sha256": "2eb1e7fa767b819c640edf2f0250bbff473fbcdf200edf7ed965fac2e540bc52",
+   "thumb": "thumbs/39aa62aeae8a.webp"
+  },
+  {
+   "id": "68e2abfccc21",
+   "title": "Result",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/68e2abfccc21.ckpart",
+   "bytes": 5004,
+   "sha256": "0e6024376bdcd6cafbb645df5eef461ad8ccb88b14dc2925589143fb9f610582",
+   "thumb": "thumbs/68e2abfccc21.webp"
+  },
+  {
+   "id": "a96d28ef6547",
+   "title": "Part",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/a96d28ef6547.ckpart",
+   "bytes": 4910,
+   "sha256": "53c48cac9afd3942522acd59da451fef19eab55bb932dcf5ff945695b0114ef5",
+   "thumb": "thumbs/a96d28ef6547.webp"
+  },
+  {
+   "id": "4afd4572d975",
+   "title": "Pod",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/4afd4572d975.ckpart",
+   "bytes": 4756,
+   "sha256": "1e67ef0553ac72e500932d9eaffa3cb1b4560aae3feea8fc79ca6472867074f6",
+   "thumb": "thumbs/4afd4572d975.webp"
+  },
+  {
+   "id": "bf8a2ae790ee",
+   "title": "Revolvedprofile",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/bf8a2ae790ee.ckpart",
+   "bytes": 1990,
+   "sha256": "b55dc5de8322a1463297507302025e332dde7c729927916bbd906d2b0526f77e",
+   "thumb": "thumbs/bf8a2ae790ee.webp"
+  },
+  {
+   "id": "8f13c4a37535",
+   "title": "Jaw",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/8f13c4a37535.ckpart",
+   "bytes": 6275,
+   "sha256": "32f4bba7c97c8213f64a48d3718305daecf9fbf76ec6a95648c77b5f2a32ba2f",
+   "thumb": "thumbs/8f13c4a37535.webp"
+  },
+  {
+   "id": "f1f746b5affd",
+   "title": "Needle",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/f1f746b5affd.ckpart",
+   "bytes": 3274,
+   "sha256": "1513bc3cfec75741b74472892744362ccdd1aeaa7cbb3ee3a4a038db21036901",
+   "thumb": "thumbs/f1f746b5affd.webp"
+  },
+  {
+   "id": "f259f91926a8",
+   "title": "Body",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/f259f91926a8.ckpart",
+   "bytes": 3442,
+   "sha256": "22d197483f74010547b1176baed4d789b79ef41c0f21079bbeec1ff7690b3dce",
+   "thumb": "thumbs/f259f91926a8.webp"
+  },
+  {
+   "id": "4b4c24481274",
+   "title": "Body",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/4b4c24481274.ckpart",
+   "bytes": 5731,
+   "sha256": "bc15448653c3df4773db69b43fa253fbea4c51be6d0962b6e5632696c45020c0",
+   "thumb": "thumbs/4b4c24481274.webp"
+  },
+  {
+   "id": "80993efa2fb2",
+   "title": "Part",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/80993efa2fb2.ckpart",
+   "bytes": 2663,
+   "sha256": "9e305a0193faf5d93eb0b88891ab5f1b73b7387b19b4a03e9c5ae9edcc560b03",
+   "thumb": "thumbs/80993efa2fb2.webp"
+  },
+  {
+   "id": "00966f5c4c4e",
+   "title": "Body",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/00966f5c4c4e.ckpart",
+   "bytes": 3235,
+   "sha256": "ab882a8e20c16d2fc20f2a973a0a97f3a1dbaf302818db659f924bd5f9caf042",
+   "thumb": "thumbs/00966f5c4c4e.webp"
+  },
+  {
+   "id": "9bbff6f3eb75",
+   "title": "Part",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/9bbff6f3eb75.ckpart",
+   "bytes": 2358,
+   "sha256": "6b717f0cc70674847cb9a7a1ee9cf09a15e0250812022a7267b2a661e33e25c7",
+   "thumb": "thumbs/9bbff6f3eb75.webp"
+  },
+  {
+   "id": "0f09ff8c1c5a",
+   "title": "Part",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/0f09ff8c1c5a.ckpart",
+   "bytes": 1507,
+   "sha256": "b3b621ce96c2c1930e5ced8cf50b0597dc6d7dd979ec7be5c1920aa0adafdb65",
+   "thumb": "thumbs/0f09ff8c1c5a.webp"
+  },
+  {
+   "id": "5f3b0fb48997",
+   "title": "Part",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/5f3b0fb48997.ckpart",
+   "bytes": 5153,
+   "sha256": "5921ef582513f8424d03979ac650c2498eb0be7258ffd5e68126dfafa222333f",
+   "thumb": "thumbs/5f3b0fb48997.webp"
+  },
+  {
+   "id": "a9c51333b7cd",
+   "title": "Part",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/a9c51333b7cd.ckpart",
+   "bytes": 2635,
+   "sha256": "63be4583046397901fcb2e9d4c6465094e87d2c6be92f90dcdd904cccae15891",
+   "thumb": "thumbs/a9c51333b7cd.webp"
+  },
+  {
+   "id": "59cb5f14ca5b",
+   "title": "Panel",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/59cb5f14ca5b.ckpart",
+   "bytes": 9273,
+   "sha256": "5ae75649fa02a75697847476f8e6928ecb67afe5e73a6ea6167c18a02f6cee58",
+   "thumb": "thumbs/59cb5f14ca5b.webp"
+  },
+  {
+   "id": "fe826db25740",
+   "title": "Cap",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/fe826db25740.ckpart",
+   "bytes": 2518,
+   "sha256": "460edc3380a21a39ed9ab760a1c2cdd5bc40450f9642587142056b05a0c31300",
+   "thumb": "thumbs/fe826db25740.webp"
+  },
+  {
+   "id": "7e51761cc03d",
+   "title": "Profile",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/7e51761cc03d.ckpart",
+   "bytes": 5336,
+   "sha256": "7486c1b606251ff2d47f69504c47e5795006d6c0852c9f5863595b759e739337",
+   "thumb": "thumbs/7e51761cc03d.webp"
+  },
+  {
+   "id": "6d7b5d752802",
+   "title": "Long",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/6d7b5d752802.ckpart",
+   "bytes": 3691,
+   "sha256": "1031d07ed3b4b7b03e66f666148eda9c6560fbd325a5545ccaf0e7e124de4914",
+   "thumb": "thumbs/6d7b5d752802.webp"
+  },
+  {
+   "id": "5e8be11d5f38",
+   "title": "Cap",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/5e8be11d5f38.ckpart",
+   "bytes": 20303,
+   "sha256": "71525f77c89083c2a550837302d6884291a5078391f618e95adc70a85d841ea3",
+   "thumb": "thumbs/5e8be11d5f38.webp"
+  },
+  {
+   "id": "3a9363ef9ef3",
+   "title": "Body",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/3a9363ef9ef3.ckpart",
+   "bytes": 2440,
+   "sha256": "f29b453c7c94ca150deef0a10af20d4afcb4eaf48af5f498190d9461d76dc3f6",
+   "thumb": "thumbs/3a9363ef9ef3.webp"
+  },
+  {
+   "id": "24c3e9579098",
+   "title": "Pulley",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/24c3e9579098.ckpart",
+   "bytes": 5130,
+   "sha256": "ac80ef54e5d75f9d45dbd08ee56ca5dca47ac54b013487cc2c862ecf26ca3bbd",
+   "thumb": "thumbs/24c3e9579098.webp"
+  },
+  {
+   "id": "8e62d0bab34e",
+   "title": "Result",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/8e62d0bab34e.ckpart",
+   "bytes": 3249,
+   "sha256": "4a40ab1bf6865a7e1e051f10f1c7139a4a5a60f1e1efb813308690b3165cdda6",
+   "thumb": "thumbs/8e62d0bab34e.webp"
+  },
+  {
+   "id": "7ea351248743",
+   "title": "Panel",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/7ea351248743.ckpart",
+   "bytes": 2371,
+   "sha256": "ff22dba3e2864999fce2d144e48223455cb8ef26b2a78ffb6dfa7a68e210b7ac",
+   "thumb": "thumbs/7ea351248743.webp"
+  },
+  {
+   "id": "f9c261f00a8e",
+   "title": "Tray",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/f9c261f00a8e.ckpart",
+   "bytes": 2277,
+   "sha256": "9d1172022900d2a48adef5bdea478a79c5feba53dbc9e356a9bdc99b3ec26dc3",
+   "thumb": "thumbs/f9c261f00a8e.webp"
+  },
+  {
+   "id": "26d4bf633351",
+   "title": "Hourglass",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/26d4bf633351.ckpart",
+   "bytes": 2486,
+   "sha256": "9a25a770e79586c93539891dedf11eb616a6a12f3e37219b27b446b8472664f2",
+   "thumb": "thumbs/26d4bf633351.webp"
+  },
+  {
+   "id": "9ec6adb21223",
+   "title": "Conduitstrap",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/9ec6adb21223.ckpart",
+   "bytes": 4247,
+   "sha256": "37e4f2fb880b987ae83e034e3d11561bde15ea0b752ec45907ea910e9803c1a6",
+   "thumb": "thumbs/9ec6adb21223.webp"
+  },
+  {
+   "id": "1c5b40036350",
+   "title": "Part",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/1c5b40036350.ckpart",
+   "bytes": 2047,
+   "sha256": "a615422267aadec703851a684652d51d01eb76c9b0d2a158b1157ecf6f24585b",
+   "thumb": "thumbs/1c5b40036350.webp"
+  },
+  {
+   "id": "557a8737685f",
+   "title": "Box",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/557a8737685f.ckpart",
+   "bytes": 2538,
+   "sha256": "8fe3865b41ca9b21d910626399785f46c9043b0dcb7c15a789f131d8bcf56239",
+   "thumb": "thumbs/557a8737685f.webp"
+  },
+  {
+   "id": "bd4df89d7ba8",
+   "title": "Parametric dome",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/bd4df89d7ba8.ckpart",
+   "bytes": 4601,
+   "sha256": "da716536e1e299dd22d35b47a6c124ea5976d6668d62aac9537a3d2e8858b76c",
+   "thumb": "thumbs/bd4df89d7ba8.webp"
+  },
+  {
+   "id": "e916ca4ad554",
+   "title": "Result",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/e916ca4ad554.ckpart",
+   "bytes": 26150,
+   "sha256": "fb7e7334989f1621f52161d7a9375f3309912e45f405015efaa1e00235bf8961",
+   "thumb": "thumbs/e916ca4ad554.webp"
+  },
+  {
+   "id": "34a63a51c787",
+   "title": "Tab",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/34a63a51c787.ckpart",
+   "bytes": 1683,
+   "sha256": "d4462fb1d9ef97fb7c6c0057f3a5d029d20baf865ccaa3a216c932394a2329d3",
+   "thumb": "thumbs/34a63a51c787.webp"
+  },
+  {
+   "id": "5d8e3fa6913a",
+   "title": "Brace",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/5d8e3fa6913a.ckpart",
+   "bytes": 8900,
+   "sha256": "cd75b77fc31e026f9e0fd302595ed02ef36b2b2b481d3d07d9db5a4033c4144a",
+   "thumb": "thumbs/5d8e3fa6913a.webp"
+  },
+  {
+   "id": "2250d014889a",
+   "title": "Shaft",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/2250d014889a.ckpart",
+   "bytes": 5618,
+   "sha256": "1191953f4a9b4da9837d62471e07c899156f279510eeb03d9bad2dc3fb71a8f0",
+   "thumb": "thumbs/2250d014889a.webp"
+  },
+  {
+   "id": "725ee49f8aa7",
+   "title": "Cap",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/725ee49f8aa7.ckpart",
+   "bytes": 15008,
+   "sha256": "d48ccb43d0cffaae6c16463e77fd3690165d4cb18a1c4890511553b07998942d",
+   "thumb": "thumbs/725ee49f8aa7.webp"
+  },
+  {
+   "id": "5e2963d1230f",
+   "title": "Cup",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/5e2963d1230f.ckpart",
+   "bytes": 25595,
+   "sha256": "0be7f401391e94c0cd4fc4fd5b993d4a527a24717cd60d24514051692c21b444",
+   "thumb": "thumbs/5e2963d1230f.webp"
+  },
+  {
+   "id": "022d2953bba0",
+   "title": "Part",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/022d2953bba0.ckpart",
+   "bytes": 5053,
+   "sha256": "cdbca2bd36bd613b68390268f27ba968d7bf4acb46c11325a4d42bfb91642ca4",
+   "thumb": "thumbs/022d2953bba0.webp"
+  },
+  {
+   "id": "d401bd888193",
+   "title": "Brakecaliper",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/d401bd888193.ckpart",
+   "bytes": 4704,
+   "sha256": "84973c2ab38023dc895c9cf8f964fca40879b8a142b464edbde619d5c582893b",
+   "thumb": "thumbs/d401bd888193.webp"
+  },
+  {
+   "id": "2b27813524ef",
+   "title": "Body",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/2b27813524ef.ckpart",
+   "bytes": 3365,
+   "sha256": "3a14150723e93090f4932d6d99082f10d35a2fcd252eb4c6a89b591ce95142f6",
+   "thumb": "thumbs/2b27813524ef.webp"
+  },
+  {
+   "id": "af261c89cadf",
+   "title": "Body",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/af261c89cadf.ckpart",
+   "bytes": 15423,
+   "sha256": "62c0f823839ddd975aceb068073bc8b36c18076c6725900bfb3c6efa2c90460d",
+   "thumb": "thumbs/af261c89cadf.webp"
+  },
+  {
+   "id": "e009da8dc1c4",
+   "title": "Enclosed hollow profile",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/e009da8dc1c4.ckpart",
+   "bytes": 3412,
+   "sha256": "9ead0d16f97627da0b2362f495d7b73b602990e6b9707c9f1c245df0b4764d08",
+   "thumb": "thumbs/e009da8dc1c4.webp"
+  },
+  {
+   "id": "93e7fe994710",
+   "title": "Cap",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/93e7fe994710.ckpart",
+   "bytes": 5006,
+   "sha256": "ce14f8757f58350eb1af973d5becf9d305c3cc9f41902d66bedba5f6a4ddbe37",
+   "thumb": "thumbs/93e7fe994710.webp"
+  },
+  {
+   "id": "e0e5526bcd2f",
+   "title": "Clamp",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/e0e5526bcd2f.ckpart",
+   "bytes": 5390,
+   "sha256": "7259d34cbb74aec557931dc2a88df54a4cc9cfde77519bf5cda44da5b1d76fd6",
+   "thumb": "thumbs/e0e5526bcd2f.webp"
+  },
+  {
+   "id": "2f48f6de9941",
+   "title": "Chute",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/2f48f6de9941.ckpart",
+   "bytes": 3502,
+   "sha256": "9f261b09a97621e6b3830bcd5f9b4d731bdbff05e78668a0845e363184625b89",
+   "thumb": "thumbs/2f48f6de9941.webp"
+  },
+  {
+   "id": "481ada8cf314",
+   "title": "Enclosure",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/481ada8cf314.ckpart",
+   "bytes": 9202,
+   "sha256": "fe9d85840cc50bc6e92159d813a572a8c9a364bf83e5aba8d83e4a4d595571cf",
+   "thumb": "thumbs/481ada8cf314.webp"
+  },
+  {
+   "id": "37fa4d87ff46",
+   "title": "Leaf",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/37fa4d87ff46.ckpart",
+   "bytes": 1630,
+   "sha256": "21e8229f15bdc7938963e02bc7a6df7bc344dcc479a51c64a4f3f5a66ead0dfe",
+   "thumb": "thumbs/37fa4d87ff46.webp"
+  },
+  {
+   "id": "6fe946d1cd94",
+   "title": "Horizontal",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/6fe946d1cd94.ckpart",
+   "bytes": 7742,
+   "sha256": "a79b0c8ef210c4502459e5bafe07684142ed64489454dbd715e1b4a70716bcc2",
+   "thumb": "thumbs/6fe946d1cd94.webp"
+  },
+  {
+   "id": "75e320eaef59",
+   "title": "Body",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/75e320eaef59.ckpart",
+   "bytes": 3746,
+   "sha256": "3a906c1270e56dbab7296565972f54b3480bb05368582d3aad7690bae53e9393",
+   "thumb": "thumbs/75e320eaef59.webp"
+  },
+  {
+   "id": "f07571df2848",
+   "title": "Ring",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/f07571df2848.ckpart",
+   "bytes": 3172,
+   "sha256": "ca3f988a6f438e09a03aed2dc9230fecc0070e65c14f938cedecb89149d2c308",
+   "thumb": "thumbs/f07571df2848.webp"
+  },
+  {
+   "id": "5c0a18211e54",
+   "title": "Strap",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/5c0a18211e54.ckpart",
+   "bytes": 10826,
+   "sha256": "6d0d8793af0e986c84d4ce1e0d2f366c8a691bf95b2e7e48a81b3baba60f42cf",
+   "thumb": "thumbs/5c0a18211e54.webp"
+  },
+  {
+   "id": "386d9d7ae6b9",
+   "title": "Heatsink",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/386d9d7ae6b9.ckpart",
+   "bytes": 42343,
+   "sha256": "f8b0a3eb2540cf4c9854b7591becbcbc617c1b3fd4bdbfeced1b87aa374c09c7",
+   "thumb": "thumbs/386d9d7ae6b9.webp"
+  },
+  {
+   "id": "dec0537c4eb3",
+   "title": "Revolved body",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/dec0537c4eb3.ckpart",
+   "bytes": 2614,
+   "sha256": "f4a37b342fccccfc16a52013a349e253ca31c7ed738e94499e548dc7783a41f8",
+   "thumb": "thumbs/dec0537c4eb3.webp"
+  },
+  {
+   "id": "94ca4ed01266",
+   "title": "Bellows",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/94ca4ed01266.ckpart",
+   "bytes": 6246,
+   "sha256": "a5299d45123f053f6067cad73071a830981b8abd20779750102195c6b81c6319",
+   "thumb": "thumbs/94ca4ed01266.webp"
+  },
+  {
+   "id": "f8bd1d0f4085",
+   "title": "Part",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/f8bd1d0f4085.ckpart",
+   "bytes": 3282,
+   "sha256": "39d625ea13cba2414bffa4d8d0c75c882aeaf65db7a4d77aedd0affb3a2e636c",
+   "thumb": "thumbs/f8bd1d0f4085.webp"
+  },
+  {
+   "id": "6a06c872e70f",
+   "title": "Cross",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/6a06c872e70f.ckpart",
+   "bytes": 8286,
+   "sha256": "806d8a96546ce2a5f370790c2c45b949ba7b8588dd9d12ad7a24a4eaac3fa649",
+   "thumb": "thumbs/6a06c872e70f.webp"
+  },
+  {
+   "id": "81579d610c89",
+   "title": "Part",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/81579d610c89.ckpart",
+   "bytes": 2572,
+   "sha256": "7421fc4ee05f522e481db4432d84782dc8337ff8680b5856c1384df2e4df3d8c",
+   "thumb": "thumbs/81579d610c89.webp"
+  },
+  {
+   "id": "2872d354eb61",
+   "title": "Body",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/2872d354eb61.ckpart",
+   "bytes": 6238,
+   "sha256": "0c8b1d01f684e1393ff2efbcebd5b5dca950b757bbfc72ea824a3938f50f5fd8",
+   "thumb": "thumbs/2872d354eb61.webp"
+  },
+  {
+   "id": "359c58da9584",
+   "title": "Part",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/359c58da9584.ckpart",
+   "bytes": 3565,
+   "sha256": "a5865f697a57977abdb13088c1f337606440bb451b98442512144780175479fd",
+   "thumb": "thumbs/359c58da9584.webp"
+  },
+  {
+   "id": "a41d14b7e771",
+   "title": "Jaw",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/a41d14b7e771.ckpart",
+   "bytes": 5542,
+   "sha256": "d0d0bf9497fcf2e6bf19dd73b529d8fbe8c60ac29201c25309bbae2c0af6891a",
+   "thumb": "thumbs/a41d14b7e771.webp"
+  },
+  {
+   "id": "661ee7f9e898",
+   "title": "Part",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/661ee7f9e898.ckpart",
+   "bytes": 2003,
+   "sha256": "f0b18245d14d0b92698480fdcb120b975c7ec0c2cdaad3074d1e33ec4ee32113",
+   "thumb": "thumbs/661ee7f9e898.webp"
+  },
+  {
+   "id": "420e2a5df31e",
+   "title": "Torquewrenchhead",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/420e2a5df31e.ckpart",
+   "bytes": 22048,
+   "sha256": "6ee9223e9e9ede96d638e106d78bb8ae9967105f37098f2c294fcbf260d05be1",
+   "thumb": "thumbs/420e2a5df31e.webp"
+  },
+  {
+   "id": "d81eff0f43ac",
+   "title": "Lever",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/d81eff0f43ac.ckpart",
+   "bytes": 6509,
+   "sha256": "a662c5261e98347e330fa24e58c47958dd0d8a3cfe5509c5b5035653ab2149ba",
+   "thumb": "thumbs/d81eff0f43ac.webp"
+  },
+  {
+   "id": "cb8bb0dd7be4",
+   "title": "Brasslatch",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/cb8bb0dd7be4.ckpart",
+   "bytes": 3936,
+   "sha256": "9dc374bc6f351f6b99830089e1416a392a28db3c2f560d98272f83f2a8f54881",
+   "thumb": "thumbs/cb8bb0dd7be4.webp"
+  },
+  {
+   "id": "b65094cc4b6c",
+   "title": "Part",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/b65094cc4b6c.ckpart",
+   "bytes": 3871,
+   "sha256": "4c9af0a0e416b6590a5cd2330c79b0f425fdb8379289bb870bf1633f6788d5cd",
+   "thumb": "thumbs/b65094cc4b6c.webp"
+  },
+  {
+   "id": "9eacec2bcefa",
+   "title": "Socket",
+   "category": "parts",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/9eacec2bcefa.ckpart",
+   "bytes": 3004,
+   "sha256": "adfa181ac0f83d9f0ca68964599909ccc8640bb96b6883c01bbc38e01a042de6",
+   "thumb": "thumbs/9eacec2bcefa.webp"
+  },
+  {
+   "id": "8cec6a818888",
+   "title": "Plate with mounting tab",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/8cec6a818888.ckpart",
+   "bytes": 8492,
+   "sha256": "58fa2d6551bfeefe2b3b55cfa02dbe247e8ad8b54a899d74dc6511c64cbc62aa",
+   "thumb": "thumbs/8cec6a818888.webp"
+  },
+  {
+   "id": "9c63c0c8efb2",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/9c63c0c8efb2.ckpart",
+   "bytes": 34505,
+   "sha256": "f2dd2f229ad48ac2a890082e42adee522ee7da24ee3beed9551143b978bb876c",
+   "thumb": "thumbs/9c63c0c8efb2.webp"
+  },
+  {
+   "id": "62d8da3455d6",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/62d8da3455d6.ckpart",
+   "bytes": 6919,
+   "sha256": "85849241b12225e7ca0d90d73862be3552e03e9eee0bf4ac6c93ad4adfe1084d",
+   "thumb": "thumbs/62d8da3455d6.webp"
+  },
+  {
+   "id": "a3f4e7a66c53",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/a3f4e7a66c53.ckpart",
+   "bytes": 11946,
+   "sha256": "2b6532323a9ceddc383a848555d905a14fe9e17a8196364d21f8a1f6b4553cba",
+   "thumb": "thumbs/a3f4e7a66c53.webp"
+  },
+  {
+   "id": "59000759e45d",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/59000759e45d.ckpart",
+   "bytes": 7771,
+   "sha256": "9940826ac20f7799b9da07f5c0d8a51952dfdd2aba53c498910a506456fbeb3a",
+   "thumb": "thumbs/59000759e45d.webp"
+  },
+  {
+   "id": "fbf6738182ee",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/fbf6738182ee.ckpart",
+   "bytes": 8859,
+   "sha256": "9c2e8668f2746ae9ca9a45c0fc6301ac5709174b091c639258416558639b7a5a",
+   "thumb": "thumbs/fbf6738182ee.webp"
+  },
+  {
+   "id": "e1f83ad67694",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/e1f83ad67694.ckpart",
+   "bytes": 9359,
+   "sha256": "547096c49be64708309a0035fbd7cfb32ea1a668ac901edf1628201112338693",
+   "thumb": "thumbs/e1f83ad67694.webp"
+  },
+  {
+   "id": "420ef98b4f31",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/420ef98b4f31.ckpart",
+   "bytes": 3437,
+   "sha256": "ca716ac55fae175ec0d3cedfda7aabc3d89d4829a349232f792ff13dbeffc5ee",
+   "thumb": "thumbs/420ef98b4f31.webp"
+  },
+  {
+   "id": "c022e2e314c9",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/c022e2e314c9.ckpart",
+   "bytes": 14448,
+   "sha256": "b1b825251dbc5bfe9ae117c9f52f34386214e2ee7f8e532cce0d96502b3a9dd8",
+   "thumb": "thumbs/c022e2e314c9.webp"
+  },
+  {
+   "id": "54740bc9804d",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/54740bc9804d.ckpart",
+   "bytes": 7526,
+   "sha256": "b2e54e159f113d7ef44731e0bed741511e1949ee3701e06901b250657f259786",
+   "thumb": "thumbs/54740bc9804d.webp"
+  },
+  {
+   "id": "2e465048d959",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/2e465048d959.ckpart",
+   "bytes": 5911,
+   "sha256": "789d772133b1bfe8d481da0dfb19fc0a003792b02e7593462da2edb4eac81196",
+   "thumb": "thumbs/2e465048d959.webp"
+  },
+  {
+   "id": "b8c1abf95213",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/b8c1abf95213.ckpart",
+   "bytes": 7929,
+   "sha256": "a742496e24d45fca59a6b37f9d143ddbf9821e7a35bc03dfb6769e2e79f73ccf",
+   "thumb": "thumbs/b8c1abf95213.webp"
+  },
+  {
+   "id": "009389fed2d9",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/009389fed2d9.ckpart",
+   "bytes": 6140,
+   "sha256": "dbcdabc8ea41657a1e6e9faff392236fb21d3d6a67062b559c686723afa6d361",
+   "thumb": "thumbs/009389fed2d9.webp"
+  },
+  {
+   "id": "23cde6113f83",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/23cde6113f83.ckpart",
+   "bytes": 2896,
+   "sha256": "62050aedc67ef6994775479a3346dc927a8c0aff4e2ed3a4553b92ad87a19c43",
+   "thumb": "thumbs/23cde6113f83.webp"
+  },
+  {
+   "id": "66f9b50ef8c6",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/66f9b50ef8c6.ckpart",
+   "bytes": 6398,
+   "sha256": "e9c41aaced7af6fb51ddbf65015311fb3d0bada9d2dcb218b7e50afc77cc2af4",
+   "thumb": "thumbs/66f9b50ef8c6.webp"
+  },
+  {
+   "id": "c1778a657ca6",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/c1778a657ca6.ckpart",
+   "bytes": 2273,
+   "sha256": "033485aaed06befd4932458ec31cdc3126e03a52df099818a58779191bf9d100",
+   "thumb": "thumbs/c1778a657ca6.webp"
+  },
+  {
+   "id": "a0ab7f25d176",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/a0ab7f25d176.ckpart",
+   "bytes": 11830,
+   "sha256": "3780d84c03e096414ab73310e04cb9434ac24d81e41ecbc683ea9f5a5144f110",
+   "thumb": "thumbs/a0ab7f25d176.webp"
+  },
+  {
+   "id": "0638a92be56e",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/0638a92be56e.ckpart",
+   "bytes": 37984,
+   "sha256": "e4955d7e268ee8e11b118e2cc42e0b93132870759541a16879cba1656da21a27",
+   "thumb": "thumbs/0638a92be56e.webp"
+  },
+  {
+   "id": "4d2ee4e5dfe9",
+   "title": "Parametricmountingplate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/4d2ee4e5dfe9.ckpart",
+   "bytes": 13598,
+   "sha256": "6034157e7d29f81315d9a24239b88fb42117f50aeaf2b72dee3849366e4a6a18",
+   "thumb": "thumbs/4d2ee4e5dfe9.webp"
+  },
+  {
+   "id": "5ce504770826",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/5ce504770826.ckpart",
+   "bytes": 2540,
+   "sha256": "82fdf4d7daa6d5d433d22456bf73026b9774386f1a089782267a554c6d5efda9",
+   "thumb": "thumbs/5ce504770826.webp"
+  },
+  {
+   "id": "6810a40effd5",
+   "title": "Parametricplate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/6810a40effd5.ckpart",
+   "bytes": 7905,
+   "sha256": "791385835a9fb6c8cebdce347a231b7677f7c684caeaa9c096d9b683ceccac90",
+   "thumb": "thumbs/6810a40effd5.webp"
+  },
+  {
+   "id": "6f98e6d55eef",
+   "title": "Base plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/6f98e6d55eef.ckpart",
+   "bytes": 7025,
+   "sha256": "cd84d0cf218b929586924d4528b2c669d79e24d9d6d3383808602aa212c20e2f",
+   "thumb": "thumbs/6f98e6d55eef.webp"
+  },
+  {
+   "id": "cfea6c9b64b0",
+   "title": "Parametricplate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/cfea6c9b64b0.ckpart",
+   "bytes": 11361,
+   "sha256": "3d24c43ecf2407f052a312fa005a489ad431e7ef18a70f47c0bf27f7334c56dd",
+   "thumb": "thumbs/cfea6c9b64b0.webp"
+  },
+  {
+   "id": "b4bab17ca46e",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/b4bab17ca46e.ckpart",
+   "bytes": 6311,
+   "sha256": "71a999f511580adbd5da768d339338172755b3ed124aa638697aa0fe54ef2507",
+   "thumb": "thumbs/b4bab17ca46e.webp"
+  },
+  {
+   "id": "c7b51376291b",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/c7b51376291b.ckpart",
+   "bytes": 4924,
+   "sha256": "3d234e0fb7e05677dd5bf42b2a5147fcb7d19ff7a742d47f8a6abddc2856c92e",
+   "thumb": "thumbs/c7b51376291b.webp"
+  },
+  {
+   "id": "0eaf36043e85",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/0eaf36043e85.ckpart",
+   "bytes": 6786,
+   "sha256": "7f68394839c04fa98c576314e559506f3ae10ea0d593de67128876cdba74ce36",
+   "thumb": "thumbs/0eaf36043e85.webp"
+  },
+  {
+   "id": "9497149056c7",
+   "title": "Corner plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/9497149056c7.ckpart",
+   "bytes": 8026,
+   "sha256": "1725456dfc0b13848a0be8548eff5ff5a9c873d4363510ec323f9e7b81a37285",
+   "thumb": "thumbs/9497149056c7.webp"
+  },
+  {
+   "id": "2d231e7c509f",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/2d231e7c509f.ckpart",
+   "bytes": 10705,
+   "sha256": "bc0b8bbcefd79a61a7fcacfdf52739f9f656f0950cb042cbc5dff1844e47891d",
+   "thumb": "thumbs/2d231e7c509f.webp"
+  },
+  {
+   "id": "b21b99fb87ae",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/b21b99fb87ae.ckpart",
+   "bytes": 19526,
+   "sha256": "bd7053a845c20fbf403726503001186463e553c0931e21f9339d83adb34ca0f7",
+   "thumb": "thumbs/b21b99fb87ae.webp"
+  },
+  {
+   "id": "87a81b3da823",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/87a81b3da823.ckpart",
+   "bytes": 30762,
+   "sha256": "5104f11a6db403e3570c4c5dc6582ed3b8b5a2f96cb95b74c516a29e2f11a26a",
+   "thumb": "thumbs/87a81b3da823.webp"
+  },
+  {
+   "id": "b3db7642cfd0",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/b3db7642cfd0.ckpart",
+   "bytes": 11999,
+   "sha256": "700962d6deae916ccc8065b083c8d373e92d45f03951366e21cf73100bd5aed8",
+   "thumb": "thumbs/b3db7642cfd0.webp"
+  },
+  {
+   "id": "b451662bfda3",
+   "title": "Rib",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/b451662bfda3.ckpart",
+   "bytes": 6016,
+   "sha256": "a8656dd8cf455519e08aa7a55f8a733984197b0b6959cacc74880ffa84a39c14",
+   "thumb": "thumbs/b451662bfda3.webp"
+  },
+  {
+   "id": "3c8ef3136f47",
+   "title": "Chamferedplate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/3c8ef3136f47.ckpart",
+   "bytes": 2625,
+   "sha256": "613050da4a305e0d57513de0d913b8777b0afd259bf110338e29ec212ec411c0",
+   "thumb": "thumbs/3c8ef3136f47.webp"
+  },
+  {
+   "id": "80aba85d753c",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/80aba85d753c.ckpart",
+   "bytes": 8960,
+   "sha256": "50624509d291d23f0d5159a4acaef61bfa1b81053df98b5df2125a75b381eb77",
+   "thumb": "thumbs/80aba85d753c.webp"
+  },
+  {
+   "id": "8eba1536e683",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/8eba1536e683.ckpart",
+   "bytes": 22738,
+   "sha256": "769c801cfe6482dc363dcc29959dbb4ca15a1c1a572388cdeb3143604804cf21",
+   "thumb": "thumbs/8eba1536e683.webp"
+  },
+  {
+   "id": "dd7226ffa8b7",
+   "title": "Parametricplate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/dd7226ffa8b7.ckpart",
+   "bytes": 7194,
+   "sha256": "eb589818b897b94392c241abe42ab8f68c635d210ce026674db04b9d5fde2b7d",
+   "thumb": "thumbs/dd7226ffa8b7.webp"
+  },
+  {
+   "id": "2438f395fa0e",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/2438f395fa0e.ckpart",
+   "bytes": 7167,
+   "sha256": "31845624e869c46b2202e44046182c2cfad02bfa1b94526b7927b4ca8cc39365",
+   "thumb": "thumbs/2438f395fa0e.webp"
+  },
+  {
+   "id": "9de9fe08dd0f",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/9de9fe08dd0f.ckpart",
+   "bytes": 19475,
+   "sha256": "101d7e4e4d0f4f7f24da495284258bcff04382e203d887a66bd867a1e19d03e4",
+   "thumb": "thumbs/9de9fe08dd0f.webp"
+  },
+  {
+   "id": "4a835b7a748e",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/4a835b7a748e.ckpart",
+   "bytes": 7018,
+   "sha256": "b59c18562aa30bcf6f671b1867a788b8ff9bf548af0b8d375a4f61ce6da7aaab",
+   "thumb": "thumbs/4a835b7a748e.webp"
+  },
+  {
+   "id": "3a00f3d7beb0",
+   "title": "Baseplate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/3a00f3d7beb0.ckpart",
+   "bytes": 6066,
+   "sha256": "b14c53075657d95dc78cc9ac72ecac4c5c6b0861b6d924a6ee3d68cce3dda26f",
+   "thumb": "thumbs/3a00f3d7beb0.webp"
+  },
+  {
+   "id": "499ac48b52c7",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/499ac48b52c7.ckpart",
+   "bytes": 9685,
+   "sha256": "30d566d5b4f603ad53c300f94663e8c076e840267d27cbc3a2f942a918c124f5",
+   "thumb": "thumbs/499ac48b52c7.webp"
+  },
+  {
+   "id": "70287c67e771",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/70287c67e771.ckpart",
+   "bytes": 9240,
+   "sha256": "5cf6ff6424cc539ea33bcd75ec80847a79cabd216277186357a5a97e3bbe4884",
+   "thumb": "thumbs/70287c67e771.webp"
+  },
+  {
+   "id": "29e75e5a5959",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/29e75e5a5959.ckpart",
+   "bytes": 16294,
+   "sha256": "712fb175a5fc683d9e84b5e5dd75bf2ccf08ca2ef19a98740827dfb27e56405e",
+   "thumb": "thumbs/29e75e5a5959.webp"
+  },
+  {
+   "id": "0af1f8ce72d3",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/0af1f8ce72d3.ckpart",
+   "bytes": 4115,
+   "sha256": "df892d962148ecc18d822ff0314723bdac6c745bdbef77d4aca6ccb873a3b8a2",
+   "thumb": "thumbs/0af1f8ce72d3.webp"
+  },
+  {
+   "id": "e458325a3b68",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/e458325a3b68.ckpart",
+   "bytes": 8378,
+   "sha256": "34cd7dd5bbd0599657be4e1a9606da410aa8f71fd10bf3ffc8d5b9f0150f6f7e",
+   "thumb": "thumbs/e458325a3b68.webp"
+  },
+  {
+   "id": "1c1546c8701d",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/1c1546c8701d.ckpart",
+   "bytes": 6487,
+   "sha256": "867a94d6c2b73010d3c68ff91d312811b6af5ec6992b56c5d335678ef8c1953c",
+   "thumb": "thumbs/1c1546c8701d.webp"
+  },
+  {
+   "id": "7b914cace638",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/7b914cace638.ckpart",
+   "bytes": 6895,
+   "sha256": "eb1aa04b917277c69b98000b531aecc4858459f14335175e99efc56347e6a3ec",
+   "thumb": "thumbs/7b914cace638.webp"
+  },
+  {
+   "id": "27cf760280e1",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/27cf760280e1.ckpart",
+   "bytes": 6429,
+   "sha256": "97374a2e2af2bf83fd02dcfb097a691562d754eede5e4a8384dd18055aca1f89",
+   "thumb": "thumbs/27cf760280e1.webp"
+  },
+  {
+   "id": "626daf25491f",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/626daf25491f.ckpart",
+   "bytes": 14288,
+   "sha256": "da45679b6cf64ed23b5553cd4fd1603921a03102a644b6463c3655eb9e2be5ec",
+   "thumb": "thumbs/626daf25491f.webp"
+  },
+  {
+   "id": "6f2a3bfca209",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/6f2a3bfca209.ckpart",
+   "bytes": 7074,
+   "sha256": "258ea4ec3c0a7314dd56d7729310276088d1eb20285280fd8b5b195f3c185678",
+   "thumb": "thumbs/6f2a3bfca209.webp"
+  },
+  {
+   "id": "2d3cb3d34ac8",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/2d3cb3d34ac8.ckpart",
+   "bytes": 20664,
+   "sha256": "ab493533d3009958664ad130ae4063a932141bcbdc22c3bf5c07c86615e10e19",
+   "thumb": "thumbs/2d3cb3d34ac8.webp"
+  },
+  {
+   "id": "b2537577e3fb",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/b2537577e3fb.ckpart",
+   "bytes": 8414,
+   "sha256": "ba54ad7e578ed0893c23293b6f7008928f1583ece7a0ca7edbdc62db0ffff954",
+   "thumb": "thumbs/b2537577e3fb.webp"
+  },
+  {
+   "id": "afee4b57b453",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/afee4b57b453.ckpart",
+   "bytes": 7657,
+   "sha256": "6439691ba59935e2c0dc3dcb0f28d5f49a77b8e1185561a73938039cd905a89a",
+   "thumb": "thumbs/afee4b57b453.webp"
+  },
+  {
+   "id": "a5e0156defde",
+   "title": "Frame outer",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/a5e0156defde.ckpart",
+   "bytes": 8139,
+   "sha256": "6710333fdceec757db3c052e88e7f3781af078c3012b9b27ebd0eb8b24f130b4",
+   "thumb": "thumbs/a5e0156defde.webp"
+  },
+  {
+   "id": "2b6c69615d81",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/2b6c69615d81.ckpart",
+   "bytes": 10490,
+   "sha256": "ad711df9fef4e920cd272cb10d996220c50c066a01633a612501b0d8bf8bd649",
+   "thumb": "thumbs/2b6c69615d81.webp"
+  },
+  {
+   "id": "c8d67856c717",
+   "title": "Hexboss",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/c8d67856c717.ckpart",
+   "bytes": 5883,
+   "sha256": "9e325680d25dc6f886d3836d73e1df0957f5a8485c0915cabc1ad6ec8dab7ebe",
+   "thumb": "thumbs/c8d67856c717.webp"
+  },
+  {
+   "id": "2dec5af9ee03",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/2dec5af9ee03.ckpart",
+   "bytes": 5749,
+   "sha256": "e7dfdc6ae2ea154196377974a4a44c091cdba193271fb6e60c05b04f1f7d3426",
+   "thumb": "thumbs/2dec5af9ee03.webp"
+  },
+  {
+   "id": "145761a720d0",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/145761a720d0.ckpart",
+   "bytes": 6159,
+   "sha256": "346c34b4203bb0bd725bb11aacb16fabd2da8146d6f94bcfaddcb72ffb4b927f",
+   "thumb": "thumbs/145761a720d0.webp"
+  },
+  {
+   "id": "c6edc3106dfa",
+   "title": "Baseplate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/c6edc3106dfa.ckpart",
+   "bytes": 7808,
+   "sha256": "a4e31bcfa52e1fcd3172ca41786ea185d6ba05e808fa3a1ced204163c9c96abe",
+   "thumb": "thumbs/c6edc3106dfa.webp"
+  },
+  {
+   "id": "e370a39a71ff",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/e370a39a71ff.ckpart",
+   "bytes": 9641,
+   "sha256": "bca0c1ece9fdb164068f6727def491e858129b66cb9213db754133fd3bf0b352",
+   "thumb": "thumbs/e370a39a71ff.webp"
+  },
+  {
+   "id": "23f27c3f9ead",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/23f27c3f9ead.ckpart",
+   "bytes": 11672,
+   "sha256": "eee0d219944164b2f7713f9fb7bd3dedcc3eaae3966d9669eca347bd82b457ad",
+   "thumb": "thumbs/23f27c3f9ead.webp"
+  },
+  {
+   "id": "75ab17384bed",
+   "title": "Baseplate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/75ab17384bed.ckpart",
+   "bytes": 18224,
+   "sha256": "dca03a84dbc57baccbf7b81f4232617a4c66544ef1aebb614f193a0eaf787250",
+   "thumb": "thumbs/75ab17384bed.webp"
+  },
+  {
+   "id": "622db7029049",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/622db7029049.ckpart",
+   "bytes": 2774,
+   "sha256": "7581aa4e2f6d9e6dd63bccb2a3cde6b407f61df270f5b13eb113900e9b44658b",
+   "thumb": "thumbs/622db7029049.webp"
+  },
+  {
+   "id": "07cc7f030be6",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/07cc7f030be6.ckpart",
+   "bytes": 8011,
+   "sha256": "97befb8638c645d30eb28755fce56c77b48794baf5b0ddd25293ef052f637a27",
+   "thumb": "thumbs/07cc7f030be6.webp"
+  },
+  {
+   "id": "9795b6ceefd2",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/9795b6ceefd2.ckpart",
+   "bytes": 6795,
+   "sha256": "4edea5fb89a2c61c278148b74b77850e1e9212b91a84371a4a820b24522f6bf8",
+   "thumb": "thumbs/9795b6ceefd2.webp"
+  },
+  {
+   "id": "3a322799942a",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/3a322799942a.ckpart",
+   "bytes": 6935,
+   "sha256": "9fc3893eecafd1110ae8d53756d9178acc884ed769e6ba0e86d106fcb273c368",
+   "thumb": "thumbs/3a322799942a.webp"
+  },
+  {
+   "id": "003d0d266600",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/003d0d266600.ckpart",
+   "bytes": 11180,
+   "sha256": "905734450507550b5e11a39ae64e98fc69c1e4a92dcdd89a60db3684ec89d883",
+   "thumb": "thumbs/003d0d266600.webp"
+  },
+  {
+   "id": "1c4d1d1f35d2",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/1c4d1d1f35d2.ckpart",
+   "bytes": 7563,
+   "sha256": "e1f76d06af8491523a73338af27ea6f19ef398483177a5b76a7c02455eda5e66",
+   "thumb": "thumbs/1c4d1d1f35d2.webp"
+  },
+  {
+   "id": "ec7cbca44081",
+   "title": "Plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/ec7cbca44081.ckpart",
+   "bytes": 1574,
+   "sha256": "12d0e236eb8df65269389b41ef6a573b49b3709c94306944ae5a0cb1b76a48d6",
+   "thumb": "thumbs/ec7cbca44081.webp"
+  },
+  {
+   "id": "d3387390f09c",
+   "title": "Parametric plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/d3387390f09c.ckpart",
+   "bytes": 7444,
+   "sha256": "3ee9c7aced97bdb22c5e754adc65ec97b6e6e878bece9b4d7608f4664b8855a8",
+   "thumb": "thumbs/d3387390f09c.webp"
+  },
+  {
+   "id": "b2a1e2362954",
+   "title": "Plate and peripheral rib",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/b2a1e2362954.ckpart",
+   "bytes": 8162,
+   "sha256": "ca7bfe2bfae82013c8c64842eb14bd2acd779edb7905b0347af6f7a8297d40d5",
+   "thumb": "thumbs/b2a1e2362954.webp"
+  },
+  {
+   "id": "b3671e86fee5",
+   "title": "Base plate",
+   "category": "plates",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/b3671e86fee5.ckpart",
+   "bytes": 16968,
+   "sha256": "cd21bab4093270a25294c60c65a83e4a82e72e319660b910281853c3e0408a0c",
+   "thumb": "thumbs/b3671e86fee5.webp"
+  },
+  {
+   "id": "76ad36a2734c",
+   "title": "Channel",
+   "category": "rails and profiles",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/76ad36a2734c.ckpart",
+   "bytes": 6316,
+   "sha256": "91b2fef6f538fe51bdcf1b680b239d4dfba9f559416037f9fcf18764d24564c4",
+   "thumb": "thumbs/76ad36a2734c.webp"
+  },
+  {
+   "id": "5d20181a8444",
+   "title": "Channel",
+   "category": "rails and profiles",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/5d20181a8444.ckpart",
+   "bytes": 7110,
+   "sha256": "401e21c502c34682f7a929e96dd7f6d6f2636b9c142c8ee9bbbcf3b772298467",
+   "thumb": "thumbs/5d20181a8444.webp"
+  },
+  {
+   "id": "611e2d2182df",
+   "title": "Channel",
+   "category": "rails and profiles",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/611e2d2182df.ckpart",
+   "bytes": 4775,
+   "sha256": "ed93d3817b5886a2799934b6ed0362d99de780b59e23903e31c0093ba8a04f66",
+   "thumb": "thumbs/611e2d2182df.webp"
+  },
+  {
+   "id": "4e620722c32e",
+   "title": "Channel",
+   "category": "rails and profiles",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/4e620722c32e.ckpart",
+   "bytes": 2902,
+   "sha256": "c4a9360e7739b1f2082e67ca5d3c2cba05dab79d02db7355b7f79049829b06ec",
+   "thumb": "thumbs/4e620722c32e.webp"
+  },
+  {
+   "id": "b870b28c882b",
+   "title": "Channel",
+   "category": "rails and profiles",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/b870b28c882b.ckpart",
+   "bytes": 5779,
+   "sha256": "fc6a247b8dd6465b5edab4fd14312514e58520186cc46ae8c821fb2203d9b622",
+   "thumb": "thumbs/b870b28c882b.webp"
+  },
+  {
+   "id": "3e469cae5a11",
+   "title": "Rail",
+   "category": "rails and profiles",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/3e469cae5a11.ckpart",
+   "bytes": 10013,
+   "sha256": "269a5198d601b844c92bc75060f906e8652439b9a5e0b0a37739e4e1cc862e47",
+   "thumb": "thumbs/3e469cae5a11.webp"
+  },
+  {
+   "id": "d87956fa51c1",
+   "title": "Channel",
+   "category": "rails and profiles",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/d87956fa51c1.ckpart",
+   "bytes": 4893,
+   "sha256": "084c4ca7c252fd221c06fff569928820fcb9bb997758bb35802ebddc89011a8c",
+   "thumb": "thumbs/d87956fa51c1.webp"
+  },
+  {
+   "id": "60e7bdbbe1f9",
+   "title": "Beam",
+   "category": "rails and profiles",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/60e7bdbbe1f9.ckpart",
+   "bytes": 2629,
+   "sha256": "d5fb25eb778fdacfe1517e352f296f5a0ba32c188031f28aae04194c13af731c",
+   "thumb": "thumbs/60e7bdbbe1f9.webp"
+  },
+  {
+   "id": "b55f605e38d8",
+   "title": "Spacer",
+   "category": "spacers",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/b55f605e38d8.ckpart",
+   "bytes": 18983,
+   "sha256": "148399a985b6a4eca93702cc143c3e98da5867791cdb3b923fede7eaf4c0e258",
+   "thumb": "thumbs/b55f605e38d8.webp"
+  },
+  {
+   "id": "e7c813ebf81d",
+   "title": "Spacer",
+   "category": "spacers",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/e7c813ebf81d.ckpart",
+   "bytes": 3385,
+   "sha256": "fdc7d653ad31086cb6cc7e4d373b15777837d482a38fde50812429a8ae3a742f",
+   "thumb": "thumbs/e7c813ebf81d.webp"
+  },
+  {
+   "id": "9d4c95ca149a",
+   "title": "Spacer",
+   "category": "spacers",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/9d4c95ca149a.ckpart",
+   "bytes": 7012,
+   "sha256": "f5322a403f9482995bc7cfca30e77271cb11d13fa433233668d7ba5f52acebeb",
+   "thumb": "thumbs/9d4c95ca149a.webp"
+  },
+  {
+   "id": "5f9bba46e055",
+   "title": "Spacer",
+   "category": "spacers",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/5f9bba46e055.ckpart",
+   "bytes": 5873,
+   "sha256": "c18748727137c497510353ff3370337d0d21f0c55bc5392506d6b12e54787323",
+   "thumb": "thumbs/5f9bba46e055.webp"
+  },
+  {
+   "id": "92b2335064a7",
+   "title": "Spacer",
+   "category": "spacers",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/92b2335064a7.ckpart",
+   "bytes": 10982,
+   "sha256": "7aba9bb45064eeafe0546c18a6d92f7b73c7e9c08ada3267fe018403b279afb4",
+   "thumb": "thumbs/92b2335064a7.webp"
+  },
+  {
+   "id": "bafc22268266",
+   "title": "Spacer",
+   "category": "spacers",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/bafc22268266.ckpart",
+   "bytes": 8453,
+   "sha256": "5b71f783a716d2fecf6970bd5fcdc9ba54c2655a9bcb037eba228c4cc331d0a3",
+   "thumb": "thumbs/bafc22268266.webp"
+  },
+  {
+   "id": "ac90a3523392",
+   "title": "Spacer",
+   "category": "spacers",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/ac90a3523392.ckpart",
+   "bytes": 9055,
+   "sha256": "b2299e0ad9653d9d266fc030ef82554115f4c3fb77b316d2ace2db132503a9dc",
+   "thumb": "thumbs/ac90a3523392.webp"
+  },
+  {
+   "id": "aee0c080aa79",
+   "title": "Spacer",
+   "category": "spacers",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/aee0c080aa79.ckpart",
+   "bytes": 3165,
+   "sha256": "75786cf40cbce3654086c3ddc748807c345664e435459db5aa9a340786cd4e87",
+   "thumb": "thumbs/aee0c080aa79.webp"
+  },
+  {
+   "id": "18e04f965e43",
+   "title": "Tube",
+   "category": "tubes and pipes",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/18e04f965e43.ckpart",
+   "bytes": 6249,
+   "sha256": "ce5efc616f0db5537180a8086165d4007e1ecdbd0f2dc9273369d132537b7b29",
+   "thumb": "thumbs/18e04f965e43.webp"
+  },
+  {
+   "id": "e36f3f2f3960",
+   "title": "Tube",
+   "category": "tubes and pipes",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/e36f3f2f3960.ckpart",
+   "bytes": 10478,
+   "sha256": "f3424ba47f3a3d2a418d58a18550d01a4bb2fd6bb89eb2837853e0869e7253d8",
+   "thumb": "thumbs/e36f3f2f3960.webp"
+  },
+  {
+   "id": "bd866079a134",
+   "title": "Tube",
+   "category": "tubes and pipes",
+   "tags": [
+    "parametric"
+   ],
+   "file": "p/bd866079a134.ckpart",
+   "bytes": 4659,
+   "sha256": "c22fb52a78d6bf903385713c94cc7f77fffdec912490ccb7d5172b2946f863ba",
+   "thumb": "thumbs/bd866079a134.webp"
+  }
+ ]
+}
