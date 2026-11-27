@@ -7,6 +7,7 @@ Catalog > Libraries > **+ Add library**, then paste the address of a library bel
 
 | Library | Parts | With picture | Address to paste |
 |---|---:|---:|---|
+| Sand3D highlights (CAD) | 400 | 400 | `https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-highlights-cad/library.json` |
 | Sand3D CAD parts 01 | 2,524 | 2,524 | `https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-cad-parts-01/library.json` |
 | Sand3D CAD parts 02 | 2,533 | 2,533 | `https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-cad-parts-02/library.json` |
 | Sand3D CAD parts 03 | 2,519 | 2,519 | `https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-cad-parts-03/library.json` |
@@ -17,7 +18,9 @@ Catalog > Libraries > **+ Add library**, then paste the address of a library bel
 | Sand3D CAD parts 08 | 2,514 | 2,514 | `https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-cad-parts-08/library.json` |
 | Sand3D CAD parts 09 | 417 | 417 | `https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-cad-parts-09/library.json` |
 
-**20,568 parts in 9 libraries.**
+**20,568 parts in 9 libraries**; the highlights library repeats 400 of those parts.
+
+**Start with the highlights library.** It holds the 400 most interesting CAD parts, chosen by rules: parametric, nothing left out by the converter, a meaningful name, a good match to the dataset reference, and no near-duplicates. The other libraries hold everything that builds, including many plain or odd parts.
 
 ## Things that move
 
