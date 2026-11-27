@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+raw/
+stage/
+parquet/
+final/
+report/
+todo/
+hub-out/
