@@ -99,7 +99,12 @@ function namesFor(part, raw, res) {
   return arr;
 }
 
-const files = readdirSync(IN).filter((f) => f.endsWith('.ckpart')).sort().filter((_, i) => i % +SHARDS === +SHARD);
+let files = readdirSync(IN).filter((f) => f.endsWith('.ckpart')).sort();
+if (process.env.ORDER) {            // process in the dataset's row order (a JSON list of ids), so libraries complete one after another
+  const pos = new Map(JSON.parse(readFileSync(process.env.ORDER, 'utf8')).map((id, i) => [id, i]));
+  files.sort((a, b) => (pos.get(a.slice(0, -7)) ?? 1e12) - (pos.get(b.slice(0, -7)) ?? 1e12));
+}
+files = files.filter((_, i) => i % +SHARDS === +SHARD);
 for (const f of files) {
   const t0 = performance.now(); const id = f.replace('.ckpart', '');
   const line = { id };

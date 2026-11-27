@@ -15,6 +15,8 @@ for f in sorted(os.listdir('stage/%s'%ds)):
     if f.endswith('.ckpart') and f[:-7] not in done:
         os.symlink(os.path.abspath('stage/%s/%s'%(ds,f)),os.path.join(todo,f)); n+=1
 print(ds,'to do',n,'already reported',len(done),flush=True)
-procs=[subprocess.Popen(['node','hub_worker.mjs',W,todo,'final/%s'%ds,'report/%s.jsonl'%ds,str(k),str(N)]) for k in range(N)]
+env=dict(os.environ)
+if os.path.exists('order_%s.json'%ds): env['ORDER']=os.path.abspath('order_%s.json'%ds)
+procs=[subprocess.Popen(['node','hub_worker.mjs',W,todo,'final/%s'%ds,'report/%s.jsonl'%ds,str(k),str(N)],env=env) for k in range(N)]
 for p in procs: p.wait()
 print(ds,'finished',flush=True)

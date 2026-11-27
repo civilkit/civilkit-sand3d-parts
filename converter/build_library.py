@@ -7,7 +7,7 @@ ALLOW={'Apache-2.0','MIT','BSD-2-Clause','BSD-3-Clause','CC0-1.0','CC-BY-4.0','C
 SETS={'sand3d-cad':('Sand3D CAD parts','Parametric CAD parts: each is a short Sand3D program rebuilt as a CadKit history with its dimensions as document variables.'),
       'sand3d-automate':('Sand3D mechanisms (automate)','Mechanism assemblies from the Sand3D automate set, rebuilt as CadKit assemblies with joints, colours and a stored motion study.'),
       'sand3d-articraft':('Sand3D objects (articraft)','Everyday articulated objects from the Sand3D articraft set (lamps, tools, appliances), rebuilt as CadKit assemblies with joints and a stored motion study.')}
-CREDIT=' Source programs: Sandflow/sand3d datasets on Hugging Face (CC-BY-4.0; each part also credits its own source licence and attribution inside the file). Converted to CivilKit parts by an automatic converter (see the converter folder); some parts approximate the original mesh.'
+CREDIT=' Source programs: Sandflow/sand3d datasets on Hugging Face (CC-BY-4.0; each part also credits its own source licence and attribution inside the file). Converted to CivilKit parts by an automatic converter (see the converter folder of the repository); some parts approximate the original mesh.'
 meta={}
 # licence gate: only rows that say license_status ok and carry a permissive source licence
 gate={}; excluded=collections.Counter(); order={}
