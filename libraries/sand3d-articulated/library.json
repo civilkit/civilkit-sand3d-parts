@@ -2,7 +2,7 @@
 "format":"fwlib",
 "version":1,
 "name":"Sand3D articulated objects",
-"description":"Articulated objects from the Sand3D articraft dataset: each has hinge joints and a stored Motion study. Open one by dragging its file into CivilKit; inserting from the catalogue adds the parts but not yet the Motion study. Source programs: Articraft Data (CC-BY-4.0) via the Sandflow/sand3d datasets on Hugging Face; each part credits its source inside the file. Converted to CivilKit assemblies by an automatic converter (see the converter folder of the repository); only joints that hinge are driven.",
+"description":"Articulated objects from the Sand3D articraft dataset: each has hinge joints and a stored Motion study. Use Open in the Library browser to open one with its Motion study; inserting into another document keeps the study from CivilKit 0.8.26 on. Source programs: Articraft Data (CC-BY-4.0) via the Sandflow/sand3d datasets on Hugging Face; each part credits its source inside the file. Converted to CivilKit assemblies by an automatic converter (see the converter folder of the repository); only joints that hinge are driven.",
 "homepage":"https://huggingface.co/datasets/Sandflow/sand3d-articraft",
 "licence":"CC-BY-4.0",
 "parts":[

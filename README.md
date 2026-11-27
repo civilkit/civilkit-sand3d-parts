@@ -25,7 +25,7 @@ Catalog > Libraries > **+ Add library**, then paste the address of a library bel
 
 ## Articulated objects
 
-**15 objects with hinge joints and a stored Motion study**, from the Articraft data in the Sand3D set (CC-BY-4.0). To get one with its Motion study working, download the file and drag it into CivilKit (File > Open). Inserting from the Catalog adds the parts but not yet the Motion study. Only objects that were checked are published: the ones whose joints did not solve correctly, or that have no hinge, are left out. Of the articraft programs, only these few have been converted and checked so far.
+**15 objects with hinge joints and a stored Motion study**, from the Articraft data in the Sand3D set (CC-BY-4.0). Use the Open button on its card in the Library browser (or drag the downloaded file into CivilKit) and it opens as its own document with the Motion study working. Inserting one into another document keeps its Motion study from CivilKit 0.8.26 on; older versions add the parts and mates but not the study. Only objects that were checked are published: the ones whose joints did not solve correctly, or that have no hinge, are left out. Of the articraft programs, only these few have been converted and checked so far.
 
 - [Benchtop monocular laboratory microscope](https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-articulated/p/95cd3f56865f.ckpart)
 - [Camcorder with flipout screen](https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-articulated/p/218d0660d266.ckpart)
@@ -89,7 +89,7 @@ Picked by hand from the 20,568 CAD parts; every picture is the part as CivilKit 
 |---|---:|---:|---:|---:|---:|
 | CAD parts | 24,495 | 20,795 (85%) | 20,568 | 2,409 (2,004 dropped + 487 approximated, 82 both) | 20,568 |
 | Mechanisms (automate) | 3,169 | 1,767 (56%) | 1,733 | 356 (356 dropped + 0 approximated, 0 both) | pending |
-| Objects (articraft) | 9,209 | 467 (5%) | pending | pending | pending |
+| Objects (articraft) | 9,209 | 467 (5%) | 1,589 | 13 (13 dropped + 0 approximated, 0 both) | pending |
 
 **CAD: 20,568 parts published, every one with zero kernel errors; 2,409 of them (12%) had a feature dropped or approximated by the clean-up.**
 
