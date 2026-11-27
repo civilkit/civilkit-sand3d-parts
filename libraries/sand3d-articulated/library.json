@@ -1,0 +1,205 @@
+{
+"format":"fwlib",
+"version":1,
+"name":"Sand3D articulated objects",
+"description":"Articulated objects from the Sand3D articraft dataset: each has hinge joints and a stored Motion study. Open one by dragging its file into CivilKit; inserting from the catalogue adds the parts but not yet the Motion study. Source programs: Articraft Data (CC-BY-4.0) via the Sandflow/sand3d datasets on Hugging Face; each part credits its source inside the file. Converted to CivilKit assemblies by an automatic converter (see the converter folder of the repository); only joints that hinge are driven.",
+"homepage":"https://huggingface.co/datasets/Sandflow/sand3d-articraft",
+"licence":"CC-BY-4.0",
+"parts":[
+{
+"id":"95cd3f56865f",
+"title":"Benchtop monocular laboratory microscope",
+"category":"articulated objects",
+"tags":[
+"articulated",
+"motion"
+],
+"file":"p/95cd3f56865f.ckpart",
+"bytes":32132,
+"sha256":"4da91efb2d20d3eabc40cde2e5e6215f536ee29d7efcd945b6584907684f16eb",
+"thumb":"thumbs/95cd3f56865f.webp"
+},
+{
+"id":"218d0660d266",
+"title":"Camcorder with flipout screen",
+"category":"articulated objects",
+"tags":[
+"articulated",
+"motion"
+],
+"file":"p/218d0660d266.ckpart",
+"bytes":25660,
+"sha256":"7c13e7602358c5c038b48ba4d092e1f92135cd15f8f02fa1dc7a9f0ae44ef68c",
+"thumb":"thumbs/218d0660d266.webp"
+},
+{
+"id":"906688ffa252",
+"title":"Dj equipment",
+"category":"articulated objects",
+"tags":[
+"articulated",
+"motion"
+],
+"file":"p/906688ffa252.ckpart",
+"bytes":100026,
+"sha256":"478cf9835a62e1d7be54a640859404357c991f7f4504ceea6ad16da4624f91e3",
+"thumb":"thumbs/906688ffa252.webp"
+},
+{
+"id":"67c222fb95c5",
+"title":"Floodlight mast with tilt head",
+"category":"articulated objects",
+"tags":[
+"articulated",
+"motion"
+],
+"file":"p/67c222fb95c5.ckpart",
+"bytes":132466,
+"sha256":"0a6b0d4a51ea0d576ebae4341bc9f327c7a633b95b27d3253ab5ce4e2acf9384",
+"thumb":"thumbs/67c222fb95c5.webp"
+},
+{
+"id":"9090c3d32ee1",
+"title":"Louvered shutter assembly",
+"category":"articulated objects",
+"tags":[
+"articulated",
+"motion"
+],
+"file":"p/9090c3d32ee1.ckpart",
+"bytes":68753,
+"sha256":"1fcd6ed8015885100c749cb41ce87ef9e74ab9e786a7f13ddc61441581fcea1a",
+"thumb":"thumbs/9090c3d32ee1.webp"
+},
+{
+"id":"77f21b5bf1c0",
+"title":"Parabolic dish on azimuth elevation mount",
+"category":"articulated objects",
+"tags":[
+"articulated",
+"motion"
+],
+"file":"p/77f21b5bf1c0.ckpart",
+"bytes":29359,
+"sha256":"5ccf2dd648225dbd3946ab294ba055e145d9a31c13b85c657521eb2b7c4ef275",
+"thumb":"thumbs/77f21b5bf1c0.webp"
+},
+{
+"id":"d57343d8277c",
+"title":"Robotic leg",
+"category":"articulated objects",
+"tags":[
+"articulated",
+"motion"
+],
+"file":"p/d57343d8277c.ckpart",
+"bytes":28367,
+"sha256":"cdd81c7d38eddd38141210d464be5e99cb84856635b1e9747ab186ca8671fc79",
+"thumb":"thumbs/d57343d8277c.webp"
+},
+{
+"id":"4259630107f7",
+"title":"Simple drying rack",
+"category":"articulated objects",
+"tags":[
+"articulated",
+"motion"
+],
+"file":"p/4259630107f7.ckpart",
+"bytes":125343,
+"sha256":"c9adea05fe38b7ae46597d0ffc2c9fd681d3357fb137b2e234d4931274782bfd",
+"thumb":"thumbs/4259630107f7.webp"
+},
+{
+"id":"6d2af698fad0",
+"title":"Threejoint revolute chain",
+"category":"articulated objects",
+"tags":[
+"articulated",
+"motion"
+],
+"file":"p/6d2af698fad0.ckpart",
+"bytes":26914,
+"sha256":"a5ccec06631ffe4337600b010584e4423e06fd96a7141288aee7d21f1f48d392",
+"thumb":"thumbs/6d2af698fad0.webp"
+},
+{
+"id":"dbb0eb593ab6",
+"title":"Watch winder box with hinged lid",
+"category":"articulated objects",
+"tags":[
+"articulated",
+"motion"
+],
+"file":"p/dbb0eb593ab6.ckpart",
+"bytes":28504,
+"sha256":"f98a7d6bb0ec42906e2f77cbd7637188e966e833283877fcfb386641841f0fef",
+"thumb":"thumbs/dbb0eb593ab6.webp"
+},
+{
+"id":"27a0e6fc3ca2",
+"title":"Astronomical telescope on tripod",
+"category":"articulated objects",
+"tags":[
+"articulated",
+"motion"
+],
+"file":"p/27a0e6fc3ca2.ckpart",
+"bytes":19732,
+"sha256":"a3e2b3491e0a1012a0c3eb0732b798167e6ab1114eddd6f0bd80247324f4f956",
+"thumb":"thumbs/27a0e6fc3ca2.webp"
+},
+{
+"id":"e8f21744d52f",
+"title":"Bicycle crankset and pedal assembly",
+"category":"articulated objects",
+"tags":[
+"articulated",
+"motion"
+],
+"file":"p/e8f21744d52f.ckpart",
+"bytes":30457,
+"sha256":"7fdd7c19391cd4c45b1f09bd2771384c43404729beb4427033387bbb987c33c2",
+"thumb":"thumbs/e8f21744d52f.webp"
+},
+{
+"id":"fa3eb8997392",
+"title":"Internet router",
+"category":"articulated objects",
+"tags":[
+"articulated",
+"motion"
+],
+"file":"p/fa3eb8997392.ckpart",
+"bytes":58577,
+"sha256":"aa8278a688a1a1d800b5aae99806f291b85164238a297d568966af8e0530a94a",
+"thumb":"thumbs/fa3eb8997392.webp"
+},
+{
+"id":"912a9c30736d",
+"title":"Offsetaxis rotary stack",
+"category":"articulated objects",
+"tags":[
+"articulated",
+"motion"
+],
+"file":"p/912a9c30736d.ckpart",
+"bytes":22107,
+"sha256":"1ae28a85915e8d2b54b8df0c21b3de558b3d665628af6cf3500eca8ab21e32d7",
+"thumb":"thumbs/912a9c30736d.webp"
+},
+{
+"id":"3c063889709c",
+"title":"Zippo lighter",
+"category":"articulated objects",
+"tags":[
+"articulated",
+"motion"
+],
+"file":"p/3c063889709c.ckpart",
+"bytes":39866,
+"sha256":"c290bbeac24e2a818ff91b98eae54757e6b9c885bc725fd1059ad7e2f0ddb3d9",
+"thumb":"thumbs/3c063889709c.webp"
+}
+]
+}

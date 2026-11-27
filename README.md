@@ -8,6 +8,7 @@ Catalog > Libraries > **+ Add library**, then paste the address of a library bel
 | Library | Parts | With picture | Address to paste |
 |---|---:|---:|---|
 | Sand3D highlights (CAD) | 133 | 133 | `https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-highlights-cad/library.json` |
+| Sand3D articulated objects | 15 | 15 | `https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-articulated/library.json` |
 | Sand3D CAD parts 01 | 2,524 | 2,524 | `https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-cad-parts-01/library.json` |
 | Sand3D CAD parts 02 | 2,533 | 2,533 | `https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-cad-parts-02/library.json` |
 | Sand3D CAD parts 03 | 2,519 | 2,519 | `https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-cad-parts-03/library.json` |
@@ -21,6 +22,26 @@ Catalog > Libraries > **+ Add library**, then paste the address of a library bel
 **20,568 parts in 9 libraries**; the highlights library repeats 133 of those parts.
 
 **Start with the highlights library.** It holds 133 useful, recognisable CAD parts (enclosures, brackets, heat sinks, beams and tubes, gears and pulleys, flanges, clamps), picked by eye from a rule-filtered shortlist. The other libraries hold everything that builds, including many plain or odd parts.
+
+## Articulated objects
+
+**15 objects with hinge joints and a stored Motion study**, from the Articraft data in the Sand3D set (CC-BY-4.0). To get one with its Motion study working, download the file and drag it into CivilKit (File > Open). Inserting from the Catalog adds the parts but not yet the Motion study. Only objects that were checked are published: the ones whose joints did not solve correctly, or that have no hinge, are left out. Of the articraft programs, only these few have been converted and checked so far.
+
+- [Benchtop monocular laboratory microscope](https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-articulated/p/95cd3f56865f.ckpart)
+- [Camcorder with flipout screen](https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-articulated/p/218d0660d266.ckpart)
+- [Dj equipment](https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-articulated/p/906688ffa252.ckpart)
+- [Floodlight mast with tilt head](https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-articulated/p/67c222fb95c5.ckpart)
+- [Louvered shutter assembly](https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-articulated/p/9090c3d32ee1.ckpart)
+- [Parabolic dish on azimuth elevation mount](https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-articulated/p/77f21b5bf1c0.ckpart)
+- [Robotic leg](https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-articulated/p/d57343d8277c.ckpart)
+- [Simple drying rack](https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-articulated/p/4259630107f7.ckpart)
+- [Threejoint revolute chain](https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-articulated/p/6d2af698fad0.ckpart)
+- [Watch winder box with hinged lid](https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-articulated/p/dbb0eb593ab6.ckpart)
+- [Astronomical telescope on tripod](https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-articulated/p/27a0e6fc3ca2.ckpart)
+- [Bicycle crankset and pedal assembly](https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-articulated/p/e8f21744d52f.ckpart)
+- [Internet router](https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-articulated/p/fa3eb8997392.ckpart)
+- [Offsetaxis rotary stack](https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-articulated/p/912a9c30736d.ckpart)
+- [Zippo lighter](https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-articulated/p/3c063889709c.ckpart)
 
 ## Things that move
 
