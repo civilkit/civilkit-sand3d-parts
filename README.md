@@ -21,20 +21,24 @@ Catalog > Libraries > **+ Add library**, then paste the address of a library bel
 
 ## Things that move
 
-Articulated objects from the Sand3D datasets, imported by the same converter: each joint becomes a hinge mate and the Motion tab holds a stored study. These animations are posed from the joint data in the programs; the objects are not in the libraries yet.
+Articulated objects from the Sand3D datasets, imported by the same converter: each joint becomes a hinge mate and the Motion tab holds a stored study. The animations are posed from the joint data in the programs and drawn in colour from the part colours; the real app shows them with its own shading. These objects are not in the libraries yet.
 
 <table>
 <tr>
-<td align="center"><img src="gallery/robot-arm.gif" width="380" alt="Three-joint arm"><br>Three-joint arm</td>
-<td align="center"><img src="gallery/robot-leg.gif" width="380" alt="Robot leg"><br>Robot leg</td>
+<td align="center"><img src="gallery/router-antennas.gif" width="380" alt="Router with four antennas"><br>Router with four antennas</td>
+<td align="center"><img src="gallery/louvered-shutter.gif" width="380" alt="Louvered shutter, nine hinges"><br>Louvered shutter, nine hinges</td>
 </tr>
 <tr>
 <td align="center"><img src="gallery/dish-tracker.gif" width="380" alt="Dish on an azimuth and elevation mount"><br>Dish on an azimuth and elevation mount</td>
 <td align="center"><img src="gallery/drying-rack.gif" width="380" alt="Folding drying rack"><br>Folding drying rack</td>
 </tr>
 <tr>
-<td align="center"><img src="gallery/louvered-shutter.gif" width="380" alt="Louvered shutter, nine hinges"><br>Louvered shutter, nine hinges</td>
-<td align="center"><img src="gallery/router-antennas.gif" width="380" alt="Router with four antennas"><br>Router with four antennas</td>
+<td align="center"><img src="gallery/robot-leg.gif" width="380" alt="Robot leg"><br>Robot leg</td>
+<td align="center"><img src="gallery/telescope.gif" width="380" alt="Telescope on a tripod"><br>Telescope on a tripod</td>
+</tr>
+<tr>
+<td align="center"><img src="gallery/robot-arm.gif" width="380" alt="Three-joint arm"><br>Three-joint arm</td>
+<td align="center"><img src="gallery/task-lamp.gif" width="380" alt="Wall task lamp"><br>Wall task lamp</td>
 </tr>
 </table>
 
