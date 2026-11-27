@@ -19,28 +19,39 @@ Catalog > Libraries > **+ Add library**, then paste the address of a library bel
 
 **20,568 parts in 9 libraries.**
 
-## A few of them
+## Things that move
+
+Articulated objects from the Sand3D datasets, imported by the same converter: each joint becomes a hinge mate and the Motion tab holds a stored study. These animations are posed from the joint data in the programs; the objects are not in the libraries yet.
+
+<table>
+<tr>
+<td align="center"><img src="gallery/robot-arm.gif" width="380" alt="Three-joint arm"><br>Three-joint arm</td>
+<td align="center"><img src="gallery/robot-leg.gif" width="380" alt="Robot leg"><br>Robot leg</td>
+</tr>
+<tr>
+<td align="center"><img src="gallery/dish-tracker.gif" width="380" alt="Dish on an azimuth and elevation mount"><br>Dish on an azimuth and elevation mount</td>
+<td align="center"><img src="gallery/drying-rack.gif" width="380" alt="Folding drying rack"><br>Folding drying rack</td>
+</tr>
+<tr>
+<td align="center"><img src="gallery/louvered-shutter.gif" width="380" alt="Louvered shutter, nine hinges"><br>Louvered shutter, nine hinges</td>
+<td align="center"><img src="gallery/router-antennas.gif" width="380" alt="Router with four antennas"><br>Router with four antennas</td>
+</tr>
+</table>
+
+## Some of the more intricate parts
 
 Picked by hand from the 20,568 CAD parts; every picture is the part as CivilKit builds it. Click one to open its file.
 
 <table>
 <tr>
-<td align="center"><a href="libraries/sand3d-cad-parts-07/p/a264805b760c.ckpart"><img src="libraries/sand3d-cad-parts-07/thumbs/a264805b760c.webp" width="200" alt="Gear"></a><br>Gear</td>
-<td align="center"><a href="libraries/sand3d-cad-parts-04/p/b8681b48b287.ckpart"><img src="libraries/sand3d-cad-parts-04/thumbs/b8681b48b287.webp" width="200" alt="Ribbed housing"></a><br>Ribbed housing</td>
-<td align="center"><a href="libraries/sand3d-cad-parts-04/p/76696b377e29.ckpart"><img src="libraries/sand3d-cad-parts-04/thumbs/76696b377e29.webp" width="200" alt="Ventilated cap"></a><br>Ventilated cap</td>
-<td align="center"><a href="libraries/sand3d-cad-parts-06/p/46429f77bd55.ckpart"><img src="libraries/sand3d-cad-parts-06/thumbs/46429f77bd55.webp" width="200" alt="Studded roller"></a><br>Studded roller</td>
+<td align="center"><a href="libraries/sand3d-cad-parts-06/p/ee60508359b3.ckpart"><img src="libraries/sand3d-cad-parts-06/thumbs/ee60508359b3.webp" width="240" alt="Rack case"></a><br>Rack case</td>
+<td align="center"><a href="libraries/sand3d-cad-parts-03/p/9f59a09d296d.ckpart"><img src="libraries/sand3d-cad-parts-03/thumbs/9f59a09d296d.webp" width="240" alt="Vented enclosure"></a><br>Vented enclosure</td>
+<td align="center"><a href="libraries/sand3d-cad-parts-05/p/dfa8476c2930.ckpart"><img src="libraries/sand3d-cad-parts-05/thumbs/dfa8476c2930.webp" width="240" alt="Lattice frame"></a><br>Lattice frame</td>
 </tr>
 <tr>
-<td align="center"><a href="libraries/sand3d-cad-parts-04/p/0fe52a011369.ckpart"><img src="libraries/sand3d-cad-parts-04/thumbs/0fe52a011369.webp" width="200" alt="Finned hub"></a><br>Finned hub</td>
-<td align="center"><a href="libraries/sand3d-cad-parts-01/p/5bb29fb27174.ckpart"><img src="libraries/sand3d-cad-parts-01/thumbs/5bb29fb27174.webp" width="200" alt="Slotted plate"></a><br>Slotted plate</td>
-<td align="center"><a href="libraries/sand3d-cad-parts-07/p/d7b937f9ad55.ckpart"><img src="libraries/sand3d-cad-parts-07/thumbs/d7b937f9ad55.webp" width="200" alt="Toothed collar"></a><br>Toothed collar</td>
-<td align="center"><a href="libraries/sand3d-cad-parts-07/p/8912e7a1b9c2.ckpart"><img src="libraries/sand3d-cad-parts-07/thumbs/8912e7a1b9c2.webp" width="200" alt="Drilled flange"></a><br>Drilled flange</td>
-</tr>
-<tr>
-<td align="center"><a href="libraries/sand3d-cad-parts-06/p/ee60508359b3.ckpart"><img src="libraries/sand3d-cad-parts-06/thumbs/ee60508359b3.webp" width="200" alt="Rack case"></a><br>Rack case</td>
-<td align="center"><a href="libraries/sand3d-cad-parts-03/p/57f3cb93fcf6.ckpart"><img src="libraries/sand3d-cad-parts-03/thumbs/57f3cb93fcf6.webp" width="200" alt="Studded grip"></a><br>Studded grip</td>
-<td align="center"><a href="libraries/sand3d-cad-parts-02/p/132d7bbec9b8.ckpart"><img src="libraries/sand3d-cad-parts-02/thumbs/132d7bbec9b8.webp" width="200" alt="Finned base"></a><br>Finned base</td>
-<td align="center"><a href="libraries/sand3d-cad-parts-08/p/42211e975828.ckpart"><img src="libraries/sand3d-cad-parts-08/thumbs/42211e975828.webp" width="200" alt="Embossed disc"></a><br>Embossed disc</td>
+<td align="center"><a href="libraries/sand3d-cad-parts-02/p/132d7bbec9b8.ckpart"><img src="libraries/sand3d-cad-parts-02/thumbs/132d7bbec9b8.webp" width="240" alt="Finned base"></a><br>Finned base</td>
+<td align="center"><a href="libraries/sand3d-cad-parts-06/p/46429f77bd55.ckpart"><img src="libraries/sand3d-cad-parts-06/thumbs/46429f77bd55.webp" width="240" alt="Studded roller"></a><br>Studded roller</td>
+<td align="center"><a href="libraries/sand3d-cad-parts-08/p/42211e975828.ckpart"><img src="libraries/sand3d-cad-parts-08/thumbs/42211e975828.webp" width="240" alt="Embossed disc"></a><br>Embossed disc</td>
 </tr>
 </table>
 
