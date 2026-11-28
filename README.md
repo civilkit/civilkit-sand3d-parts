@@ -8,7 +8,7 @@ Catalog > Libraries > **+ Add library**, then paste the address of a library bel
 | Library | Parts | With picture | Address to paste |
 |---|---:|---:|---|
 | Sand3D highlights (CAD) | 133 | 133 | `https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-highlights-cad/library.json` |
-| Sand3D articulated objects | 15 | 15 | `https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-articulated/library.json` |
+| Sand3D articulated objects | 29 | 29 | `https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-articulated/library.json` |
 | Sand3D CAD parts 01 | 2,524 | 2,524 | `https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-cad-parts-01/library.json` |
 | Sand3D CAD parts 02 | 2,533 | 2,533 | `https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-cad-parts-02/library.json` |
 | Sand3D CAD parts 03 | 2,519 | 2,519 | `https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-cad-parts-03/library.json` |
@@ -25,7 +25,7 @@ Catalog > Libraries > **+ Add library**, then paste the address of a library bel
 
 ## Articulated objects
 
-**15 objects with hinge joints and a stored Motion study**, from the Articraft data in the Sand3D set (CC-BY-4.0). Use the Open button on its card in the Library browser (or drag the downloaded file into CivilKit) and it opens as its own document with the Motion study working. Inserting one into another document keeps its Motion study from CivilKit 0.8.26 on; older versions add the parts and mates but not the study. Only objects that were checked are published: the ones whose joints did not solve correctly, or that have no hinge, are left out. Of the articraft programs, only these few have been converted and checked so far.
+**29 objects with hinge joints and a stored Motion study**, from the Articraft data in the Sand3D set (CC-BY-4.0). Use the Open button on its card in the Library browser (or drag the downloaded file into CivilKit) and it opens as its own document with the Motion study working. Inserting one into another document keeps its Motion study from CivilKit 0.8.26 on; older versions add the parts and mates but not the study. Only objects that were checked are published: the ones whose joints did not solve correctly, or that have no hinge, are left out. Of the articraft programs, only these few have been converted and checked so far.
 
 - [Benchtop monocular laboratory microscope](https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-articulated/p/95cd3f56865f.ckpart)
 - [Camcorder with flipout screen](https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-articulated/p/218d0660d266.ckpart)
@@ -42,6 +42,20 @@ Catalog > Libraries > **+ Add library**, then paste the address of a library bel
 - [Internet router](https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-articulated/p/fa3eb8997392.ckpart)
 - [Offsetaxis rotary stack](https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-articulated/p/912a9c30736d.ckpart)
 - [Zippo lighter](https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-articulated/p/3c063889709c.ckpart)
+- [Simple aframe step ladder](https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-articulated/p/30f0e2718c5e.ckpart)
+- [Conventional oven with dropdown door](https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-articulated/p/f4558968c541.ckpart)
+- [Drone](https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-articulated/p/eeaa8929bab0.ckpart)
+- [Ceiling fan](https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-articulated/p/fd0005491463.ckpart)
+- [Sliding security gate](https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-articulated/p/0c012cbd03aa.ckpart)
+- [Monitor mount](https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-articulated/p/b50472519e76.ckpart)
+- [Overear headphones with folding earcups](https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-articulated/p/bd2b4d4583b6.ckpart)
+- [Hinged window or hatch](https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-articulated/p/3ba49a712f48.ckpart)
+- [Glasses](https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-articulated/p/d92a4a7492ae.ckpart)
+- [Desktop pencil sharpener with hand crank and drawer](https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-articulated/p/f1d19b4440c6.ckpart)
+- [Undershot waterwheel](https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-articulated/p/960294f8aab8.ckpart)
+- [Film clapperboard with hinged slate](https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-articulated/p/d458fc109955.ckpart)
+- [Arcade machine](https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-articulated/p/1ad6b4004ab9.ckpart)
+- [Cctv mast with pantilt camera head](https://raw.githubusercontent.com/civilkit/civilkit-sand3d-parts/main/libraries/sand3d-articulated/p/c36f2d4dc4b6.ckpart)
 
 ## Things that move
 
@@ -63,6 +77,22 @@ Articulated objects from the Sand3D datasets, imported by the same converter: ea
 <tr>
 <td align="center"><img src="gallery/robot-arm.gif" width="380" alt="Three-joint arm"><br>Three-joint arm</td>
 <td align="center"><img src="gallery/task-lamp.gif" width="380" alt="Wall task lamp"><br>Wall task lamp</td>
+</tr>
+<tr>
+<td align="center"><img src="gallery/step-ladder.gif" width="380" alt="Step ladder, legs and spreaders"><br>Step ladder, legs and spreaders</td>
+<td align="center"><img src="gallery/drone.gif" width="380" alt="Drone with folding arms"><br>Drone with folding arms</td>
+</tr>
+<tr>
+<td align="center"><img src="gallery/ceiling-fan.gif" width="380" alt="Ceiling fan"><br>Ceiling fan</td>
+<td align="center"><img src="gallery/sliding-gate.gif" width="380" alt="Sliding security gate"><br>Sliding security gate</td>
+</tr>
+<tr>
+<td align="center"><img src="gallery/oven.gif" width="380" alt="Oven with door and knobs"><br>Oven with door and knobs</td>
+<td align="center"><img src="gallery/headphones.gif" width="380" alt="Folding headphones"><br>Folding headphones</td>
+</tr>
+<tr>
+<td align="center"><img src="gallery/glasses.gif" width="380" alt="Folding glasses"><br>Folding glasses</td>
+<td align="center"><img src="gallery/pencil-sharpener.gif" width="380" alt="Pencil sharpener with crank"><br>Pencil sharpener with crank</td>
 </tr>
 </table>
 
@@ -89,7 +119,7 @@ Picked by hand from the 20,568 CAD parts; every picture is the part as CivilKit 
 |---|---:|---:|---:|---:|---:|
 | CAD parts | 24,495 | 20,795 (85%) | 20,568 | 2,409 (2,004 dropped + 487 approximated, 82 both) | 20,568 |
 | Mechanisms (automate) | 3,169 | 1,767 (56%) | 1,733 | 356 (356 dropped + 0 approximated, 0 both) | pending |
-| Objects (articraft) | 9,209 | 467 (5%) | 1,589 | 13 (13 dropped + 0 approximated, 0 both) | pending |
+| Objects (articraft) | 9,209 | 1,887 (20%) | 1,850 | 22 (22 dropped + 0 approximated, 0 both) | pending |
 
 **CAD: 20,568 parts published, every one with zero kernel errors; 2,409 of them (12%) had a feature dropped or approximated by the clean-up.**
 
