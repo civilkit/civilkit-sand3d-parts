@@ -1,1739 +1,1739 @@
 {
-"format":"fwlib",
-"version":1,
-"name":"Sand3D highlights (CAD)",
-"description":"A short hand-picked selection of useful, recognisable Sand3D CAD parts: enclosures, brackets, heat sinks, beams and tubes, gears and pulleys, flanges and clamps. Each is parametric and was chosen by eye from a rule-filtered shortlist (nothing left out by the converter, a meaningful name, no near-duplicates). These parts are also in the full CAD libraries. Source programs: Sandflow/sand3d datasets on Hugging Face (CC-BY-4.0; each part also credits its own source licence and attribution inside the file). Converted to CivilKit parts by an automatic converter (see the converter folder of the repository).",
-"homepage":"https://huggingface.co/datasets/Sandflow/sand3d-cad",
-"licence":"CC-BY-4.0",
-"parts":[
-{
-"id":"57f3cb93fcf6",
-"title":"Handlebody",
-"category":"handles",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/57f3cb93fcf6.ckpart",
-"bytes":99384,
-"sha256":"0ef75cf8ba4bb2231ad5df4a73f087a192cd6cf9e1d53febfdef287ea0f1d998",
-"thumb":"thumbs/57f3cb93fcf6.webp"
-},
-{
-"id":"3be05f0a1d01",
-"title":"Socket",
-"category":"brackets",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/3be05f0a1d01.ckpart",
-"bytes":50559,
-"sha256":"ea3cf648563c23339a92fd1f59cee023716958a6da9e978db143750e964ca6b0",
-"thumb":"thumbs/3be05f0a1d01.webp"
-},
-{
-"id":"5dfd7121feea",
-"title":"Lobed body",
-"category":"bases",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/5dfd7121feea.ckpart",
-"bytes":27861,
-"sha256":"ebb21ae69232e5753ded14be62d710369934bef282d558d3daf7b184654c2943",
-"thumb":"thumbs/5dfd7121feea.webp"
-},
-{
-"id":"95bfcde369ef",
-"title":"Baseplate",
-"category":"plates",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/95bfcde369ef.ckpart",
-"bytes":48166,
-"sha256":"39d39fbb7a968acc0444ae68aa775a4f4d85e95a28c2843906bed51a3d01b9f3",
-"thumb":"thumbs/95bfcde369ef.webp"
-},
-{
-"id":"ad000050c14d",
-"title":"Case",
-"category":"mounts",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/ad000050c14d.ckpart",
-"bytes":36968,
-"sha256":"f0238b9558290ecd31b0c33c142361128ad3465cfeebe72ff0c4e949b51e6cd4",
-"thumb":"thumbs/ad000050c14d.webp"
-},
-{
-"id":"e2264f324514",
-"title":"Spacer",
-"category":"spacers",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/e2264f324514.ckpart",
-"bytes":49616,
-"sha256":"20b0aebc3163bad4c3595a940389cf0548d389bcf7719fa9fab1e797448489d7",
-"thumb":"thumbs/e2264f324514.webp"
-},
-{
-"id":"143b569ef153",
-"title":"Housing",
-"category":"housings",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/143b569ef153.ckpart",
-"bytes":61433,
-"sha256":"6032d96889f3d005ee47739f5279090852920d08550147eb08d58609e7730db4",
-"thumb":"thumbs/143b569ef153.webp"
-},
-{
-"id":"cf85339fc293",
-"title":"Tray",
-"category":"brackets",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/cf85339fc293.ckpart",
-"bytes":28746,
-"sha256":"880992e94a2e70f5184281df85738a8afdd27266e459f462e3d03101d84d2817",
-"thumb":"thumbs/cf85339fc293.webp"
-},
-{
-"id":"cf7319e2614b",
-"title":"Parametric part",
-"category":"flanges",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/cf7319e2614b.ckpart",
-"bytes":17517,
-"sha256":"55f3c2a6db442a5f52176248cca69d5a87d7add490438e427d16f22834369aec",
-"thumb":"thumbs/cf7319e2614b.webp"
-},
-{
-"id":"00ca419a386d",
-"title":"Case",
-"category":"brackets",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/00ca419a386d.ckpart",
-"bytes":45314,
-"sha256":"0e46a1afdb89c94dd8179413503b6ad2d6b4cab3c7d17eba3a2d50b01deffb39",
-"thumb":"thumbs/00ca419a386d.webp"
-},
-{
-"id":"e3a749a252fa",
-"title":"Lower flange",
-"category":"flanges",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/e3a749a252fa.ckpart",
-"bytes":17976,
-"sha256":"3423e8b7fb7d43b66abc119a28a75f83df8554aff4f6f13a067e7e7bd3c541ec",
-"thumb":"thumbs/e3a749a252fa.webp"
-},
-{
-"id":"ca12de1582d4",
-"title":"Enclosure",
-"category":"brackets",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/ca12de1582d4.ckpart",
-"bytes":40710,
-"sha256":"87f9292ea38f525a7877affc5fd7acf45922d41f3a71460a70eaa4f09faf0ad1",
-"thumb":"thumbs/ca12de1582d4.webp"
-},
-{
-"id":"293e400c8cb1",
-"title":"Turbinewheel",
-"category":"discs",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/293e400c8cb1.ckpart",
-"bytes":10897,
-"sha256":"74a89ce6709f5d4d9d25f606f1e05eeac960751f14eb401fd68a31a34bfd4ecd",
-"thumb":"thumbs/293e400c8cb1.webp"
-},
-{
-"id":"f41fa4f8fdd2",
-"title":"Annular base",
-"category":"bases",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/f41fa4f8fdd2.ckpart",
-"bytes":28616,
-"sha256":"844125016f695b59aef7abc74bafa4f5c0fa93556fe9808b385d59fead3ebeaa",
-"thumb":"thumbs/f41fa4f8fdd2.webp"
-},
-{
-"id":"2782931fe144",
-"title":"Parametricgear",
-"category":"gears",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/2782931fe144.ckpart",
-"bytes":35482,
-"sha256":"e0688f417fed7405cadce8e17d8e0582d7e181ff3039f466b4bca9d5acb2b625",
-"thumb":"thumbs/2782931fe144.webp"
-},
-{
-"id":"7e3b452a5f86",
-"title":"Frame",
-"category":"frames",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/7e3b452a5f86.ckpart",
-"bytes":17128,
-"sha256":"9f9b52cea404aa1fcdf341fcacf1d4d280425191a4606e79234f4ef5d91db768",
-"thumb":"thumbs/7e3b452a5f86.webp"
-},
-{
-"id":"920611d7ac4a",
-"title":"Channel",
-"category":"rails and profiles",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/920611d7ac4a.ckpart",
-"bytes":23777,
-"sha256":"86282abd3f13cc8fc6aedeb8e0d1a47da954719a8126ee0b82581d035a9131d0",
-"thumb":"thumbs/920611d7ac4a.webp"
-},
-{
-"id":"3328955dc1e4",
-"title":"Machinebaseplate",
-"category":"plates",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/3328955dc1e4.ckpart",
-"bytes":16618,
-"sha256":"e8a44e05a387c11b67ad98d1d3128dc8d66d7c17ef479aa2eea3fa08c20f18ce",
-"thumb":"thumbs/3328955dc1e4.webp"
-},
-{
-"id":"b13461675c99",
-"title":"Case",
-"category":"bosses",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/b13461675c99.ckpart",
-"bytes":15992,
-"sha256":"d6b5b0179787a75f8b3c8cfb85e144ced2a882f772fad94d35c4a04f07f7d6e4",
-"thumb":"thumbs/b13461675c99.webp"
-},
-{
-"id":"f7e78e2855a0",
-"title":"Parametric hollow ribbed enclosure",
-"category":"brackets",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/f7e78e2855a0.ckpart",
-"bytes":9710,
-"sha256":"7a5e2ed670dd813cf0726f507c34de84005322f745542387b627f5754e744121",
-"thumb":"thumbs/f7e78e2855a0.webp"
-},
-{
-"id":"e532d881837b",
-"title":"Central cylinder",
-"category":"bosses",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/e532d881837b.ckpart",
-"bytes":27443,
-"sha256":"4548a3eda3479d1cfc9615dc2d2646d420d7abd7edd2753be620b14d5e88660a",
-"thumb":"thumbs/e532d881837b.webp"
-},
-{
-"id":"fc707d75cf11",
-"title":"Cameramount",
-"category":"mounts",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/fc707d75cf11.ckpart",
-"bytes":17205,
-"sha256":"20a50576d94db3c7b4e53ca011befe068d5e3660643f46cdd3ac5229ea6f755d",
-"thumb":"thumbs/fc707d75cf11.webp"
-},
-{
-"id":"6eb3f8e790b7",
-"title":"Pulley",
-"category":"brackets",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/6eb3f8e790b7.ckpart",
-"bytes":16020,
-"sha256":"25cf14f0a1ee2762df20459d9efcb070a809be2c019c0a7c4c50ed88b51c4435",
-"thumb":"thumbs/6eb3f8e790b7.webp"
-},
-{
-"id":"68a0af419571",
-"title":"Coupler",
-"category":"flanges",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/68a0af419571.ckpart",
-"bytes":6619,
-"sha256":"757e2cd8d6f8f39adfa237dcf6f988097ee9b71dcfe5e682bc92313ed4d7f7fb",
-"thumb":"thumbs/68a0af419571.webp"
-},
-{
-"id":"9f4cbd0b603e",
-"title":"Pulley",
-"category":"brackets",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/9f4cbd0b603e.ckpart",
-"bytes":26556,
-"sha256":"b73a8c148a3666927d30e059ec2e00119dadf55622c76cb16faf8add91d88b43",
-"thumb":"thumbs/9f4cbd0b603e.webp"
-},
-{
-"id":"44901dda925e",
-"title":"Tube",
-"category":"tubes and pipes",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/44901dda925e.ckpart",
-"bytes":9447,
-"sha256":"4527b5cc5d58b848488229a8afddbb83259d31548ba81c8e5a3f76a937650258",
-"thumb":"thumbs/44901dda925e.webp"
-},
-{
-"id":"3c6ffa1d2682",
-"title":"Rail",
-"category":"rails and profiles",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/3c6ffa1d2682.ckpart",
-"bytes":76229,
-"sha256":"0cd81696fd6d3f327bf1eb0ee2ea61d97a19f78be8b464d0904cf88fc050ad18",
-"thumb":"thumbs/3c6ffa1d2682.webp"
-},
-{
-"id":"88848fc03cf3",
-"title":"Rail",
-"category":"rails and profiles",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/88848fc03cf3.ckpart",
-"bytes":16417,
-"sha256":"ee5bb07630d94d956f7a05bfafa1d3b52328b2698d3f446e460ee2c9b578cf45",
-"thumb":"thumbs/88848fc03cf3.webp"
-},
-{
-"id":"871f00a348cf",
-"title":"Turbohousing",
-"category":"housings",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/871f00a348cf.ckpart",
-"bytes":35942,
-"sha256":"e5b70cf309f6cdca83e15039a1b06191e38b58bf3f6a739118ade194a18e8555",
-"thumb":"thumbs/871f00a348cf.webp"
-},
-{
-"id":"e94b5c1aa2de",
-"title":"Gearholder",
-"category":"gears",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/e94b5c1aa2de.ckpart",
-"bytes":26797,
-"sha256":"ea4ae7a882b1111203dd5131c265826b4977e5e7bb7a1b3b2e79541dfd8c08a0",
-"thumb":"thumbs/e94b5c1aa2de.webp"
-},
-{
-"id":"82e181d267d4",
-"title":"Tube",
-"category":"tubes and pipes",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/82e181d267d4.ckpart",
-"bytes":9141,
-"sha256":"f47000b44f8980941ebe08807791e142f25895cd864a31633d902d670e098250",
-"thumb":"thumbs/82e181d267d4.webp"
-},
-{
-"id":"d6c268dc2b1f",
-"title":"Shell",
-"category":"housings",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/d6c268dc2b1f.ckpart",
-"bytes":26150,
-"sha256":"9acf53157b2f23e9fb094c0ad5f62e46a2388dab48f360211f5c553b8130ed08",
-"thumb":"thumbs/d6c268dc2b1f.webp"
-},
-{
-"id":"2502cf7f6338",
-"title":"Channel",
-"category":"rails and profiles",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/2502cf7f6338.ckpart",
-"bytes":16363,
-"sha256":"205b7c22865a694d46526364fa553b6d3167ef558c3979ca8b1559f37ca432f9",
-"thumb":"thumbs/2502cf7f6338.webp"
-},
-{
-"id":"01e485a8d671",
-"title":"Flange tier",
-"category":"flanges",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/01e485a8d671.ckpart",
-"bytes":12435,
-"sha256":"7a27beb3e08edecdd7c7745e333109a2b38bc1d528aef604ff7f34c85162b3c9",
-"thumb":"thumbs/01e485a8d671.webp"
-},
-{
-"id":"2f5642525d8a",
-"title":"Knurledheadpin",
-"category":"parts",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/2f5642525d8a.ckpart",
-"bytes":56685,
-"sha256":"050fa632f00ee52742de7b3d2780fff008cbf34257eee782584aa5b9ae6b938f",
-"thumb":"thumbs/2f5642525d8a.webp"
-},
-{
-"id":"728b4e505573",
-"title":"Tray",
-"category":"mounts",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/728b4e505573.ckpart",
-"bytes":14004,
-"sha256":"b0962225ed091525ed0d3599a545c1358f667bbc7674fb41ee76603fc48f6ace",
-"thumb":"thumbs/728b4e505573.webp"
-},
-{
-"id":"62e53b4c4c86",
-"title":"Clamp",
-"category":"brackets",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/62e53b4c4c86.ckpart",
-"bytes":9600,
-"sha256":"c3643058ae072823ae74d8a70aff13a083e922705a022797eee0625c81c5600d",
-"thumb":"thumbs/62e53b4c4c86.webp"
-},
-{
-"id":"a83fbb0018fb",
-"title":"Tray",
-"category":"bases",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/a83fbb0018fb.ckpart",
-"bytes":14569,
-"sha256":"4656e752d2555a5bf0d9b4ab62d7b0c441d7ec3304ca6103e9a63c6c05025bea",
-"thumb":"thumbs/a83fbb0018fb.webp"
-},
-{
-"id":"ffb7c003540c",
-"title":"L profile",
-"category":"brackets",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/ffb7c003540c.ckpart",
-"bytes":8615,
-"sha256":"6fe4298604b37a6bc5ce1b27f8c1fec6ced9a395e8b5cbfbe5ff1aad4eb9e297",
-"thumb":"thumbs/ffb7c003540c.webp"
-},
-{
-"id":"f13b8e4a1c6e",
-"title":"Clip",
-"category":"clips",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/f13b8e4a1c6e.ckpart",
-"bytes":8398,
-"sha256":"9e8b50c3aab946fd5a5e41e8873576b8560bd5378cf00fa3b73415586329a4ad",
-"thumb":"thumbs/f13b8e4a1c6e.webp"
-},
-{
-"id":"2d2566373aa7",
-"title":"Ribbed tube",
-"category":"tubes and pipes",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/2d2566373aa7.ckpart",
-"bytes":24841,
-"sha256":"69ae9a8a3821e0bbafb22634a662b30e8d8844b7c4d79c4b1a90b7332026e222",
-"thumb":"thumbs/2d2566373aa7.webp"
-},
-{
-"id":"246d07b138fe",
-"title":"Pipe",
-"category":"tubes and pipes",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/246d07b138fe.ckpart",
-"bytes":13663,
-"sha256":"12087063f1a53502e48ceb8189a478ab6d29e8d56fdf3b5cc2bf10024828e9d9",
-"thumb":"thumbs/246d07b138fe.webp"
-},
-{
-"id":"d29f54deaa52",
-"title":"Platform",
-"category":"bosses",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/d29f54deaa52.ckpart",
-"bytes":16358,
-"sha256":"720e5946e35d0a5ddb77480239b1c46448ae2f0024c4788f65c9f7508a0cff53",
-"thumb":"thumbs/d29f54deaa52.webp"
-},
-{
-"id":"00b2abaa787c",
-"title":"Duct",
-"category":"rails and profiles",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/00b2abaa787c.ckpart",
-"bytes":7264,
-"sha256":"d3c43a916c21eb80a389fff7ba5bf6afdc0e2c615a331292b363cd0d5c06edcd",
-"thumb":"thumbs/00b2abaa787c.webp"
-},
-{
-"id":"76cc8cf040d2",
-"title":"Wheel rim",
-"category":"discs",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/76cc8cf040d2.ckpart",
-"bytes":18054,
-"sha256":"0fa333be6c1debfe27b43a58978a009e651e984676edcb090c156ca026b6f01f",
-"thumb":"thumbs/76cc8cf040d2.webp"
-},
-{
-"id":"c84551058e7b",
-"title":"Lbracket",
-"category":"brackets",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/c84551058e7b.ckpart",
-"bytes":12829,
-"sha256":"0331ddb9e656512099f3fbd92b0a46aacabb1933c2da61ac5846cf52ad6ec6f8",
-"thumb":"thumbs/c84551058e7b.webp"
-},
-{
-"id":"386d9d7ae6b9",
-"title":"Heatsink",
-"category":"parts",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/386d9d7ae6b9.ckpart",
-"bytes":42343,
-"sha256":"f8b0a3eb2540cf4c9854b7591becbcbc617c1b3fd4bdbfeced1b87aa374c09c7",
-"thumb":"thumbs/386d9d7ae6b9.webp"
-},
-{
-"id":"e97fa62c0dd9",
-"title":"Tapered hollow strut",
-"category":"plates",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/e97fa62c0dd9.ckpart",
-"bytes":7259,
-"sha256":"bdbc940f59f471a7631b609523a094cf475d1f1607d88f77bbbd1206911c2028",
-"thumb":"thumbs/e97fa62c0dd9.webp"
-},
-{
-"id":"8a8043e15977",
-"title":"Evaporatorhousing",
-"category":"housings",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/8a8043e15977.ckpart",
-"bytes":14918,
-"sha256":"3a1146ddd0b8eea6425834552aa233f1dee737c372b5f202d55d44a084f19817",
-"thumb":"thumbs/8a8043e15977.webp"
-},
-{
-"id":"091efcd24f53",
-"title":"Baseblock",
-"category":"blocks",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/091efcd24f53.ckpart",
-"bytes":9146,
-"sha256":"44f9d6421f3db918dfc0beeaf783d8034fa9882d856be1e33b53b3efd3991db0",
-"thumb":"thumbs/091efcd24f53.webp"
-},
-{
-"id":"ea33f6179c1f",
-"title":"Converterbracket",
-"category":"brackets",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/ea33f6179c1f.ckpart",
-"bytes":11858,
-"sha256":"e4d26e4a316aa4791d0d2af1ae5295ba27811c77574d8ab0241285c43f81b714",
-"thumb":"thumbs/ea33f6179c1f.webp"
-},
-{
-"id":"3f963cf83df7",
-"title":"Z spacer",
-"category":"bosses",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/3f963cf83df7.ckpart",
-"bytes":8910,
-"sha256":"d15feff134e9e63925825b08d8490b2eece4920c3d87f80c38f70986dfcbbef1",
-"thumb":"thumbs/3f963cf83df7.webp"
-},
-{
-"id":"d102465912fd",
-"title":"Camerahousing",
-"category":"housings",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/d102465912fd.ckpart",
-"bytes":8649,
-"sha256":"887e7b0dc11016b280ce224a59c4b752eb67c4159c1563993fb1a7dbc0bdcb39",
-"thumb":"thumbs/d102465912fd.webp"
-},
-{
-"id":"4ef581d3029c",
-"title":"Bellows",
-"category":"flanges",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/4ef581d3029c.ckpart",
-"bytes":7933,
-"sha256":"7607783a2fe9a5507fd255f93e683268afbb398793e0311f552b6c54be30b4e9",
-"thumb":"thumbs/4ef581d3029c.webp"
-},
-{
-"id":"d01da91f464e",
-"title":"Rack",
-"category":"parts",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/d01da91f464e.ckpart",
-"bytes":17764,
-"sha256":"1dcc4f4caf96eb5c2dc9224d78117a4289142ecb8cef1190fb070a7ba050d5a4",
-"thumb":"thumbs/d01da91f464e.webp"
-},
-{
-"id":"b96888364b5c",
-"title":"Clip",
-"category":"clips",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/b96888364b5c.ckpart",
-"bytes":5118,
-"sha256":"7439dec6d56447e563a345396247d2598edf19e90e95d9d41ae89d6b032d5e78",
-"thumb":"thumbs/b96888364b5c.webp"
-},
-{
-"id":"4cd71f0ed8cb",
-"title":"Jaw base",
-"category":"bases",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/4cd71f0ed8cb.ckpart",
-"bytes":9333,
-"sha256":"e39e5080ca1c153b3de759c18e1931ed407698a1ae5fb43915d4df30d5464316",
-"thumb":"thumbs/4cd71f0ed8cb.webp"
-},
-{
-"id":"7327142d03e2",
-"title":"Main pipe",
-"category":"flanges",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/7327142d03e2.ckpart",
-"bytes":11043,
-"sha256":"a45d8886472c2595ed8ff78795e4c184ae02b0660e588c3b2df207bb64f6099f",
-"thumb":"thumbs/7327142d03e2.webp"
-},
-{
-"id":"57becd5013b1",
-"title":"Heatsink",
-"category":"bosses",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/57becd5013b1.ckpart",
-"bytes":5971,
-"sha256":"849b1e45f0dc9d310ab0c67c75f0dee3f331d417ab862d94fcb5988098fc7a3a",
-"thumb":"thumbs/57becd5013b1.webp"
-},
-{
-"id":"f53957c46b30",
-"title":"Beam",
-"category":"flanges",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/f53957c46b30.ckpart",
-"bytes":10987,
-"sha256":"1ef6cfc5a7f9f5d92a2ac927742a44b2ae5eb15ec0f8fd50cbef6ae42a6f5fb4",
-"thumb":"thumbs/f53957c46b30.webp"
-},
-{
-"id":"f9959856b021",
-"title":"Bolt",
-"category":"parts",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/f9959856b021.ckpart",
-"bytes":27372,
-"sha256":"ecd37302c4b50a173f107eb11db15c816344b08f82a86a4b350541a17c1cace5",
-"thumb":"thumbs/f9959856b021.webp"
-},
-{
-"id":"51bd942d7d99",
-"title":"Brace",
-"category":"flanges",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/51bd942d7d99.ckpart",
-"bytes":9668,
-"sha256":"5f06853526ab7cff4cf05c68d4cfb1238a7dd0fc7d1fbaab16a076bae48c9fdc",
-"thumb":"thumbs/51bd942d7d99.webp"
-},
-{
-"id":"807a60be215d",
-"title":"Parametricblock",
-"category":"blocks",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/807a60be215d.ckpart",
-"bytes":10708,
-"sha256":"4f363c06bb15b236d0391a745fdebc7e7133b532c764419b4db34228a31bd17f",
-"thumb":"thumbs/807a60be215d.webp"
-},
-{
-"id":"506874e29b0e",
-"title":"Outer body",
-"category":"discs",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/506874e29b0e.ckpart",
-"bytes":9614,
-"sha256":"6611c502f47e1fbaa65a39003ddb2b8d0b6e0e492fb34ef1a2de6c265220f3f9",
-"thumb":"thumbs/506874e29b0e.webp"
-},
-{
-"id":"550b4131cd6d",
-"title":"Annular body",
-"category":"bosses",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/550b4131cd6d.ckpart",
-"bytes":9475,
-"sha256":"43aff6b1a685826146edd1ca2b96cb263ca001e1e780ebc0ce8c2c5160c101b0",
-"thumb":"thumbs/550b4131cd6d.webp"
-},
-{
-"id":"8b3c650be0c6",
-"title":"Couplertube",
-"category":"tubes and pipes",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/8b3c650be0c6.ckpart",
-"bytes":14410,
-"sha256":"a8580d6416f1b203916dbfe30dc28af485d5b2f24cd4060eac249efdaec70511",
-"thumb":"thumbs/8b3c650be0c6.webp"
-},
-{
-"id":"9d6c1ce18733",
-"title":"Hex spacer",
-"category":"spacers",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/9d6c1ce18733.ckpart",
-"bytes":6577,
-"sha256":"8000413ffc2ff376ddce84b56d5dc8b45f88b1b6c75896b1b874c58725cb061a",
-"thumb":"thumbs/9d6c1ce18733.webp"
-},
-{
-"id":"6e16a2058354",
-"title":"Conduit flange",
-"category":"flanges",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/6e16a2058354.ckpart",
-"bytes":7398,
-"sha256":"28da67eb6d92c9f8ce25bbc634cf5b03ebdaf5f69b23672c19caab8be712260a",
-"thumb":"thumbs/6e16a2058354.webp"
-},
-{
-"id":"d5ba541a7dfd",
-"title":"Cctvhousing",
-"category":"housings",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/d5ba541a7dfd.ckpart",
-"bytes":5471,
-"sha256":"aa71701ec628aaf4ff16ef9335b9f4208c03a82b6bab6907c2f906bed3b9d694",
-"thumb":"thumbs/d5ba541a7dfd.webp"
-},
-{
-"id":"67807e74ff6a",
-"title":"Exhaustvalvehousing",
-"category":"housings",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/67807e74ff6a.ckpart",
-"bytes":7813,
-"sha256":"0f390d0e38c4d347f0cfddadb6e87c7e57c2882f0c48d17b30b92ef55e96af3a",
-"thumb":"thumbs/67807e74ff6a.webp"
-},
-{
-"id":"ffceff169c6c",
-"title":"Hollow channel",
-"category":"rails and profiles",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/ffceff169c6c.ckpart",
-"bytes":9133,
-"sha256":"6b08628764d54491cfd5f0b620ff530b30c1cd1fc93b9e5d01f5f8f56ca49d68",
-"thumb":"thumbs/ffceff169c6c.webp"
-},
-{
-"id":"d2005735fb9e",
-"title":"Main body",
-"category":"bosses",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/d2005735fb9e.ckpart",
-"bytes":4605,
-"sha256":"4358d519d797c78b372f5cc4acab61627d498d8cf3668e22ddcfe3bc88352ecf",
-"thumb":"thumbs/d2005735fb9e.webp"
-},
-{
-"id":"56f55025b78a",
-"title":"Flanged plate",
-"category":"flanges",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/56f55025b78a.ckpart",
-"bytes":11191,
-"sha256":"e590c7eeb2f98e1d0e6e2b36ae2ada23d411a7b4ecf439ed8d3050e1eb299b76",
-"thumb":"thumbs/56f55025b78a.webp"
-},
-{
-"id":"459293887571",
-"title":"Parametric case",
-"category":"bases",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/459293887571.ckpart",
-"bytes":9434,
-"sha256":"4dc4823ebb7c00dba88543e5daba883d8e9008efc9731a347860b8524af074f6",
-"thumb":"thumbs/459293887571.webp"
-},
-{
-"id":"b8fa192119e9",
-"title":"Parametric block",
-"category":"blocks",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/b8fa192119e9.ckpart",
-"bytes":10452,
-"sha256":"90314e37057f38d682407dbe3dcd9715fb9fa66c63c6b15b60404c9dba04ddb4",
-"thumb":"thumbs/b8fa192119e9.webp"
-},
-{
-"id":"7797b3331f4d",
-"title":"Centralboss",
-"category":"bosses",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/7797b3331f4d.ckpart",
-"bytes":6659,
-"sha256":"4336fe6c42693cf7f76f373d4d732f75f72c3e846bc8d98ff05920b19e057ec8",
-"thumb":"thumbs/7797b3331f4d.webp"
-},
-{
-"id":"7a99f7fe4709",
-"title":"Handheld housing",
-"category":"housings",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/7a99f7fe4709.ckpart",
-"bytes":20052,
-"sha256":"a5a36bf6e0b523f5f7a20c281dcded9032695189afa27cfa13f5f7add08938cb",
-"thumb":"thumbs/7a99f7fe4709.webp"
-},
-{
-"id":"46ed93b9c49f",
-"title":"Vent cover",
-"category":"covers",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/46ed93b9c49f.ckpart",
-"bytes":10688,
-"sha256":"248871b73ce7396548c26131805a825d5bbc5b3206b75c249943a087f58e9b6e",
-"thumb":"thumbs/46ed93b9c49f.webp"
-},
-{
-"id":"aedbc739641f",
-"title":"Heatsink",
-"category":"parts",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/aedbc739641f.ckpart",
-"bytes":19256,
-"sha256":"1fa64b72f5d3c1c675caca502ee3cab83451a110eb5167c6463ada1454f811b9",
-"thumb":"thumbs/aedbc739641f.webp"
-},
-{
-"id":"5141ca67d564",
-"title":"Main body",
-"category":"bosses",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/5141ca67d564.ckpart",
-"bytes":10717,
-"sha256":"ba2060bf722ffb7d3b5d297728b6271392a32292ab81e5a911fa85fc345d2f4c",
-"thumb":"thumbs/5141ca67d564.webp"
-},
-{
-"id":"27b082751d3d",
-"title":"Splithub",
-"category":"discs",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/27b082751d3d.ckpart",
-"bytes":5228,
-"sha256":"cf1832c0c57addf07f97c670b37bd6c5e27816942dabe64770beec2cbe410403",
-"thumb":"thumbs/27b082751d3d.webp"
-},
-{
-"id":"2da7f05c57dc",
-"title":"Channel bottom",
-"category":"rails and profiles",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/2da7f05c57dc.ckpart",
-"bytes":7400,
-"sha256":"39aa38f1f7a22a7ce031d0c79c06c04af74abd6875d7a86274c2882fd109640e",
-"thumb":"thumbs/2da7f05c57dc.webp"
-},
-{
-"id":"8820e418d782",
-"title":"Annulus",
-"category":"bosses",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/8820e418d782.ckpart",
-"bytes":12586,
-"sha256":"66b92eb51d09d347e664f5af87bcfc44f04838171b32e6672b5c13be9311e679",
-"thumb":"thumbs/8820e418d782.webp"
-},
-{
-"id":"363cfc591bb2",
-"title":"Brick",
-"category":"parts",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/363cfc591bb2.ckpart",
-"bytes":16021,
-"sha256":"3784495cad227e35d414e7fa9d7f1bccf745fd899b977f016d547c1eafb38f28",
-"thumb":"thumbs/363cfc591bb2.webp"
-},
-{
-"id":"60931e435d5c",
-"title":"Display mount",
-"category":"mounts",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/60931e435d5c.ckpart",
-"bytes":8314,
-"sha256":"a74e4ae3f5d208e61e61f09e35623cde0b5f67b986e66e797d98d7f1b17fc902",
-"thumb":"thumbs/60931e435d5c.webp"
-},
-{
-"id":"171d272a9cba",
-"title":"Channel outer",
-"category":"rails and profiles",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/171d272a9cba.ckpart",
-"bytes":12404,
-"sha256":"5b68c590cd3dd5434dfd9f77fd7860ff5e3f654f500902d81f112d36008fc58b",
-"thumb":"thumbs/171d272a9cba.webp"
-},
-{
-"id":"93c2db7b00e8",
-"title":"Impeller",
-"category":"parts",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/93c2db7b00e8.ckpart",
-"bytes":21344,
-"sha256":"cf59a1356045acd3857180169c5c63a9f7e4508d109cf20d9df12895ba70a074",
-"thumb":"thumbs/93c2db7b00e8.webp"
-},
-{
-"id":"a3e29aaf4c7f",
-"title":"Flange and arm",
-"category":"flanges",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/a3e29aaf4c7f.ckpart",
-"bytes":6157,
-"sha256":"817802febbac6a92735313aff54b0c368e207272080d25b266002b6e1a125a96",
-"thumb":"thumbs/a3e29aaf4c7f.webp"
-},
-{
-"id":"0273528eaafb",
-"title":"Flanged shell",
-"category":"flanges",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/0273528eaafb.ckpart",
-"bytes":5485,
-"sha256":"d7a744da6f7b6be216a0712a4f8545d73340f8bf233c2347efb74ff9be3ca040",
-"thumb":"thumbs/0273528eaafb.webp"
-},
-{
-"id":"c70def8df6e1",
-"title":"Shaft",
-"category":"flanges",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/c70def8df6e1.ckpart",
-"bytes":5127,
-"sha256":"e075c1b86b111b57e5752093529f36441dc62cf99839f40b637d08f8b66b47bb",
-"thumb":"thumbs/c70def8df6e1.webp"
-},
-{
-"id":"bb97349fd204",
-"title":"Hexagonaltube",
-"category":"tubes and pipes",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/bb97349fd204.ckpart",
-"bytes":6616,
-"sha256":"94f93278ecd17ab566b1f96c6f210556fec06cb13f25adb183b28cf3c20869a6",
-"thumb":"thumbs/bb97349fd204.webp"
-},
-{
-"id":"216fa8dcbb19",
-"title":"Rack",
-"category":"parts",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/216fa8dcbb19.ckpart",
-"bytes":13849,
-"sha256":"c6b7e1484d7281fcc32be1b729ccfa334613b59ad0699ca44a1c32650124b3d6",
-"thumb":"thumbs/216fa8dcbb19.webp"
-},
-{
-"id":"1454982a0630",
-"title":"Finishedpart",
-"category":"frames",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/1454982a0630.ckpart",
-"bytes":7497,
-"sha256":"f5e2b73a6b0904826488c14e45f38eb80a4a4734ad757dfba94f81dc8e762129",
-"thumb":"thumbs/1454982a0630.webp"
-},
-{
-"id":"f71d01dffd8b",
-"title":"L shell",
-"category":"housings",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/f71d01dffd8b.ckpart",
-"bytes":8753,
-"sha256":"40622dc2190b4b95fc9daec23cf1378d6f98a1bba528989ae732836f63a54eed",
-"thumb":"thumbs/f71d01dffd8b.webp"
-},
-{
-"id":"8cb845232404",
-"title":"Parametric base",
-"category":"bases",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/8cb845232404.ckpart",
-"bytes":5071,
-"sha256":"c500a0f0abed9c213ea278db37341d3c7b3f5a6db971bb7819d236289dab18db",
-"thumb":"thumbs/8cb845232404.webp"
-},
-{
-"id":"cb39f7eb17d4",
-"title":"Connectorshell",
-"category":"housings",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/cb39f7eb17d4.ckpart",
-"bytes":5036,
-"sha256":"0bd9eead1d3e7688bf0cd7fc69fcc1ae4e51133668c709b8ca7d7b079baa7900",
-"thumb":"thumbs/cb39f7eb17d4.webp"
-},
-{
-"id":"8052b686310e",
-"title":"Bushing body",
-"category":"collars and bushings",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/8052b686310e.ckpart",
-"bytes":5110,
-"sha256":"08784fe5fd154cba95da6489e7ef53c76a1817a9127b8f81e59e54b66aaa09b4",
-"thumb":"thumbs/8052b686310e.webp"
-},
-{
-"id":"8dff3270c7ea",
-"title":"Parametric block",
-"category":"blocks",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/8dff3270c7ea.ckpart",
-"bytes":6457,
-"sha256":"bf518a9a11ad1cbf46c2bd22f1b8fec1456e77b2497383c5da38638315a9e24b",
-"thumb":"thumbs/8dff3270c7ea.webp"
-},
-{
-"id":"56eb080a914a",
-"title":"Bearing housing",
-"category":"housings",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/56eb080a914a.ckpart",
-"bytes":6620,
-"sha256":"ecf171dcac49c8018b2017fe6f6223dfdee7b2e95735126032ffd7702dc3d1a7",
-"thumb":"thumbs/56eb080a914a.webp"
-},
-{
-"id":"f25778e15f6d",
-"title":"Rotor",
-"category":"parts",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/f25778e15f6d.ckpart",
-"bytes":8441,
-"sha256":"b1c85bc5792aae71cd497f4d8a61bff1371fbc9431724fa75f43d571709e144e",
-"thumb":"thumbs/f25778e15f6d.webp"
-},
-{
-"id":"201e3896cef8",
-"title":"Perforated guard",
-"category":"housings",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/201e3896cef8.ckpart",
-"bytes":27258,
-"sha256":"9829b4279c9e0df636ed76958c8ca71ab28ea5e46cb8af95c1f3be91b740f4b5",
-"thumb":"thumbs/201e3896cef8.webp"
-},
-{
-"id":"a70537372152",
-"title":"Clampbody",
-"category":"bosses",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/a70537372152.ckpart",
-"bytes":8063,
-"sha256":"525b2f71ce9e130ea4e383e0677f7efacb3c41ddd1640c78de0cc498978ea8c0",
-"thumb":"thumbs/a70537372152.webp"
-},
-{
-"id":"234c6e138cb5",
-"title":"Parametric square tube",
-"category":"tubes and pipes",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/234c6e138cb5.ckpart",
-"bytes":6871,
-"sha256":"aa1661a9d92a8af008d1e4ae288de9c0b4b84a6e21cdf43879d3e2cdfa8e9221",
-"thumb":"thumbs/234c6e138cb5.webp"
-},
-{
-"id":"497edc1613f4",
-"title":"Chute",
-"category":"parts",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/497edc1613f4.ckpart",
-"bytes":9031,
-"sha256":"6d33459a9a2b6b11854005a0133c7cb2cf2910c5d30cec634c60089effe4ff1a",
-"thumb":"thumbs/497edc1613f4.webp"
-},
-{
-"id":"72ccb55734fe",
-"title":"Foot",
-"category":"parts",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/72ccb55734fe.ckpart",
-"bytes":7260,
-"sha256":"2ede0959313ee4f60ccebcb0ad2f70ed72df7570db65191bc8491d6589354ac6",
-"thumb":"thumbs/72ccb55734fe.webp"
-},
-{
-"id":"5a23b5a46db6",
-"title":"Case base",
-"category":"covers",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/5a23b5a46db6.ckpart",
-"bytes":11350,
-"sha256":"cca557a3a01162fe076e49f4423d49eaa9a25f85d53756f8dd0d0252fe0029ac",
-"thumb":"thumbs/5a23b5a46db6.webp"
-},
-{
-"id":"1ac4b2554bfd",
-"title":"Beam",
-"category":"rails and profiles",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/1ac4b2554bfd.ckpart",
-"bytes":6560,
-"sha256":"2d6d439cdb1bce715b7bc8a6ff8bd024f0fe1e95d30c7b98385f730566e6bd8f",
-"thumb":"thumbs/1ac4b2554bfd.webp"
-},
-{
-"id":"853a3cc8eaae",
-"title":"Axlehousing",
-"category":"housings",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/853a3cc8eaae.ckpart",
-"bytes":7166,
-"sha256":"04603d292da74f45f8a3d353422ca934ff14a6d153ca81cd42730c3d9bfcda21",
-"thumb":"thumbs/853a3cc8eaae.webp"
-},
-{
-"id":"fedf66ae676e",
-"title":"Gearboxcover",
-"category":"gears",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/fedf66ae676e.ckpart",
-"bytes":15585,
-"sha256":"d61127090b6c742e46b0b275affbffaa54cb6b5a011d01fcb0ef95e63d1717f1",
-"thumb":"thumbs/fedf66ae676e.webp"
-},
-{
-"id":"9191298a72a8",
-"title":"Outerframe",
-"category":"frames",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/9191298a72a8.ckpart",
-"bytes":12216,
-"sha256":"c316e99cb08deeec72b284f80ddc498361e2914fb0116ee73c6e341e317d4cc2",
-"thumb":"thumbs/9191298a72a8.webp"
-},
-{
-"id":"420e2a5df31e",
-"title":"Torquewrenchhead",
-"category":"parts",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/420e2a5df31e.ckpart",
-"bytes":22048,
-"sha256":"6ee9223e9e9ede96d638e106d78bb8ae9967105f37098f2c294fcbf260d05be1",
-"thumb":"thumbs/420e2a5df31e.webp"
-},
-{
-"id":"a53393b6a8c6",
-"title":"Splitmotormount",
-"category":"mounts",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/a53393b6a8c6.ckpart",
-"bytes":5988,
-"sha256":"b385a1a3f041687e15012366af386d5a9116c43aea8e311f758eaa4e16210ad5",
-"thumb":"thumbs/a53393b6a8c6.webp"
-},
-{
-"id":"e097973d1767",
-"title":"I beam",
-"category":"rails and profiles",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/e097973d1767.ckpart",
-"bytes":6658,
-"sha256":"c0150a3259d1d19388da83adde7a00fc3815737e513bbc08c5f98426575423ff",
-"thumb":"thumbs/e097973d1767.webp"
-},
-{
-"id":"a41a1c60a7b2",
-"title":"Gearshifterhousing",
-"category":"gears",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/a41a1c60a7b2.ckpart",
-"bytes":5738,
-"sha256":"a7711638faf344e36adf3239b49f400f2a0efb1ec2cb54b8ec88cb7a0b6f6de7",
-"thumb":"thumbs/a41a1c60a7b2.webp"
-},
-{
-"id":"baba381a4010",
-"title":"Basering",
-"category":"bases",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/baba381a4010.ckpart",
-"bytes":12269,
-"sha256":"497c78bbc7b629cfc26fb79a119d3268a42d7f7a91d4a2104fbfff61aa15341b",
-"thumb":"thumbs/baba381a4010.webp"
-},
-{
-"id":"5273eeb1de39",
-"title":"Splittedgearmountplate",
-"category":"gears",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/5273eeb1de39.ckpart",
-"bytes":6908,
-"sha256":"051f40b0be22e71698920b2820adce803d85611c697a7c4d531a36efd22f66e8",
-"thumb":"thumbs/5273eeb1de39.webp"
-},
-{
-"id":"fd1056b3da1f",
-"title":"T section",
-"category":"bosses",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/fd1056b3da1f.ckpart",
-"bytes":6161,
-"sha256":"0ac4ee1d11324a82e08b78ed7b68ce1f0fb090337095da3156a80cbc3c470abc",
-"thumb":"thumbs/fd1056b3da1f.webp"
-},
-{
-"id":"56f0a2aa3ad2",
-"title":"Mainbody",
-"category":"mounts",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/56f0a2aa3ad2.ckpart",
-"bytes":5203,
-"sha256":"fa699908073b91eff611a18a791eb9f9aa1de6280fbb4a9ac0357f3e907782bb",
-"thumb":"thumbs/56f0a2aa3ad2.webp"
-},
-{
-"id":"427ec48e8397",
-"title":"Connectingweb",
-"category":"bosses",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/427ec48e8397.ckpart",
-"bytes":3873,
-"sha256":"8c5aa49394ee3d78c73c606102b018076349c3aba375feef93c30e0d8918252a",
-"thumb":"thumbs/427ec48e8397.webp"
-},
-{
-"id":"dea362bda269",
-"title":"Square tube",
-"category":"tubes and pipes",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/dea362bda269.ckpart",
-"bytes":6704,
-"sha256":"8c21066dab166e6c3a0c1195d3925dbf58e9e64de6446fc37cb2dad62fc37e00",
-"thumb":"thumbs/dea362bda269.webp"
-},
-{
-"id":"3ecaf161b9d8",
-"title":"C-channel",
-"category":"rails and profiles",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/3ecaf161b9d8.ckpart",
-"bytes":6485,
-"sha256":"f3765cb40e9c3dce9d334e5e018c3ae5d39d75b8d39c20e507111a39847df158",
-"thumb":"thumbs/3ecaf161b9d8.webp"
-},
-{
-"id":"b3f910c6d6fd",
-"title":"H channel",
-"category":"rails and profiles",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/b3f910c6d6fd.ckpart",
-"bytes":5973,
-"sha256":"f084180e6e2f10abfb6c479bfcb760fdc7605ecb39866e2e3775eaa232fcdb0a",
-"thumb":"thumbs/b3f910c6d6fd.webp"
-},
-{
-"id":"9c82b8860da5",
-"title":"Ibeam",
-"category":"rails and profiles",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/9c82b8860da5.ckpart",
-"bytes":9493,
-"sha256":"dfc4c4cdcb5b92df883eef423abc9b5b39f31ff282b5324411a0591c9d5bc532",
-"thumb":"thumbs/9c82b8860da5.webp"
-},
-{
-"id":"26e3b364efc9",
-"title":"I beam",
-"category":"rails and profiles",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/26e3b364efc9.ckpart",
-"bytes":5237,
-"sha256":"3b08f85facc7eed7b99560aed67de048d8eeaea3869c54abcfa7ffa92bdb55ad",
-"thumb":"thumbs/26e3b364efc9.webp"
-},
-{
-"id":"1c5944e7b946",
-"title":"Squaretube",
-"category":"tubes and pipes",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/1c5944e7b946.ckpart",
-"bytes":9200,
-"sha256":"d6ae158910a71f05230c3ecb37d736032402426b279cc70ee6422bae1b3a1dad",
-"thumb":"thumbs/1c5944e7b946.webp"
-},
-{
-"id":"75dd66f3e66e",
-"title":"Cabletiemount",
-"category":"mounts",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/75dd66f3e66e.ckpart",
-"bytes":5188,
-"sha256":"974a75ab14058379dbe6ddeaea23e0af66824e4c52c27cad5e267d4471b3ab05",
-"thumb":"thumbs/75dd66f3e66e.webp"
-},
-{
-"id":"6b17adc169a4",
-"title":"I beam",
-"category":"rails and profiles",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/6b17adc169a4.ckpart",
-"bytes":4759,
-"sha256":"ee79a8936716cadd37e72f611807dcabb5a7abcffeb95779178d02bb2379a978",
-"thumb":"thumbs/6b17adc169a4.webp"
-},
-{
-"id":"4572eeaab780",
-"title":"Rounded three-way bored block",
-"category":"blocks",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/4572eeaab780.ckpart",
-"bytes":4675,
-"sha256":"353b6c48c2afcfb7977b3528a1b4ff4bc1cc500acb1400549a4949257fdc396e",
-"thumb":"thumbs/4572eeaab780.webp"
-},
-{
-"id":"eb5184d8780e",
-"title":"Perforated rectangular tube",
-"category":"tubes and pipes",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/eb5184d8780e.ckpart",
-"bytes":13566,
-"sha256":"9090bebe3ecbdf03977d47ce11d0f4ee3888b73a2e4b997febec7f3f0c9e7e51",
-"thumb":"thumbs/eb5184d8780e.webp"
-},
-{
-"id":"777cd02c0be1",
-"title":"Main tube outer",
-"category":"tubes and pipes",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/777cd02c0be1.ckpart",
-"bytes":3908,
-"sha256":"7fcddfa31521ff83049ff9f103704a2d5b88da8c7a4067104e2c86ce5c959fe9",
-"thumb":"thumbs/777cd02c0be1.webp"
-},
-{
-"id":"4a704c64a484",
-"title":"Squaretube",
-"category":"tubes and pipes",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/4a704c64a484.ckpart",
-"bytes":6761,
-"sha256":"535709455ffbf09b3a87fdabdb070f23eafd7144ba1ae6020762b2b47ca4c6d7",
-"thumb":"thumbs/4a704c64a484.webp"
-},
-{
-"id":"6510a9cf31ea",
-"title":"Wallmountu",
-"category":"mounts",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/6510a9cf31ea.ckpart",
-"bytes":4335,
-"sha256":"a79571b798ffafbbb7d83643022d2007725244ebabac24037878c1444fc458d9",
-"thumb":"thumbs/6510a9cf31ea.webp"
-},
-{
-"id":"8aca292ba167",
-"title":"Spacerbody",
-"category":"mounts",
-"tags":[
-"parametric",
-"highlight"
-],
-"file":"p/8aca292ba167.ckpart",
-"bytes":4080,
-"sha256":"2b0cbd3dbcd8bec255451d7b7efc69ba7719a0db74557c9c35b2e4c64d2391dd",
-"thumb":"thumbs/8aca292ba167.webp"
-}
-]
+ "format": "fwlib",
+ "version": 1,
+ "name": "Sand3D highlights (CAD)",
+ "description": "A short hand-picked selection of useful, recognisable Sand3D CAD parts: enclosures, brackets, heat sinks, beams and tubes, gears and pulleys, flanges and clamps. Each is parametric and was chosen by eye from a rule-filtered shortlist (nothing left out by the converter, a meaningful name, no near-duplicates). These parts are also in the full CAD libraries. Source programs: Sandflow/sand3d datasets on Hugging Face (CC-BY-4.0; each part also credits its own source licence and attribution inside the file). Converted to CivilKit parts by an automatic converter (see the converter folder of the repository).",
+ "homepage": "https://huggingface.co/datasets/Sandflow/sand3d-cad",
+ "licence": "CC-BY-4.0",
+ "parts": [
+  {
+   "id": "57f3cb93fcf6",
+   "title": "Handlebody",
+   "category": "handles",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/57f3cb93fcf6.ckpart",
+   "bytes": 99384,
+   "sha256": "0ef75cf8ba4bb2231ad5df4a73f087a192cd6cf9e1d53febfdef287ea0f1d998",
+   "thumb": "thumbs/57f3cb93fcf6.webp"
+  },
+  {
+   "id": "3be05f0a1d01",
+   "title": "Socket",
+   "category": "brackets",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/3be05f0a1d01.ckpart",
+   "bytes": 50559,
+   "sha256": "ea3cf648563c23339a92fd1f59cee023716958a6da9e978db143750e964ca6b0",
+   "thumb": "thumbs/3be05f0a1d01.webp"
+  },
+  {
+   "id": "5dfd7121feea",
+   "title": "Lobed body",
+   "category": "bases",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/5dfd7121feea.ckpart",
+   "bytes": 27861,
+   "sha256": "ebb21ae69232e5753ded14be62d710369934bef282d558d3daf7b184654c2943",
+   "thumb": "thumbs/5dfd7121feea.webp"
+  },
+  {
+   "id": "95bfcde369ef",
+   "title": "Baseplate",
+   "category": "plates",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/95bfcde369ef.ckpart",
+   "bytes": 48166,
+   "sha256": "39d39fbb7a968acc0444ae68aa775a4f4d85e95a28c2843906bed51a3d01b9f3",
+   "thumb": "thumbs/95bfcde369ef.webp"
+  },
+  {
+   "id": "ad000050c14d",
+   "title": "Case",
+   "category": "mounts",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/ad000050c14d.ckpart",
+   "bytes": 36968,
+   "sha256": "f0238b9558290ecd31b0c33c142361128ad3465cfeebe72ff0c4e949b51e6cd4",
+   "thumb": "thumbs/ad000050c14d.webp"
+  },
+  {
+   "id": "e2264f324514",
+   "title": "Spacer",
+   "category": "spacers",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/e2264f324514.ckpart",
+   "bytes": 49616,
+   "sha256": "20b0aebc3163bad4c3595a940389cf0548d389bcf7719fa9fab1e797448489d7",
+   "thumb": "thumbs/e2264f324514.webp"
+  },
+  {
+   "id": "143b569ef153",
+   "title": "Housing",
+   "category": "housings",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/143b569ef153.ckpart",
+   "bytes": 61433,
+   "sha256": "6032d96889f3d005ee47739f5279090852920d08550147eb08d58609e7730db4",
+   "thumb": "thumbs/143b569ef153.webp"
+  },
+  {
+   "id": "cf85339fc293",
+   "title": "Tray",
+   "category": "brackets",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/cf85339fc293.ckpart",
+   "bytes": 28746,
+   "sha256": "880992e94a2e70f5184281df85738a8afdd27266e459f462e3d03101d84d2817",
+   "thumb": "thumbs/cf85339fc293.webp"
+  },
+  {
+   "id": "cf7319e2614b",
+   "title": "Parametric part",
+   "category": "flanges",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/cf7319e2614b.ckpart",
+   "bytes": 17517,
+   "sha256": "55f3c2a6db442a5f52176248cca69d5a87d7add490438e427d16f22834369aec",
+   "thumb": "thumbs/cf7319e2614b.webp"
+  },
+  {
+   "id": "00ca419a386d",
+   "title": "Case",
+   "category": "brackets",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/00ca419a386d.ckpart",
+   "bytes": 45314,
+   "sha256": "0e46a1afdb89c94dd8179413503b6ad2d6b4cab3c7d17eba3a2d50b01deffb39",
+   "thumb": "thumbs/00ca419a386d.webp"
+  },
+  {
+   "id": "e3a749a252fa",
+   "title": "Lower flange",
+   "category": "flanges",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/e3a749a252fa.ckpart",
+   "bytes": 17976,
+   "sha256": "3423e8b7fb7d43b66abc119a28a75f83df8554aff4f6f13a067e7e7bd3c541ec",
+   "thumb": "thumbs/e3a749a252fa.webp"
+  },
+  {
+   "id": "ca12de1582d4",
+   "title": "Enclosure",
+   "category": "brackets",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/ca12de1582d4.ckpart",
+   "bytes": 40710,
+   "sha256": "87f9292ea38f525a7877affc5fd7acf45922d41f3a71460a70eaa4f09faf0ad1",
+   "thumb": "thumbs/ca12de1582d4.webp"
+  },
+  {
+   "id": "293e400c8cb1",
+   "title": "Turbinewheel",
+   "category": "discs",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/293e400c8cb1.ckpart",
+   "bytes": 10897,
+   "sha256": "74a89ce6709f5d4d9d25f606f1e05eeac960751f14eb401fd68a31a34bfd4ecd",
+   "thumb": "thumbs/293e400c8cb1.webp"
+  },
+  {
+   "id": "f41fa4f8fdd2",
+   "title": "Annular base",
+   "category": "bases",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/f41fa4f8fdd2.ckpart",
+   "bytes": 28616,
+   "sha256": "844125016f695b59aef7abc74bafa4f5c0fa93556fe9808b385d59fead3ebeaa",
+   "thumb": "thumbs/f41fa4f8fdd2.webp"
+  },
+  {
+   "id": "2782931fe144",
+   "title": "Parametricgear",
+   "category": "gears",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/2782931fe144.ckpart",
+   "bytes": 35482,
+   "sha256": "e0688f417fed7405cadce8e17d8e0582d7e181ff3039f466b4bca9d5acb2b625",
+   "thumb": "thumbs/2782931fe144.webp"
+  },
+  {
+   "id": "7e3b452a5f86",
+   "title": "Frame",
+   "category": "frames",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/7e3b452a5f86.ckpart",
+   "bytes": 17128,
+   "sha256": "9f9b52cea404aa1fcdf341fcacf1d4d280425191a4606e79234f4ef5d91db768",
+   "thumb": "thumbs/7e3b452a5f86.webp"
+  },
+  {
+   "id": "920611d7ac4a",
+   "title": "Channel",
+   "category": "rails and profiles",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/920611d7ac4a.ckpart",
+   "bytes": 23777,
+   "sha256": "86282abd3f13cc8fc6aedeb8e0d1a47da954719a8126ee0b82581d035a9131d0",
+   "thumb": "thumbs/920611d7ac4a.webp"
+  },
+  {
+   "id": "3328955dc1e4",
+   "title": "Machinebaseplate",
+   "category": "plates",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/3328955dc1e4.ckpart",
+   "bytes": 16618,
+   "sha256": "e8a44e05a387c11b67ad98d1d3128dc8d66d7c17ef479aa2eea3fa08c20f18ce",
+   "thumb": "thumbs/3328955dc1e4.webp"
+  },
+  {
+   "id": "b13461675c99",
+   "title": "Case",
+   "category": "bosses",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/b13461675c99.ckpart",
+   "bytes": 15992,
+   "sha256": "d6b5b0179787a75f8b3c8cfb85e144ced2a882f772fad94d35c4a04f07f7d6e4",
+   "thumb": "thumbs/b13461675c99.webp"
+  },
+  {
+   "id": "f7e78e2855a0",
+   "title": "Parametric hollow ribbed enclosure",
+   "category": "brackets",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/f7e78e2855a0.ckpart",
+   "bytes": 9710,
+   "sha256": "7a5e2ed670dd813cf0726f507c34de84005322f745542387b627f5754e744121",
+   "thumb": "thumbs/f7e78e2855a0.webp"
+  },
+  {
+   "id": "e532d881837b",
+   "title": "Central cylinder",
+   "category": "bosses",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/e532d881837b.ckpart",
+   "bytes": 27443,
+   "sha256": "4548a3eda3479d1cfc9615dc2d2646d420d7abd7edd2753be620b14d5e88660a",
+   "thumb": "thumbs/e532d881837b.webp"
+  },
+  {
+   "id": "fc707d75cf11",
+   "title": "Cameramount",
+   "category": "mounts",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/fc707d75cf11.ckpart",
+   "bytes": 17205,
+   "sha256": "20a50576d94db3c7b4e53ca011befe068d5e3660643f46cdd3ac5229ea6f755d",
+   "thumb": "thumbs/fc707d75cf11.webp"
+  },
+  {
+   "id": "6eb3f8e790b7",
+   "title": "Pulley",
+   "category": "brackets",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/6eb3f8e790b7.ckpart",
+   "bytes": 16020,
+   "sha256": "25cf14f0a1ee2762df20459d9efcb070a809be2c019c0a7c4c50ed88b51c4435",
+   "thumb": "thumbs/6eb3f8e790b7.webp"
+  },
+  {
+   "id": "68a0af419571",
+   "title": "Coupler",
+   "category": "flanges",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/68a0af419571.ckpart",
+   "bytes": 6619,
+   "sha256": "757e2cd8d6f8f39adfa237dcf6f988097ee9b71dcfe5e682bc92313ed4d7f7fb",
+   "thumb": "thumbs/68a0af419571.webp"
+  },
+  {
+   "id": "9f4cbd0b603e",
+   "title": "Pulley",
+   "category": "brackets",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/9f4cbd0b603e.ckpart",
+   "bytes": 26556,
+   "sha256": "b73a8c148a3666927d30e059ec2e00119dadf55622c76cb16faf8add91d88b43",
+   "thumb": "thumbs/9f4cbd0b603e.webp"
+  },
+  {
+   "id": "44901dda925e",
+   "title": "Tube",
+   "category": "tubes and pipes",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/44901dda925e.ckpart",
+   "bytes": 9447,
+   "sha256": "4527b5cc5d58b848488229a8afddbb83259d31548ba81c8e5a3f76a937650258",
+   "thumb": "thumbs/44901dda925e.webp"
+  },
+  {
+   "id": "3c6ffa1d2682",
+   "title": "Rail",
+   "category": "rails and profiles",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/3c6ffa1d2682.ckpart",
+   "bytes": 76229,
+   "sha256": "0cd81696fd6d3f327bf1eb0ee2ea61d97a19f78be8b464d0904cf88fc050ad18",
+   "thumb": "thumbs/3c6ffa1d2682.webp"
+  },
+  {
+   "id": "88848fc03cf3",
+   "title": "Rail",
+   "category": "rails and profiles",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/88848fc03cf3.ckpart",
+   "bytes": 16417,
+   "sha256": "ee5bb07630d94d956f7a05bfafa1d3b52328b2698d3f446e460ee2c9b578cf45",
+   "thumb": "thumbs/88848fc03cf3.webp"
+  },
+  {
+   "id": "871f00a348cf",
+   "title": "Turbohousing",
+   "category": "housings",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/871f00a348cf.ckpart",
+   "bytes": 35942,
+   "sha256": "e5b70cf309f6cdca83e15039a1b06191e38b58bf3f6a739118ade194a18e8555",
+   "thumb": "thumbs/871f00a348cf.webp"
+  },
+  {
+   "id": "e94b5c1aa2de",
+   "title": "Gearholder",
+   "category": "gears",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/e94b5c1aa2de.ckpart",
+   "bytes": 26797,
+   "sha256": "ea4ae7a882b1111203dd5131c265826b4977e5e7bb7a1b3b2e79541dfd8c08a0",
+   "thumb": "thumbs/e94b5c1aa2de.webp"
+  },
+  {
+   "id": "82e181d267d4",
+   "title": "Tube",
+   "category": "tubes and pipes",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/82e181d267d4.ckpart",
+   "bytes": 9141,
+   "sha256": "f47000b44f8980941ebe08807791e142f25895cd864a31633d902d670e098250",
+   "thumb": "thumbs/82e181d267d4.webp"
+  },
+  {
+   "id": "d6c268dc2b1f",
+   "title": "Shell",
+   "category": "housings",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/d6c268dc2b1f.ckpart",
+   "bytes": 26150,
+   "sha256": "9acf53157b2f23e9fb094c0ad5f62e46a2388dab48f360211f5c553b8130ed08",
+   "thumb": "thumbs/d6c268dc2b1f.webp"
+  },
+  {
+   "id": "2502cf7f6338",
+   "title": "Channel",
+   "category": "rails and profiles",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/2502cf7f6338.ckpart",
+   "bytes": 16363,
+   "sha256": "205b7c22865a694d46526364fa553b6d3167ef558c3979ca8b1559f37ca432f9",
+   "thumb": "thumbs/2502cf7f6338.webp"
+  },
+  {
+   "id": "01e485a8d671",
+   "title": "Flange tier",
+   "category": "flanges",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/01e485a8d671.ckpart",
+   "bytes": 12435,
+   "sha256": "7a27beb3e08edecdd7c7745e333109a2b38bc1d528aef604ff7f34c85162b3c9",
+   "thumb": "thumbs/01e485a8d671.webp"
+  },
+  {
+   "id": "2f5642525d8a",
+   "title": "Knurledheadpin",
+   "category": "parts",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/2f5642525d8a.ckpart",
+   "bytes": 56685,
+   "sha256": "050fa632f00ee52742de7b3d2780fff008cbf34257eee782584aa5b9ae6b938f",
+   "thumb": "thumbs/2f5642525d8a.webp"
+  },
+  {
+   "id": "728b4e505573",
+   "title": "Tray",
+   "category": "mounts",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/728b4e505573.ckpart",
+   "bytes": 14004,
+   "sha256": "b0962225ed091525ed0d3599a545c1358f667bbc7674fb41ee76603fc48f6ace",
+   "thumb": "thumbs/728b4e505573.webp"
+  },
+  {
+   "id": "62e53b4c4c86",
+   "title": "Clamp",
+   "category": "brackets",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/62e53b4c4c86.ckpart",
+   "bytes": 9600,
+   "sha256": "c3643058ae072823ae74d8a70aff13a083e922705a022797eee0625c81c5600d",
+   "thumb": "thumbs/62e53b4c4c86.webp"
+  },
+  {
+   "id": "a83fbb0018fb",
+   "title": "Tray",
+   "category": "bases",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/a83fbb0018fb.ckpart",
+   "bytes": 14569,
+   "sha256": "4656e752d2555a5bf0d9b4ab62d7b0c441d7ec3304ca6103e9a63c6c05025bea",
+   "thumb": "thumbs/a83fbb0018fb.webp"
+  },
+  {
+   "id": "ffb7c003540c",
+   "title": "L profile",
+   "category": "brackets",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/ffb7c003540c.ckpart",
+   "bytes": 8615,
+   "sha256": "6fe4298604b37a6bc5ce1b27f8c1fec6ced9a395e8b5cbfbe5ff1aad4eb9e297",
+   "thumb": "thumbs/ffb7c003540c.webp"
+  },
+  {
+   "id": "f13b8e4a1c6e",
+   "title": "Clip",
+   "category": "clips",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/f13b8e4a1c6e.ckpart",
+   "bytes": 8398,
+   "sha256": "9e8b50c3aab946fd5a5e41e8873576b8560bd5378cf00fa3b73415586329a4ad",
+   "thumb": "thumbs/f13b8e4a1c6e.webp"
+  },
+  {
+   "id": "2d2566373aa7",
+   "title": "Ribbed tube",
+   "category": "tubes and pipes",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/2d2566373aa7.ckpart",
+   "bytes": 24841,
+   "sha256": "69ae9a8a3821e0bbafb22634a662b30e8d8844b7c4d79c4b1a90b7332026e222",
+   "thumb": "thumbs/2d2566373aa7.webp"
+  },
+  {
+   "id": "246d07b138fe",
+   "title": "Pipe",
+   "category": "tubes and pipes",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/246d07b138fe.ckpart",
+   "bytes": 13663,
+   "sha256": "12087063f1a53502e48ceb8189a478ab6d29e8d56fdf3b5cc2bf10024828e9d9",
+   "thumb": "thumbs/246d07b138fe.webp"
+  },
+  {
+   "id": "d29f54deaa52",
+   "title": "Platform",
+   "category": "bosses",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/d29f54deaa52.ckpart",
+   "bytes": 16358,
+   "sha256": "720e5946e35d0a5ddb77480239b1c46448ae2f0024c4788f65c9f7508a0cff53",
+   "thumb": "thumbs/d29f54deaa52.webp"
+  },
+  {
+   "id": "00b2abaa787c",
+   "title": "Duct",
+   "category": "rails and profiles",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/00b2abaa787c.ckpart",
+   "bytes": 7264,
+   "sha256": "d3c43a916c21eb80a389fff7ba5bf6afdc0e2c615a331292b363cd0d5c06edcd",
+   "thumb": "thumbs/00b2abaa787c.webp"
+  },
+  {
+   "id": "76cc8cf040d2",
+   "title": "Wheel rim",
+   "category": "discs",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/76cc8cf040d2.ckpart",
+   "bytes": 18054,
+   "sha256": "0fa333be6c1debfe27b43a58978a009e651e984676edcb090c156ca026b6f01f",
+   "thumb": "thumbs/76cc8cf040d2.webp"
+  },
+  {
+   "id": "c84551058e7b",
+   "title": "Lbracket",
+   "category": "brackets",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/c84551058e7b.ckpart",
+   "bytes": 12829,
+   "sha256": "0331ddb9e656512099f3fbd92b0a46aacabb1933c2da61ac5846cf52ad6ec6f8",
+   "thumb": "thumbs/c84551058e7b.webp"
+  },
+  {
+   "id": "386d9d7ae6b9",
+   "title": "Heatsink",
+   "category": "parts",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/386d9d7ae6b9.ckpart",
+   "bytes": 42343,
+   "sha256": "f8b0a3eb2540cf4c9854b7591becbcbc617c1b3fd4bdbfeced1b87aa374c09c7",
+   "thumb": "thumbs/386d9d7ae6b9.webp"
+  },
+  {
+   "id": "e97fa62c0dd9",
+   "title": "Tapered hollow strut",
+   "category": "plates",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/e97fa62c0dd9.ckpart",
+   "bytes": 7259,
+   "sha256": "bdbc940f59f471a7631b609523a094cf475d1f1607d88f77bbbd1206911c2028",
+   "thumb": "thumbs/e97fa62c0dd9.webp"
+  },
+  {
+   "id": "8a8043e15977",
+   "title": "Evaporatorhousing",
+   "category": "housings",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/8a8043e15977.ckpart",
+   "bytes": 14918,
+   "sha256": "3a1146ddd0b8eea6425834552aa233f1dee737c372b5f202d55d44a084f19817",
+   "thumb": "thumbs/8a8043e15977.webp"
+  },
+  {
+   "id": "091efcd24f53",
+   "title": "Baseblock",
+   "category": "blocks",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/091efcd24f53.ckpart",
+   "bytes": 9146,
+   "sha256": "44f9d6421f3db918dfc0beeaf783d8034fa9882d856be1e33b53b3efd3991db0",
+   "thumb": "thumbs/091efcd24f53.webp"
+  },
+  {
+   "id": "ea33f6179c1f",
+   "title": "Converterbracket",
+   "category": "brackets",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/ea33f6179c1f.ckpart",
+   "bytes": 11858,
+   "sha256": "e4d26e4a316aa4791d0d2af1ae5295ba27811c77574d8ab0241285c43f81b714",
+   "thumb": "thumbs/ea33f6179c1f.webp"
+  },
+  {
+   "id": "3f963cf83df7",
+   "title": "Z spacer",
+   "category": "bosses",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/3f963cf83df7.ckpart",
+   "bytes": 8910,
+   "sha256": "d15feff134e9e63925825b08d8490b2eece4920c3d87f80c38f70986dfcbbef1",
+   "thumb": "thumbs/3f963cf83df7.webp"
+  },
+  {
+   "id": "d102465912fd",
+   "title": "Camerahousing",
+   "category": "housings",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/d102465912fd.ckpart",
+   "bytes": 8649,
+   "sha256": "887e7b0dc11016b280ce224a59c4b752eb67c4159c1563993fb1a7dbc0bdcb39",
+   "thumb": "thumbs/d102465912fd.webp"
+  },
+  {
+   "id": "4ef581d3029c",
+   "title": "Bellows",
+   "category": "flanges",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/4ef581d3029c.ckpart",
+   "bytes": 7933,
+   "sha256": "7607783a2fe9a5507fd255f93e683268afbb398793e0311f552b6c54be30b4e9",
+   "thumb": "thumbs/4ef581d3029c.webp"
+  },
+  {
+   "id": "d01da91f464e",
+   "title": "Rack",
+   "category": "parts",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/d01da91f464e.ckpart",
+   "bytes": 17764,
+   "sha256": "1dcc4f4caf96eb5c2dc9224d78117a4289142ecb8cef1190fb070a7ba050d5a4",
+   "thumb": "thumbs/d01da91f464e.webp"
+  },
+  {
+   "id": "b96888364b5c",
+   "title": "Clip",
+   "category": "clips",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/b96888364b5c.ckpart",
+   "bytes": 5118,
+   "sha256": "7439dec6d56447e563a345396247d2598edf19e90e95d9d41ae89d6b032d5e78",
+   "thumb": "thumbs/b96888364b5c.webp"
+  },
+  {
+   "id": "4cd71f0ed8cb",
+   "title": "Jaw base",
+   "category": "bases",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/4cd71f0ed8cb.ckpart",
+   "bytes": 9333,
+   "sha256": "e39e5080ca1c153b3de759c18e1931ed407698a1ae5fb43915d4df30d5464316",
+   "thumb": "thumbs/4cd71f0ed8cb.webp"
+  },
+  {
+   "id": "7327142d03e2",
+   "title": "Main pipe",
+   "category": "flanges",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/7327142d03e2.ckpart",
+   "bytes": 11043,
+   "sha256": "a45d8886472c2595ed8ff78795e4c184ae02b0660e588c3b2df207bb64f6099f",
+   "thumb": "thumbs/7327142d03e2.webp"
+  },
+  {
+   "id": "57becd5013b1",
+   "title": "Heatsink",
+   "category": "bosses",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/57becd5013b1.ckpart",
+   "bytes": 5971,
+   "sha256": "849b1e45f0dc9d310ab0c67c75f0dee3f331d417ab862d94fcb5988098fc7a3a",
+   "thumb": "thumbs/57becd5013b1.webp"
+  },
+  {
+   "id": "f53957c46b30",
+   "title": "Beam",
+   "category": "flanges",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/f53957c46b30.ckpart",
+   "bytes": 10987,
+   "sha256": "1ef6cfc5a7f9f5d92a2ac927742a44b2ae5eb15ec0f8fd50cbef6ae42a6f5fb4",
+   "thumb": "thumbs/f53957c46b30.webp"
+  },
+  {
+   "id": "f9959856b021",
+   "title": "Bolt",
+   "category": "parts",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/f9959856b021.ckpart",
+   "bytes": 27372,
+   "sha256": "ecd37302c4b50a173f107eb11db15c816344b08f82a86a4b350541a17c1cace5",
+   "thumb": "thumbs/f9959856b021.webp"
+  },
+  {
+   "id": "51bd942d7d99",
+   "title": "Brace",
+   "category": "flanges",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/51bd942d7d99.ckpart",
+   "bytes": 9668,
+   "sha256": "5f06853526ab7cff4cf05c68d4cfb1238a7dd0fc7d1fbaab16a076bae48c9fdc",
+   "thumb": "thumbs/51bd942d7d99.webp"
+  },
+  {
+   "id": "807a60be215d",
+   "title": "Parametricblock",
+   "category": "blocks",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/807a60be215d.ckpart",
+   "bytes": 10708,
+   "sha256": "4f363c06bb15b236d0391a745fdebc7e7133b532c764419b4db34228a31bd17f",
+   "thumb": "thumbs/807a60be215d.webp"
+  },
+  {
+   "id": "506874e29b0e",
+   "title": "Outer body",
+   "category": "discs",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/506874e29b0e.ckpart",
+   "bytes": 9614,
+   "sha256": "6611c502f47e1fbaa65a39003ddb2b8d0b6e0e492fb34ef1a2de6c265220f3f9",
+   "thumb": "thumbs/506874e29b0e.webp"
+  },
+  {
+   "id": "550b4131cd6d",
+   "title": "Annular body",
+   "category": "bosses",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/550b4131cd6d.ckpart",
+   "bytes": 9475,
+   "sha256": "43aff6b1a685826146edd1ca2b96cb263ca001e1e780ebc0ce8c2c5160c101b0",
+   "thumb": "thumbs/550b4131cd6d.webp"
+  },
+  {
+   "id": "8b3c650be0c6",
+   "title": "Couplertube",
+   "category": "tubes and pipes",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/8b3c650be0c6.ckpart",
+   "bytes": 14410,
+   "sha256": "a8580d6416f1b203916dbfe30dc28af485d5b2f24cd4060eac249efdaec70511",
+   "thumb": "thumbs/8b3c650be0c6.webp"
+  },
+  {
+   "id": "9d6c1ce18733",
+   "title": "Hex spacer",
+   "category": "spacers",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/9d6c1ce18733.ckpart",
+   "bytes": 6577,
+   "sha256": "8000413ffc2ff376ddce84b56d5dc8b45f88b1b6c75896b1b874c58725cb061a",
+   "thumb": "thumbs/9d6c1ce18733.webp"
+  },
+  {
+   "id": "6e16a2058354",
+   "title": "Conduit flange",
+   "category": "flanges",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/6e16a2058354.ckpart",
+   "bytes": 7398,
+   "sha256": "28da67eb6d92c9f8ce25bbc634cf5b03ebdaf5f69b23672c19caab8be712260a",
+   "thumb": "thumbs/6e16a2058354.webp"
+  },
+  {
+   "id": "d5ba541a7dfd",
+   "title": "Cctvhousing",
+   "category": "housings",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/d5ba541a7dfd.ckpart",
+   "bytes": 5471,
+   "sha256": "aa71701ec628aaf4ff16ef9335b9f4208c03a82b6bab6907c2f906bed3b9d694",
+   "thumb": "thumbs/d5ba541a7dfd.webp"
+  },
+  {
+   "id": "67807e74ff6a",
+   "title": "Exhaustvalvehousing",
+   "category": "housings",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/67807e74ff6a.ckpart",
+   "bytes": 7813,
+   "sha256": "0f390d0e38c4d347f0cfddadb6e87c7e57c2882f0c48d17b30b92ef55e96af3a",
+   "thumb": "thumbs/67807e74ff6a.webp"
+  },
+  {
+   "id": "ffceff169c6c",
+   "title": "Hollow channel",
+   "category": "rails and profiles",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/ffceff169c6c.ckpart",
+   "bytes": 9133,
+   "sha256": "6b08628764d54491cfd5f0b620ff530b30c1cd1fc93b9e5d01f5f8f56ca49d68",
+   "thumb": "thumbs/ffceff169c6c.webp"
+  },
+  {
+   "id": "d2005735fb9e",
+   "title": "Main body",
+   "category": "bosses",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/d2005735fb9e.ckpart",
+   "bytes": 4605,
+   "sha256": "4358d519d797c78b372f5cc4acab61627d498d8cf3668e22ddcfe3bc88352ecf",
+   "thumb": "thumbs/d2005735fb9e.webp"
+  },
+  {
+   "id": "56f55025b78a",
+   "title": "Flanged plate",
+   "category": "flanges",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/56f55025b78a.ckpart",
+   "bytes": 11191,
+   "sha256": "e590c7eeb2f98e1d0e6e2b36ae2ada23d411a7b4ecf439ed8d3050e1eb299b76",
+   "thumb": "thumbs/56f55025b78a.webp"
+  },
+  {
+   "id": "459293887571",
+   "title": "Parametric case",
+   "category": "bases",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/459293887571.ckpart",
+   "bytes": 9434,
+   "sha256": "4dc4823ebb7c00dba88543e5daba883d8e9008efc9731a347860b8524af074f6",
+   "thumb": "thumbs/459293887571.webp"
+  },
+  {
+   "id": "b8fa192119e9",
+   "title": "Parametric block",
+   "category": "blocks",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/b8fa192119e9.ckpart",
+   "bytes": 10452,
+   "sha256": "90314e37057f38d682407dbe3dcd9715fb9fa66c63c6b15b60404c9dba04ddb4",
+   "thumb": "thumbs/b8fa192119e9.webp"
+  },
+  {
+   "id": "7797b3331f4d",
+   "title": "Centralboss",
+   "category": "bosses",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/7797b3331f4d.ckpart",
+   "bytes": 6659,
+   "sha256": "4336fe6c42693cf7f76f373d4d732f75f72c3e846bc8d98ff05920b19e057ec8",
+   "thumb": "thumbs/7797b3331f4d.webp"
+  },
+  {
+   "id": "7a99f7fe4709",
+   "title": "Handheld housing",
+   "category": "housings",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/7a99f7fe4709.ckpart",
+   "bytes": 20052,
+   "sha256": "a5a36bf6e0b523f5f7a20c281dcded9032695189afa27cfa13f5f7add08938cb",
+   "thumb": "thumbs/7a99f7fe4709.webp"
+  },
+  {
+   "id": "46ed93b9c49f",
+   "title": "Vent cover",
+   "category": "covers",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/46ed93b9c49f.ckpart",
+   "bytes": 10688,
+   "sha256": "248871b73ce7396548c26131805a825d5bbc5b3206b75c249943a087f58e9b6e",
+   "thumb": "thumbs/46ed93b9c49f.webp"
+  },
+  {
+   "id": "aedbc739641f",
+   "title": "Heatsink",
+   "category": "parts",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/aedbc739641f.ckpart",
+   "bytes": 19256,
+   "sha256": "1fa64b72f5d3c1c675caca502ee3cab83451a110eb5167c6463ada1454f811b9",
+   "thumb": "thumbs/aedbc739641f.webp"
+  },
+  {
+   "id": "5141ca67d564",
+   "title": "Main body",
+   "category": "bosses",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/5141ca67d564.ckpart",
+   "bytes": 10717,
+   "sha256": "ba2060bf722ffb7d3b5d297728b6271392a32292ab81e5a911fa85fc345d2f4c",
+   "thumb": "thumbs/5141ca67d564.webp"
+  },
+  {
+   "id": "27b082751d3d",
+   "title": "Splithub",
+   "category": "discs",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/27b082751d3d.ckpart",
+   "bytes": 5228,
+   "sha256": "cf1832c0c57addf07f97c670b37bd6c5e27816942dabe64770beec2cbe410403",
+   "thumb": "thumbs/27b082751d3d.webp"
+  },
+  {
+   "id": "2da7f05c57dc",
+   "title": "Channel bottom",
+   "category": "rails and profiles",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/2da7f05c57dc.ckpart",
+   "bytes": 7400,
+   "sha256": "39aa38f1f7a22a7ce031d0c79c06c04af74abd6875d7a86274c2882fd109640e",
+   "thumb": "thumbs/2da7f05c57dc.webp"
+  },
+  {
+   "id": "8820e418d782",
+   "title": "Annulus",
+   "category": "bosses",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/8820e418d782.ckpart",
+   "bytes": 12586,
+   "sha256": "66b92eb51d09d347e664f5af87bcfc44f04838171b32e6672b5c13be9311e679",
+   "thumb": "thumbs/8820e418d782.webp"
+  },
+  {
+   "id": "363cfc591bb2",
+   "title": "Brick",
+   "category": "parts",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/363cfc591bb2.ckpart",
+   "bytes": 16021,
+   "sha256": "3784495cad227e35d414e7fa9d7f1bccf745fd899b977f016d547c1eafb38f28",
+   "thumb": "thumbs/363cfc591bb2.webp"
+  },
+  {
+   "id": "60931e435d5c",
+   "title": "Display mount",
+   "category": "mounts",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/60931e435d5c.ckpart",
+   "bytes": 8314,
+   "sha256": "a74e4ae3f5d208e61e61f09e35623cde0b5f67b986e66e797d98d7f1b17fc902",
+   "thumb": "thumbs/60931e435d5c.webp"
+  },
+  {
+   "id": "171d272a9cba",
+   "title": "Channel outer",
+   "category": "rails and profiles",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/171d272a9cba.ckpart",
+   "bytes": 12404,
+   "sha256": "5b68c590cd3dd5434dfd9f77fd7860ff5e3f654f500902d81f112d36008fc58b",
+   "thumb": "thumbs/171d272a9cba.webp"
+  },
+  {
+   "id": "93c2db7b00e8",
+   "title": "Impeller",
+   "category": "parts",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/93c2db7b00e8.ckpart",
+   "bytes": 21344,
+   "sha256": "cf59a1356045acd3857180169c5c63a9f7e4508d109cf20d9df12895ba70a074",
+   "thumb": "thumbs/93c2db7b00e8.webp"
+  },
+  {
+   "id": "a3e29aaf4c7f",
+   "title": "Flange and arm",
+   "category": "flanges",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/a3e29aaf4c7f.ckpart",
+   "bytes": 6157,
+   "sha256": "817802febbac6a92735313aff54b0c368e207272080d25b266002b6e1a125a96",
+   "thumb": "thumbs/a3e29aaf4c7f.webp"
+  },
+  {
+   "id": "0273528eaafb",
+   "title": "Flanged shell",
+   "category": "flanges",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/0273528eaafb.ckpart",
+   "bytes": 5485,
+   "sha256": "d7a744da6f7b6be216a0712a4f8545d73340f8bf233c2347efb74ff9be3ca040",
+   "thumb": "thumbs/0273528eaafb.webp"
+  },
+  {
+   "id": "c70def8df6e1",
+   "title": "Shaft",
+   "category": "flanges",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/c70def8df6e1.ckpart",
+   "bytes": 5127,
+   "sha256": "e075c1b86b111b57e5752093529f36441dc62cf99839f40b637d08f8b66b47bb",
+   "thumb": "thumbs/c70def8df6e1.webp"
+  },
+  {
+   "id": "bb97349fd204",
+   "title": "Hexagonaltube",
+   "category": "tubes and pipes",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/bb97349fd204.ckpart",
+   "bytes": 6616,
+   "sha256": "94f93278ecd17ab566b1f96c6f210556fec06cb13f25adb183b28cf3c20869a6",
+   "thumb": "thumbs/bb97349fd204.webp"
+  },
+  {
+   "id": "216fa8dcbb19",
+   "title": "Rack",
+   "category": "parts",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/216fa8dcbb19.ckpart",
+   "bytes": 13849,
+   "sha256": "c6b7e1484d7281fcc32be1b729ccfa334613b59ad0699ca44a1c32650124b3d6",
+   "thumb": "thumbs/216fa8dcbb19.webp"
+  },
+  {
+   "id": "1454982a0630",
+   "title": "Finishedpart",
+   "category": "frames",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/1454982a0630.ckpart",
+   "bytes": 7497,
+   "sha256": "f5e2b73a6b0904826488c14e45f38eb80a4a4734ad757dfba94f81dc8e762129",
+   "thumb": "thumbs/1454982a0630.webp"
+  },
+  {
+   "id": "f71d01dffd8b",
+   "title": "L shell",
+   "category": "housings",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/f71d01dffd8b.ckpart",
+   "bytes": 8753,
+   "sha256": "40622dc2190b4b95fc9daec23cf1378d6f98a1bba528989ae732836f63a54eed",
+   "thumb": "thumbs/f71d01dffd8b.webp"
+  },
+  {
+   "id": "8cb845232404",
+   "title": "Parametric base",
+   "category": "bases",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/8cb845232404.ckpart",
+   "bytes": 5071,
+   "sha256": "c500a0f0abed9c213ea278db37341d3c7b3f5a6db971bb7819d236289dab18db",
+   "thumb": "thumbs/8cb845232404.webp"
+  },
+  {
+   "id": "cb39f7eb17d4",
+   "title": "Connectorshell",
+   "category": "housings",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/cb39f7eb17d4.ckpart",
+   "bytes": 5036,
+   "sha256": "0bd9eead1d3e7688bf0cd7fc69fcc1ae4e51133668c709b8ca7d7b079baa7900",
+   "thumb": "thumbs/cb39f7eb17d4.webp"
+  },
+  {
+   "id": "8052b686310e",
+   "title": "Bushing body",
+   "category": "collars and bushings",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/8052b686310e.ckpart",
+   "bytes": 5110,
+   "sha256": "08784fe5fd154cba95da6489e7ef53c76a1817a9127b8f81e59e54b66aaa09b4",
+   "thumb": "thumbs/8052b686310e.webp"
+  },
+  {
+   "id": "8dff3270c7ea",
+   "title": "Parametric block",
+   "category": "blocks",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/8dff3270c7ea.ckpart",
+   "bytes": 6457,
+   "sha256": "bf518a9a11ad1cbf46c2bd22f1b8fec1456e77b2497383c5da38638315a9e24b",
+   "thumb": "thumbs/8dff3270c7ea.webp"
+  },
+  {
+   "id": "56eb080a914a",
+   "title": "Bearing housing",
+   "category": "housings",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/56eb080a914a.ckpart",
+   "bytes": 6620,
+   "sha256": "ecf171dcac49c8018b2017fe6f6223dfdee7b2e95735126032ffd7702dc3d1a7",
+   "thumb": "thumbs/56eb080a914a.webp"
+  },
+  {
+   "id": "f25778e15f6d",
+   "title": "Rotor",
+   "category": "parts",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/f25778e15f6d.ckpart",
+   "bytes": 8441,
+   "sha256": "b1c85bc5792aae71cd497f4d8a61bff1371fbc9431724fa75f43d571709e144e",
+   "thumb": "thumbs/f25778e15f6d.webp"
+  },
+  {
+   "id": "201e3896cef8",
+   "title": "Perforated guard",
+   "category": "housings",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/201e3896cef8.ckpart",
+   "bytes": 27258,
+   "sha256": "9829b4279c9e0df636ed76958c8ca71ab28ea5e46cb8af95c1f3be91b740f4b5",
+   "thumb": "thumbs/201e3896cef8.webp"
+  },
+  {
+   "id": "a70537372152",
+   "title": "Clampbody",
+   "category": "bosses",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/a70537372152.ckpart",
+   "bytes": 8063,
+   "sha256": "525b2f71ce9e130ea4e383e0677f7efacb3c41ddd1640c78de0cc498978ea8c0",
+   "thumb": "thumbs/a70537372152.webp"
+  },
+  {
+   "id": "234c6e138cb5",
+   "title": "Parametric square tube",
+   "category": "tubes and pipes",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/234c6e138cb5.ckpart",
+   "bytes": 6871,
+   "sha256": "aa1661a9d92a8af008d1e4ae288de9c0b4b84a6e21cdf43879d3e2cdfa8e9221",
+   "thumb": "thumbs/234c6e138cb5.webp"
+  },
+  {
+   "id": "497edc1613f4",
+   "title": "Chute",
+   "category": "parts",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/497edc1613f4.ckpart",
+   "bytes": 9031,
+   "sha256": "6d33459a9a2b6b11854005a0133c7cb2cf2910c5d30cec634c60089effe4ff1a",
+   "thumb": "thumbs/497edc1613f4.webp"
+  },
+  {
+   "id": "72ccb55734fe",
+   "title": "Foot",
+   "category": "parts",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/72ccb55734fe.ckpart",
+   "bytes": 7260,
+   "sha256": "2ede0959313ee4f60ccebcb0ad2f70ed72df7570db65191bc8491d6589354ac6",
+   "thumb": "thumbs/72ccb55734fe.webp"
+  },
+  {
+   "id": "5a23b5a46db6",
+   "title": "Case base",
+   "category": "covers",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/5a23b5a46db6.ckpart",
+   "bytes": 11350,
+   "sha256": "cca557a3a01162fe076e49f4423d49eaa9a25f85d53756f8dd0d0252fe0029ac",
+   "thumb": "thumbs/5a23b5a46db6.webp"
+  },
+  {
+   "id": "1ac4b2554bfd",
+   "title": "Beam",
+   "category": "rails and profiles",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/1ac4b2554bfd.ckpart",
+   "bytes": 6560,
+   "sha256": "2d6d439cdb1bce715b7bc8a6ff8bd024f0fe1e95d30c7b98385f730566e6bd8f",
+   "thumb": "thumbs/1ac4b2554bfd.webp"
+  },
+  {
+   "id": "853a3cc8eaae",
+   "title": "Axlehousing",
+   "category": "housings",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/853a3cc8eaae.ckpart",
+   "bytes": 7166,
+   "sha256": "04603d292da74f45f8a3d353422ca934ff14a6d153ca81cd42730c3d9bfcda21",
+   "thumb": "thumbs/853a3cc8eaae.webp"
+  },
+  {
+   "id": "fedf66ae676e",
+   "title": "Gearboxcover",
+   "category": "gears",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/fedf66ae676e.ckpart",
+   "bytes": 15585,
+   "sha256": "d61127090b6c742e46b0b275affbffaa54cb6b5a011d01fcb0ef95e63d1717f1",
+   "thumb": "thumbs/fedf66ae676e.webp"
+  },
+  {
+   "id": "9191298a72a8",
+   "title": "Outerframe",
+   "category": "frames",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/9191298a72a8.ckpart",
+   "bytes": 12216,
+   "sha256": "c316e99cb08deeec72b284f80ddc498361e2914fb0116ee73c6e341e317d4cc2",
+   "thumb": "thumbs/9191298a72a8.webp"
+  },
+  {
+   "id": "420e2a5df31e",
+   "title": "Torquewrenchhead",
+   "category": "parts",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/420e2a5df31e.ckpart",
+   "bytes": 22048,
+   "sha256": "6ee9223e9e9ede96d638e106d78bb8ae9967105f37098f2c294fcbf260d05be1",
+   "thumb": "thumbs/420e2a5df31e.webp"
+  },
+  {
+   "id": "a53393b6a8c6",
+   "title": "Splitmotormount",
+   "category": "mounts",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/a53393b6a8c6.ckpart",
+   "bytes": 5988,
+   "sha256": "b385a1a3f041687e15012366af386d5a9116c43aea8e311f758eaa4e16210ad5",
+   "thumb": "thumbs/a53393b6a8c6.webp"
+  },
+  {
+   "id": "e097973d1767",
+   "title": "I beam",
+   "category": "rails and profiles",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/e097973d1767.ckpart",
+   "bytes": 6658,
+   "sha256": "c0150a3259d1d19388da83adde7a00fc3815737e513bbc08c5f98426575423ff",
+   "thumb": "thumbs/e097973d1767.webp"
+  },
+  {
+   "id": "a41a1c60a7b2",
+   "title": "Gearshifterhousing",
+   "category": "gears",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/a41a1c60a7b2.ckpart",
+   "bytes": 5738,
+   "sha256": "a7711638faf344e36adf3239b49f400f2a0efb1ec2cb54b8ec88cb7a0b6f6de7",
+   "thumb": "thumbs/a41a1c60a7b2.webp"
+  },
+  {
+   "id": "baba381a4010",
+   "title": "Basering",
+   "category": "bases",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/baba381a4010.ckpart",
+   "bytes": 12269,
+   "sha256": "497c78bbc7b629cfc26fb79a119d3268a42d7f7a91d4a2104fbfff61aa15341b",
+   "thumb": "thumbs/baba381a4010.webp"
+  },
+  {
+   "id": "5273eeb1de39",
+   "title": "Splittedgearmountplate",
+   "category": "gears",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/5273eeb1de39.ckpart",
+   "bytes": 6908,
+   "sha256": "051f40b0be22e71698920b2820adce803d85611c697a7c4d531a36efd22f66e8",
+   "thumb": "thumbs/5273eeb1de39.webp"
+  },
+  {
+   "id": "fd1056b3da1f",
+   "title": "T section",
+   "category": "bosses",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/fd1056b3da1f.ckpart",
+   "bytes": 6161,
+   "sha256": "0ac4ee1d11324a82e08b78ed7b68ce1f0fb090337095da3156a80cbc3c470abc",
+   "thumb": "thumbs/fd1056b3da1f.webp"
+  },
+  {
+   "id": "56f0a2aa3ad2",
+   "title": "Mainbody",
+   "category": "mounts",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/56f0a2aa3ad2.ckpart",
+   "bytes": 5203,
+   "sha256": "fa699908073b91eff611a18a791eb9f9aa1de6280fbb4a9ac0357f3e907782bb",
+   "thumb": "thumbs/56f0a2aa3ad2.webp"
+  },
+  {
+   "id": "427ec48e8397",
+   "title": "Connectingweb",
+   "category": "bosses",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/427ec48e8397.ckpart",
+   "bytes": 3873,
+   "sha256": "8c5aa49394ee3d78c73c606102b018076349c3aba375feef93c30e0d8918252a",
+   "thumb": "thumbs/427ec48e8397.webp"
+  },
+  {
+   "id": "dea362bda269",
+   "title": "Square tube",
+   "category": "tubes and pipes",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/dea362bda269.ckpart",
+   "bytes": 6704,
+   "sha256": "8c21066dab166e6c3a0c1195d3925dbf58e9e64de6446fc37cb2dad62fc37e00",
+   "thumb": "thumbs/dea362bda269.webp"
+  },
+  {
+   "id": "3ecaf161b9d8",
+   "title": "C-channel",
+   "category": "rails and profiles",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/3ecaf161b9d8.ckpart",
+   "bytes": 6485,
+   "sha256": "f3765cb40e9c3dce9d334e5e018c3ae5d39d75b8d39c20e507111a39847df158",
+   "thumb": "thumbs/3ecaf161b9d8.webp"
+  },
+  {
+   "id": "b3f910c6d6fd",
+   "title": "H channel",
+   "category": "rails and profiles",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/b3f910c6d6fd.ckpart",
+   "bytes": 5973,
+   "sha256": "f084180e6e2f10abfb6c479bfcb760fdc7605ecb39866e2e3775eaa232fcdb0a",
+   "thumb": "thumbs/b3f910c6d6fd.webp"
+  },
+  {
+   "id": "9c82b8860da5",
+   "title": "Ibeam",
+   "category": "rails and profiles",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/9c82b8860da5.ckpart",
+   "bytes": 9493,
+   "sha256": "dfc4c4cdcb5b92df883eef423abc9b5b39f31ff282b5324411a0591c9d5bc532",
+   "thumb": "thumbs/9c82b8860da5.webp"
+  },
+  {
+   "id": "26e3b364efc9",
+   "title": "I beam",
+   "category": "rails and profiles",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/26e3b364efc9.ckpart",
+   "bytes": 5237,
+   "sha256": "3b08f85facc7eed7b99560aed67de048d8eeaea3869c54abcfa7ffa92bdb55ad",
+   "thumb": "thumbs/26e3b364efc9.webp"
+  },
+  {
+   "id": "1c5944e7b946",
+   "title": "Squaretube",
+   "category": "tubes and pipes",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/1c5944e7b946.ckpart",
+   "bytes": 9200,
+   "sha256": "d6ae158910a71f05230c3ecb37d736032402426b279cc70ee6422bae1b3a1dad",
+   "thumb": "thumbs/1c5944e7b946.webp"
+  },
+  {
+   "id": "75dd66f3e66e",
+   "title": "Cabletiemount",
+   "category": "mounts",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/75dd66f3e66e.ckpart",
+   "bytes": 5188,
+   "sha256": "974a75ab14058379dbe6ddeaea23e0af66824e4c52c27cad5e267d4471b3ab05",
+   "thumb": "thumbs/75dd66f3e66e.webp"
+  },
+  {
+   "id": "6b17adc169a4",
+   "title": "I beam",
+   "category": "rails and profiles",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/6b17adc169a4.ckpart",
+   "bytes": 4759,
+   "sha256": "ee79a8936716cadd37e72f611807dcabb5a7abcffeb95779178d02bb2379a978",
+   "thumb": "thumbs/6b17adc169a4.webp"
+  },
+  {
+   "id": "4572eeaab780",
+   "title": "Rounded three-way bored block",
+   "category": "blocks",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/4572eeaab780.ckpart",
+   "bytes": 4675,
+   "sha256": "353b6c48c2afcfb7977b3528a1b4ff4bc1cc500acb1400549a4949257fdc396e",
+   "thumb": "thumbs/4572eeaab780.webp"
+  },
+  {
+   "id": "eb5184d8780e",
+   "title": "Perforated rectangular tube",
+   "category": "tubes and pipes",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/eb5184d8780e.ckpart",
+   "bytes": 13566,
+   "sha256": "9090bebe3ecbdf03977d47ce11d0f4ee3888b73a2e4b997febec7f3f0c9e7e51",
+   "thumb": "thumbs/eb5184d8780e.webp"
+  },
+  {
+   "id": "777cd02c0be1",
+   "title": "Main tube outer",
+   "category": "tubes and pipes",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/777cd02c0be1.ckpart",
+   "bytes": 3908,
+   "sha256": "7fcddfa31521ff83049ff9f103704a2d5b88da8c7a4067104e2c86ce5c959fe9",
+   "thumb": "thumbs/777cd02c0be1.webp"
+  },
+  {
+   "id": "4a704c64a484",
+   "title": "Squaretube",
+   "category": "tubes and pipes",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/4a704c64a484.ckpart",
+   "bytes": 6761,
+   "sha256": "535709455ffbf09b3a87fdabdb070f23eafd7144ba1ae6020762b2b47ca4c6d7",
+   "thumb": "thumbs/4a704c64a484.webp"
+  },
+  {
+   "id": "6510a9cf31ea",
+   "title": "Wallmountu",
+   "category": "mounts",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/6510a9cf31ea.ckpart",
+   "bytes": 4335,
+   "sha256": "a79571b798ffafbbb7d83643022d2007725244ebabac24037878c1444fc458d9",
+   "thumb": "thumbs/6510a9cf31ea.webp"
+  },
+  {
+   "id": "8aca292ba167",
+   "title": "Spacerbody",
+   "category": "mounts",
+   "tags": [
+    "parametric",
+    "highlight"
+   ],
+   "file": "p/8aca292ba167.ckpart",
+   "bytes": 4080,
+   "sha256": "2b0cbd3dbcd8bec255451d7b7efc69ba7719a0db74557c9c35b2e4c64d2391dd",
+   "thumb": "thumbs/8aca292ba167.webp"
+  }
+ ]
 }
